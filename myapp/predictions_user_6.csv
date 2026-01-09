@@ -1,0 +1,9 @@
+user_id,user_name,expense_category,predicted_expense,r2_score,prediction_month
+6,Arjun,Cab Fare,1269.34,0.2248,2025-04-01
+6,Arjun,Coffee,1732.33,0.2248,2025-04-01
+6,Arjun,Dinner,3447.9,0.2248,2025-04-01
+6,Arjun,Grocery Shopping,3418.96,0.2248,2025-04-01
+6,Arjun,Gym Membership,1843.13,0.2248,2025-04-01
+6,Arjun,Phone recharge,1269.34,0.2248,2025-04-01
+6,Arjun,Rent,7460.44,0.2248,2025-04-01
+6,Arjun,Taxi,5471.75,0.2248,2025-04-01

@@ -1,0 +1,9 @@
+user_id,user_name,expense_category,predicted_expense,r2_score,prediction_month
+8,Poojal,Cab Fare,1216.5699462890625,-1.0116,2025-04-01
+8,Poojal,Coffee,1784.4000244140625,-1.0573,2025-04-01
+8,Poojal,Dinner,2392.0,,2025-04-01
+8,Poojal,Grocery Shopping,3622.929931640625,-1.0144,2025-04-01
+8,Poojal,Gym Membership,1759.219970703125,,2025-04-01
+8,Poojal,Phone recharge,2757.0,-68.0932,2025-04-01
+8,Poojal,Tution fees,595.9000244140625,,2025-04-01
+8,Poojal,Washing Machine Repair,538.6699829101562,,2025-04-01

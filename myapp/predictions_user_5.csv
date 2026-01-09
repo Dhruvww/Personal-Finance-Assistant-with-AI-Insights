@@ -1,0 +1,9 @@
+user_id,user_name,expense_category,predicted_expense,prediction_month
+5,Dhruv,Cab Fare,1014.0,2025-03-01
+5,Dhruv,Coffee,1738.0400390625,2025-03-01
+5,Dhruv,Dinner,3746.75,2025-03-01
+5,Dhruv,Grocery Shopping,3415.0,2025-03-01
+5,Dhruv,Gym Membership,1716.8599853515625,2025-03-01
+5,Dhruv,Rent,7091.0,2025-03-01
+5,Dhruv,Taxi,5249.1298828125,2025-03-01
+5,Dhruv,Washing Machine Repair,620.0599975585938,2025-03-01

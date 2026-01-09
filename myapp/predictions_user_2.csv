@@ -1,0 +1,9 @@
+user_id,user_name,expense_category,predicted_expense,r2_score,prediction_month
+2,Arjun,Cab Fare,1229.15,0.9704,2025-03-01
+2,Arjun,Coffee,1738.04,0.9704,2025-03-01
+2,Arjun,Dinner,3746.75,0.9704,2025-03-01
+2,Arjun,Grocery Shopping,3563.56,0.9704,2025-03-01
+2,Arjun,Gym Membership,1716.86,0.9704,2025-03-01
+2,Arjun,Rent,7514.25,0.9704,2025-03-01
+2,Arjun,Taxi,5249.13,0.9704,2025-03-01
+2,Arjun,Washing Machine Repair,620.06,0.9704,2025-03-01

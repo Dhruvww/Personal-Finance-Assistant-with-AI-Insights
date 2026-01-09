@@ -1,0 +1,9 @@
+user_id,user_name,expense_category,predicted_expense,r2_score,prediction_month
+3,poojal,Cab Fare,1229.15,0.9364,2025-03-01
+3,poojal,Coffee,1738.04,0.9364,2025-03-01
+3,poojal,Dinner,3746.75,0.9364,2025-03-01
+3,poojal,Grocery Shopping,3563.56,0.9364,2025-03-01
+3,poojal,Gym Membership,1716.86,0.9364,2025-03-01
+3,poojal,Rent,7514.25,0.9364,2025-03-01
+3,poojal,Taxi,5249.13,0.9364,2025-03-01
+3,poojal,Washing Machine Repair,620.06,0.9364,2025-03-01

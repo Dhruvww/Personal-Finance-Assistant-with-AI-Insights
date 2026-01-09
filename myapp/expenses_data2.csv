@@ -1,0 +1,1441 @@
+date,user_id,user_name,income,max_expense,expense_name,value,expense_category
+2024-01-01,1,Alice,100000,70000.0,Coffee,1884,Coffee
+2024-01-01,1,Alice,100000,70000.0,Taxi,5728,Taxi
+2024-01-01,1,Alice,100000,70000.0,Dinner,4350,Dinner
+2024-01-01,1,Alice,100000,70000.0,Gym Membership,1555,Gym Membership
+2024-01-01,1,Alice,100000,70000.0,Rent,7782,Rent
+2024-01-01,1,Alice,100000,70000.0,Grocery Shopping,3897,Grocery Shopping
+2024-01-01,1,Alice,100000,70000.0,Cab Fare,1403,Cab Fare
+2024-01-01,1,Alice,100000,70000.0,Washing Machine Repair,527,Washing Machine Repair
+2024-01-01,1,Alice,100000,70000.0,Tution fees,8064,Tution fees
+2024-01-01,1,Alice,100000,70000.0,Phone recharge,1648,Phone recharge
+2024-02-01,1,Alice,100000,70000.0,Coffee,1656,Coffee
+2024-02-01,1,Alice,100000,70000.0,Taxi,5512,Taxi
+2024-02-01,1,Alice,100000,70000.0,Dinner,3648,Dinner
+2024-02-01,1,Alice,100000,70000.0,Gym Membership,1944,Gym Membership
+2024-02-01,1,Alice,100000,70000.0,Rent,7914,Rent
+2024-02-01,1,Alice,100000,70000.0,Grocery Shopping,3064,Grocery Shopping
+2024-02-01,1,Alice,100000,70000.0,Cab Fare,1179,Cab Fare
+2024-02-01,1,Alice,100000,70000.0,Washing Machine Repair,382,Washing Machine Repair
+2024-02-01,1,Alice,100000,70000.0,Tution fees,6515,Tution fees
+2024-02-01,1,Alice,100000,70000.0,Phone recharge,1005,Phone recharge
+2024-03-01,1,Alice,100000,70000.0,Coffee,1633,Coffee
+2024-03-01,1,Alice,100000,70000.0,Taxi,5367,Taxi
+2024-03-01,1,Alice,100000,70000.0,Dinner,3212,Dinner
+2024-03-01,1,Alice,100000,70000.0,Gym Membership,1904,Gym Membership
+2024-03-01,1,Alice,100000,70000.0,Rent,7866,Rent
+2024-03-01,1,Alice,100000,70000.0,Grocery Shopping,3521,Grocery Shopping
+2024-03-01,1,Alice,100000,70000.0,Cab Fare,1071,Cab Fare
+2024-03-01,1,Alice,100000,70000.0,Washing Machine Repair,213,Washing Machine Repair
+2024-03-01,1,Alice,100000,70000.0,Tution fees,13381,Tution fees
+2024-03-01,1,Alice,100000,70000.0,Phone recharge,1620,Phone recharge
+2024-04-01,1,Alice,100000,70000.0,Coffee,1635,Coffee
+2024-04-01,1,Alice,100000,70000.0,Taxi,5068,Taxi
+2024-04-01,1,Alice,100000,70000.0,Dinner,2253,Dinner
+2024-04-01,1,Alice,100000,70000.0,Gym Membership,1910,Gym Membership
+2024-04-01,1,Alice,100000,70000.0,Rent,7021,Rent
+2024-04-01,1,Alice,100000,70000.0,Grocery Shopping,3996,Grocery Shopping
+2024-04-01,1,Alice,100000,70000.0,Cab Fare,1474,Cab Fare
+2024-04-01,1,Alice,100000,70000.0,Washing Machine Repair,234,Washing Machine Repair
+2024-04-01,1,Alice,100000,70000.0,Tution fees,11945,Tution fees
+2024-04-01,1,Alice,100000,70000.0,Phone recharge,1518,Phone recharge
+2024-05-01,1,Alice,100000,70000.0,Coffee,1998,Coffee
+2024-05-01,1,Alice,100000,70000.0,Taxi,5364,Taxi
+2024-05-01,1,Alice,100000,70000.0,Dinner,2198,Dinner
+2024-05-01,1,Alice,100000,70000.0,Gym Membership,1937,Gym Membership
+2024-05-01,1,Alice,100000,70000.0,Rent,7967,Rent
+2024-05-01,1,Alice,100000,70000.0,Grocery Shopping,3987,Grocery Shopping
+2024-05-01,1,Alice,100000,70000.0,Cab Fare,1299,Cab Fare
+2024-05-01,1,Alice,100000,70000.0,Washing Machine Repair,766,Washing Machine Repair
+2024-05-01,1,Alice,100000,70000.0,Tution fees,8073,Tution fees
+2024-05-01,1,Alice,100000,70000.0,Phone recharge,1307,Phone recharge
+2024-06-01,1,Alice,100000,70000.0,Coffee,1785,Coffee
+2024-06-01,1,Alice,100000,70000.0,Taxi,5850,Taxi
+2024-06-01,1,Alice,100000,70000.0,Dinner,3570,Dinner
+2024-06-01,1,Alice,100000,70000.0,Gym Membership,1721,Gym Membership
+2024-06-01,1,Alice,100000,70000.0,Rent,7177,Rent
+2024-06-01,1,Alice,100000,70000.0,Grocery Shopping,3233,Grocery Shopping
+2024-06-01,1,Alice,100000,70000.0,Cab Fare,1281,Cab Fare
+2024-06-01,1,Alice,100000,70000.0,Washing Machine Repair,772,Washing Machine Repair
+2024-06-01,1,Alice,100000,70000.0,Tution fees,5427,Tution fees
+2024-06-01,1,Alice,100000,70000.0,Phone recharge,1983,Phone recharge
+2024-07-01,1,Alice,100000,70000.0,Coffee,1924,Coffee
+2024-07-01,1,Alice,100000,70000.0,Taxi,5855,Taxi
+2024-07-01,1,Alice,100000,70000.0,Dinner,4443,Dinner
+2024-07-01,1,Alice,100000,70000.0,Gym Membership,1920,Gym Membership
+2024-07-01,1,Alice,100000,70000.0,Rent,7742,Rent
+2024-07-01,1,Alice,100000,70000.0,Grocery Shopping,3786,Grocery Shopping
+2024-07-01,1,Alice,100000,70000.0,Cab Fare,1091,Cab Fare
+2024-07-01,1,Alice,100000,70000.0,Washing Machine Repair,525,Washing Machine Repair
+2024-07-01,1,Alice,100000,70000.0,Tution fees,5309,Tution fees
+2024-07-01,1,Alice,100000,70000.0,Phone recharge,1822,Phone recharge
+2024-08-01,1,Alice,100000,70000.0,Coffee,1661,Coffee
+2024-08-01,1,Alice,100000,70000.0,Taxi,5312,Taxi
+2024-08-01,1,Alice,100000,70000.0,Dinner,4290,Dinner
+2024-08-01,1,Alice,100000,70000.0,Gym Membership,1726,Gym Membership
+2024-08-01,1,Alice,100000,70000.0,Rent,7348,Rent
+2024-08-01,1,Alice,100000,70000.0,Grocery Shopping,3774,Grocery Shopping
+2024-08-01,1,Alice,100000,70000.0,Cab Fare,1232,Cab Fare
+2024-08-01,1,Alice,100000,70000.0,Washing Machine Repair,461,Washing Machine Repair
+2024-08-01,1,Alice,100000,70000.0,Tution fees,10237,Tution fees
+2024-08-01,1,Alice,100000,70000.0,Phone recharge,1581,Phone recharge
+2024-09-01,1,Alice,100000,70000.0,Coffee,1552,Coffee
+2024-09-01,1,Alice,100000,70000.0,Taxi,5326,Taxi
+2024-09-01,1,Alice,100000,70000.0,Dinner,4421,Dinner
+2024-09-01,1,Alice,100000,70000.0,Gym Membership,1997,Gym Membership
+2024-09-01,1,Alice,100000,70000.0,Rent,7077,Rent
+2024-09-01,1,Alice,100000,70000.0,Grocery Shopping,3004,Grocery Shopping
+2024-09-01,1,Alice,100000,70000.0,Cab Fare,1019,Cab Fare
+2024-09-01,1,Alice,100000,70000.0,Washing Machine Repair,519,Washing Machine Repair
+2024-09-01,1,Alice,100000,70000.0,Tution fees,6796,Tution fees
+2024-09-01,1,Alice,100000,70000.0,Phone recharge,1777,Phone recharge
+2024-10-01,1,Alice,100000,70000.0,Coffee,1992,Coffee
+2024-10-01,1,Alice,100000,70000.0,Taxi,5968,Taxi
+2024-10-01,1,Alice,100000,70000.0,Dinner,2904,Dinner
+2024-10-01,1,Alice,100000,70000.0,Gym Membership,1797,Gym Membership
+2024-10-01,1,Alice,100000,70000.0,Rent,7136,Rent
+2024-10-01,1,Alice,100000,70000.0,Grocery Shopping,3901,Grocery Shopping
+2024-10-01,1,Alice,100000,70000.0,Cab Fare,1436,Cab Fare
+2024-10-01,1,Alice,100000,70000.0,Washing Machine Repair,939,Washing Machine Repair
+2024-10-01,1,Alice,100000,70000.0,Tution fees,14540,Tution fees
+2024-10-01,1,Alice,100000,70000.0,Phone recharge,1007,Phone recharge
+2024-11-01,1,Alice,100000,70000.0,Coffee,1757,Coffee
+2024-11-01,1,Alice,100000,70000.0,Taxi,5217,Taxi
+2024-11-01,1,Alice,100000,70000.0,Dinner,2946,Dinner
+2024-11-01,1,Alice,100000,70000.0,Gym Membership,1679,Gym Membership
+2024-11-01,1,Alice,100000,70000.0,Rent,7471,Rent
+2024-11-01,1,Alice,100000,70000.0,Grocery Shopping,3130,Grocery Shopping
+2024-11-01,1,Alice,100000,70000.0,Cab Fare,1192,Cab Fare
+2024-11-01,1,Alice,100000,70000.0,Washing Machine Repair,420,Washing Machine Repair
+2024-11-01,1,Alice,100000,70000.0,Tution fees,10888,Tution fees
+2024-11-01,1,Alice,100000,70000.0,Phone recharge,1412,Phone recharge
+2024-12-01,1,Alice,100000,70000.0,Coffee,1986,Coffee
+2024-12-01,1,Alice,100000,70000.0,Taxi,5232,Taxi
+2024-12-01,1,Alice,100000,70000.0,Dinner,5309,Dinner
+2024-12-01,1,Alice,100000,70000.0,Gym Membership,1502,Gym Membership
+2024-12-01,1,Alice,100000,70000.0,Rent,7711,Rent
+2024-12-01,1,Alice,100000,70000.0,Grocery Shopping,3915,Grocery Shopping
+2024-12-01,1,Alice,100000,70000.0,Cab Fare,1387,Cab Fare
+2024-12-01,1,Alice,100000,70000.0,Washing Machine Repair,408,Washing Machine Repair
+2024-12-01,1,Alice,100000,70000.0,Tution fees,5044,Tution fees
+2024-12-01,1,Alice,100000,70000.0,Phone recharge,1029,Phone recharge
+2024-01-01,2,Bob,150000,105000.0,Coffee,1912,Coffee
+2024-01-01,2,Bob,150000,105000.0,Taxi,5003,Taxi
+2024-01-01,2,Bob,150000,105000.0,Dinner,2303,Dinner
+2024-01-01,2,Bob,150000,105000.0,Gym Membership,1966,Gym Membership
+2024-01-01,2,Bob,150000,105000.0,Rent,7584,Rent
+2024-01-01,2,Bob,150000,105000.0,Grocery Shopping,3307,Grocery Shopping
+2024-01-01,2,Bob,150000,105000.0,Cab Fare,1343,Cab Fare
+2024-01-01,2,Bob,150000,105000.0,Washing Machine Repair,215,Washing Machine Repair
+2024-01-01,2,Bob,150000,105000.0,Tution fees,8066,Tution fees
+2024-01-01,2,Bob,150000,105000.0,Phone recharge,1905,Phone recharge
+2024-02-01,2,Bob,150000,105000.0,Coffee,1635,Coffee
+2024-02-01,2,Bob,150000,105000.0,Taxi,5873,Taxi
+2024-02-01,2,Bob,150000,105000.0,Dinner,4246,Dinner
+2024-02-01,2,Bob,150000,105000.0,Gym Membership,1820,Gym Membership
+2024-02-01,2,Bob,150000,105000.0,Rent,7805,Rent
+2024-02-01,2,Bob,150000,105000.0,Grocery Shopping,3426,Grocery Shopping
+2024-02-01,2,Bob,150000,105000.0,Cab Fare,1015,Cab Fare
+2024-02-01,2,Bob,150000,105000.0,Washing Machine Repair,825,Washing Machine Repair
+2024-02-01,2,Bob,150000,105000.0,Tution fees,7947,Tution fees
+2024-02-01,2,Bob,150000,105000.0,Phone recharge,1695,Phone recharge
+2024-03-01,2,Bob,150000,105000.0,Coffee,1661,Coffee
+2024-03-01,2,Bob,150000,105000.0,Taxi,5977,Taxi
+2024-03-01,2,Bob,150000,105000.0,Dinner,4535,Dinner
+2024-03-01,2,Bob,150000,105000.0,Gym Membership,1800,Gym Membership
+2024-03-01,2,Bob,150000,105000.0,Rent,7870,Rent
+2024-03-01,2,Bob,150000,105000.0,Grocery Shopping,3928,Grocery Shopping
+2024-03-01,2,Bob,150000,105000.0,Cab Fare,1402,Cab Fare
+2024-03-01,2,Bob,150000,105000.0,Washing Machine Repair,329,Washing Machine Repair
+2024-03-01,2,Bob,150000,105000.0,Tution fees,7976,Tution fees
+2024-03-01,2,Bob,150000,105000.0,Phone recharge,1563,Phone recharge
+2024-04-01,2,Bob,150000,105000.0,Coffee,1900,Coffee
+2024-04-01,2,Bob,150000,105000.0,Taxi,5193,Taxi
+2024-04-01,2,Bob,150000,105000.0,Dinner,5310,Dinner
+2024-04-01,2,Bob,150000,105000.0,Gym Membership,1500,Gym Membership
+2024-04-01,2,Bob,150000,105000.0,Rent,7567,Rent
+2024-04-01,2,Bob,150000,105000.0,Grocery Shopping,3911,Grocery Shopping
+2024-04-01,2,Bob,150000,105000.0,Cab Fare,1329,Cab Fare
+2024-04-01,2,Bob,150000,105000.0,Washing Machine Repair,502,Washing Machine Repair
+2024-04-01,2,Bob,150000,105000.0,Tution fees,14695,Tution fees
+2024-04-01,2,Bob,150000,105000.0,Phone recharge,1977,Phone recharge
+2024-05-01,2,Bob,150000,105000.0,Coffee,1792,Coffee
+2024-05-01,2,Bob,150000,105000.0,Taxi,5838,Taxi
+2024-05-01,2,Bob,150000,105000.0,Dinner,5503,Dinner
+2024-05-01,2,Bob,150000,105000.0,Gym Membership,1724,Gym Membership
+2024-05-01,2,Bob,150000,105000.0,Rent,7125,Rent
+2024-05-01,2,Bob,150000,105000.0,Grocery Shopping,3499,Grocery Shopping
+2024-05-01,2,Bob,150000,105000.0,Cab Fare,1468,Cab Fare
+2024-05-01,2,Bob,150000,105000.0,Washing Machine Repair,680,Washing Machine Repair
+2024-05-01,2,Bob,150000,105000.0,Tution fees,10811,Tution fees
+2024-05-01,2,Bob,150000,105000.0,Phone recharge,1298,Phone recharge
+2024-06-01,2,Bob,150000,105000.0,Coffee,1559,Coffee
+2024-06-01,2,Bob,150000,105000.0,Taxi,5575,Taxi
+2024-06-01,2,Bob,150000,105000.0,Dinner,2930,Dinner
+2024-06-01,2,Bob,150000,105000.0,Gym Membership,1601,Gym Membership
+2024-06-01,2,Bob,150000,105000.0,Rent,7068,Rent
+2024-06-01,2,Bob,150000,105000.0,Grocery Shopping,3264,Grocery Shopping
+2024-06-01,2,Bob,150000,105000.0,Cab Fare,1471,Cab Fare
+2024-06-01,2,Bob,150000,105000.0,Washing Machine Repair,441,Washing Machine Repair
+2024-06-01,2,Bob,150000,105000.0,Tution fees,10771,Tution fees
+2024-06-01,2,Bob,150000,105000.0,Phone recharge,1890,Phone recharge
+2024-07-01,2,Bob,150000,105000.0,Coffee,1895,Coffee
+2024-07-01,2,Bob,150000,105000.0,Taxi,5134,Taxi
+2024-07-01,2,Bob,150000,105000.0,Dinner,2416,Dinner
+2024-07-01,2,Bob,150000,105000.0,Gym Membership,1658,Gym Membership
+2024-07-01,2,Bob,150000,105000.0,Rent,7742,Rent
+2024-07-01,2,Bob,150000,105000.0,Grocery Shopping,3471,Grocery Shopping
+2024-07-01,2,Bob,150000,105000.0,Cab Fare,1407,Cab Fare
+2024-07-01,2,Bob,150000,105000.0,Washing Machine Repair,582,Washing Machine Repair
+2024-07-01,2,Bob,150000,105000.0,Tution fees,8287,Tution fees
+2024-07-01,2,Bob,150000,105000.0,Phone recharge,1848,Phone recharge
+2024-08-01,2,Bob,150000,105000.0,Coffee,1836,Coffee
+2024-08-01,2,Bob,150000,105000.0,Taxi,5228,Taxi
+2024-08-01,2,Bob,150000,105000.0,Dinner,3590,Dinner
+2024-08-01,2,Bob,150000,105000.0,Gym Membership,1590,Gym Membership
+2024-08-01,2,Bob,150000,105000.0,Rent,7592,Rent
+2024-08-01,2,Bob,150000,105000.0,Grocery Shopping,3607,Grocery Shopping
+2024-08-01,2,Bob,150000,105000.0,Cab Fare,1002,Cab Fare
+2024-08-01,2,Bob,150000,105000.0,Washing Machine Repair,572,Washing Machine Repair
+2024-08-01,2,Bob,150000,105000.0,Tution fees,13307,Tution fees
+2024-08-01,2,Bob,150000,105000.0,Phone recharge,1926,Phone recharge
+2024-09-01,2,Bob,150000,105000.0,Coffee,1571,Coffee
+2024-09-01,2,Bob,150000,105000.0,Taxi,5471,Taxi
+2024-09-01,2,Bob,150000,105000.0,Dinner,4318,Dinner
+2024-09-01,2,Bob,150000,105000.0,Gym Membership,1666,Gym Membership
+2024-09-01,2,Bob,150000,105000.0,Rent,7772,Rent
+2024-09-01,2,Bob,150000,105000.0,Grocery Shopping,3632,Grocery Shopping
+2024-09-01,2,Bob,150000,105000.0,Cab Fare,1440,Cab Fare
+2024-09-01,2,Bob,150000,105000.0,Washing Machine Repair,836,Washing Machine Repair
+2024-09-01,2,Bob,150000,105000.0,Tution fees,9630,Tution fees
+2024-09-01,2,Bob,150000,105000.0,Phone recharge,1047,Phone recharge
+2024-10-01,2,Bob,150000,105000.0,Coffee,1870,Coffee
+2024-10-01,2,Bob,150000,105000.0,Taxi,5660,Taxi
+2024-10-01,2,Bob,150000,105000.0,Dinner,2376,Dinner
+2024-10-01,2,Bob,150000,105000.0,Gym Membership,1608,Gym Membership
+2024-10-01,2,Bob,150000,105000.0,Rent,7512,Rent
+2024-10-01,2,Bob,150000,105000.0,Grocery Shopping,3139,Grocery Shopping
+2024-10-01,2,Bob,150000,105000.0,Cab Fare,1300,Cab Fare
+2024-10-01,2,Bob,150000,105000.0,Washing Machine Repair,471,Washing Machine Repair
+2024-10-01,2,Bob,150000,105000.0,Tution fees,5158,Tution fees
+2024-10-01,2,Bob,150000,105000.0,Phone recharge,1470,Phone recharge
+2024-11-01,2,Bob,150000,105000.0,Coffee,1870,Coffee
+2024-11-01,2,Bob,150000,105000.0,Taxi,5471,Taxi
+2024-11-01,2,Bob,150000,105000.0,Dinner,4349,Dinner
+2024-11-01,2,Bob,150000,105000.0,Gym Membership,1506,Gym Membership
+2024-11-01,2,Bob,150000,105000.0,Rent,7436,Rent
+2024-11-01,2,Bob,150000,105000.0,Grocery Shopping,3757,Grocery Shopping
+2024-11-01,2,Bob,150000,105000.0,Cab Fare,1489,Cab Fare
+2024-11-01,2,Bob,150000,105000.0,Washing Machine Repair,650,Washing Machine Repair
+2024-11-01,2,Bob,150000,105000.0,Tution fees,11317,Tution fees
+2024-11-01,2,Bob,150000,105000.0,Phone recharge,1532,Phone recharge
+2024-12-01,2,Bob,150000,105000.0,Coffee,1957,Coffee
+2024-12-01,2,Bob,150000,105000.0,Taxi,5367,Taxi
+2024-12-01,2,Bob,150000,105000.0,Dinner,4943,Dinner
+2024-12-01,2,Bob,150000,105000.0,Gym Membership,1889,Gym Membership
+2024-12-01,2,Bob,150000,105000.0,Rent,7953,Rent
+2024-12-01,2,Bob,150000,105000.0,Grocery Shopping,3709,Grocery Shopping
+2024-12-01,2,Bob,150000,105000.0,Cab Fare,1045,Cab Fare
+2024-12-01,2,Bob,150000,105000.0,Washing Machine Repair,805,Washing Machine Repair
+2024-12-01,2,Bob,150000,105000.0,Tution fees,6885,Tution fees
+2024-12-01,2,Bob,150000,105000.0,Phone recharge,1340,Phone recharge
+2024-01-01,3,Charlie,150000,105000.0,Coffee,1523,Coffee
+2024-01-01,3,Charlie,150000,105000.0,Taxi,5099,Taxi
+2024-01-01,3,Charlie,150000,105000.0,Dinner,4211,Dinner
+2024-01-01,3,Charlie,150000,105000.0,Gym Membership,1669,Gym Membership
+2024-01-01,3,Charlie,150000,105000.0,Rent,7134,Rent
+2024-01-01,3,Charlie,150000,105000.0,Grocery Shopping,3222,Grocery Shopping
+2024-01-01,3,Charlie,150000,105000.0,Cab Fare,1036,Cab Fare
+2024-01-01,3,Charlie,150000,105000.0,Washing Machine Repair,934,Washing Machine Repair
+2024-01-01,3,Charlie,150000,105000.0,Tution fees,5082,Tution fees
+2024-01-01,3,Charlie,150000,105000.0,Phone recharge,1575,Phone recharge
+2024-02-01,3,Charlie,150000,105000.0,Coffee,2000,Coffee
+2024-02-01,3,Charlie,150000,105000.0,Taxi,5588,Taxi
+2024-02-01,3,Charlie,150000,105000.0,Dinner,5929,Dinner
+2024-02-01,3,Charlie,150000,105000.0,Gym Membership,1555,Gym Membership
+2024-02-01,3,Charlie,150000,105000.0,Rent,7866,Rent
+2024-02-01,3,Charlie,150000,105000.0,Grocery Shopping,3918,Grocery Shopping
+2024-02-01,3,Charlie,150000,105000.0,Cab Fare,1039,Cab Fare
+2024-02-01,3,Charlie,150000,105000.0,Washing Machine Repair,911,Washing Machine Repair
+2024-02-01,3,Charlie,150000,105000.0,Tution fees,7582,Tution fees
+2024-02-01,3,Charlie,150000,105000.0,Phone recharge,1290,Phone recharge
+2024-03-01,3,Charlie,150000,105000.0,Coffee,2000,Coffee
+2024-03-01,3,Charlie,150000,105000.0,Taxi,5291,Taxi
+2024-03-01,3,Charlie,150000,105000.0,Dinner,4644,Dinner
+2024-03-01,3,Charlie,150000,105000.0,Gym Membership,1578,Gym Membership
+2024-03-01,3,Charlie,150000,105000.0,Rent,7330,Rent
+2024-03-01,3,Charlie,150000,105000.0,Grocery Shopping,3702,Grocery Shopping
+2024-03-01,3,Charlie,150000,105000.0,Cab Fare,1400,Cab Fare
+2024-03-01,3,Charlie,150000,105000.0,Washing Machine Repair,218,Washing Machine Repair
+2024-03-01,3,Charlie,150000,105000.0,Tution fees,6558,Tution fees
+2024-03-01,3,Charlie,150000,105000.0,Phone recharge,1345,Phone recharge
+2024-04-01,3,Charlie,150000,105000.0,Coffee,1923,Coffee
+2024-04-01,3,Charlie,150000,105000.0,Taxi,5025,Taxi
+2024-04-01,3,Charlie,150000,105000.0,Dinner,4703,Dinner
+2024-04-01,3,Charlie,150000,105000.0,Gym Membership,1546,Gym Membership
+2024-04-01,3,Charlie,150000,105000.0,Rent,7788,Rent
+2024-04-01,3,Charlie,150000,105000.0,Grocery Shopping,3114,Grocery Shopping
+2024-04-01,3,Charlie,150000,105000.0,Cab Fare,1485,Cab Fare
+2024-04-01,3,Charlie,150000,105000.0,Washing Machine Repair,573,Washing Machine Repair
+2024-04-01,3,Charlie,150000,105000.0,Tution fees,10480,Tution fees
+2024-04-01,3,Charlie,150000,105000.0,Phone recharge,2000,Phone recharge
+2024-05-01,3,Charlie,150000,105000.0,Coffee,1618,Coffee
+2024-05-01,3,Charlie,150000,105000.0,Taxi,5511,Taxi
+2024-05-01,3,Charlie,150000,105000.0,Dinner,2175,Dinner
+2024-05-01,3,Charlie,150000,105000.0,Gym Membership,1708,Gym Membership
+2024-05-01,3,Charlie,150000,105000.0,Rent,7062,Rent
+2024-05-01,3,Charlie,150000,105000.0,Grocery Shopping,3353,Grocery Shopping
+2024-05-01,3,Charlie,150000,105000.0,Cab Fare,1343,Cab Fare
+2024-05-01,3,Charlie,150000,105000.0,Washing Machine Repair,431,Washing Machine Repair
+2024-05-01,3,Charlie,150000,105000.0,Tution fees,10385,Tution fees
+2024-05-01,3,Charlie,150000,105000.0,Phone recharge,1436,Phone recharge
+2024-06-01,3,Charlie,150000,105000.0,Coffee,1664,Coffee
+2024-06-01,3,Charlie,150000,105000.0,Taxi,5332,Taxi
+2024-06-01,3,Charlie,150000,105000.0,Dinner,5290,Dinner
+2024-06-01,3,Charlie,150000,105000.0,Gym Membership,1613,Gym Membership
+2024-06-01,3,Charlie,150000,105000.0,Rent,7062,Rent
+2024-06-01,3,Charlie,150000,105000.0,Grocery Shopping,3527,Grocery Shopping
+2024-06-01,3,Charlie,150000,105000.0,Cab Fare,1191,Cab Fare
+2024-06-01,3,Charlie,150000,105000.0,Washing Machine Repair,392,Washing Machine Repair
+2024-06-01,3,Charlie,150000,105000.0,Tution fees,7011,Tution fees
+2024-06-01,3,Charlie,150000,105000.0,Phone recharge,1148,Phone recharge
+2024-07-01,3,Charlie,150000,105000.0,Coffee,1890,Coffee
+2024-07-01,3,Charlie,150000,105000.0,Taxi,5136,Taxi
+2024-07-01,3,Charlie,150000,105000.0,Dinner,4605,Dinner
+2024-07-01,3,Charlie,150000,105000.0,Gym Membership,1850,Gym Membership
+2024-07-01,3,Charlie,150000,105000.0,Rent,7501,Rent
+2024-07-01,3,Charlie,150000,105000.0,Grocery Shopping,3522,Grocery Shopping
+2024-07-01,3,Charlie,150000,105000.0,Cab Fare,1365,Cab Fare
+2024-07-01,3,Charlie,150000,105000.0,Washing Machine Repair,495,Washing Machine Repair
+2024-07-01,3,Charlie,150000,105000.0,Tution fees,9716,Tution fees
+2024-07-01,3,Charlie,150000,105000.0,Phone recharge,1337,Phone recharge
+2024-08-01,3,Charlie,150000,105000.0,Coffee,1850,Coffee
+2024-08-01,3,Charlie,150000,105000.0,Taxi,5831,Taxi
+2024-08-01,3,Charlie,150000,105000.0,Dinner,5624,Dinner
+2024-08-01,3,Charlie,150000,105000.0,Gym Membership,1927,Gym Membership
+2024-08-01,3,Charlie,150000,105000.0,Rent,7463,Rent
+2024-08-01,3,Charlie,150000,105000.0,Grocery Shopping,3909,Grocery Shopping
+2024-08-01,3,Charlie,150000,105000.0,Cab Fare,1237,Cab Fare
+2024-08-01,3,Charlie,150000,105000.0,Washing Machine Repair,983,Washing Machine Repair
+2024-08-01,3,Charlie,150000,105000.0,Tution fees,14389,Tution fees
+2024-08-01,3,Charlie,150000,105000.0,Phone recharge,1175,Phone recharge
+2024-09-01,3,Charlie,150000,105000.0,Coffee,1785,Coffee
+2024-09-01,3,Charlie,150000,105000.0,Taxi,5022,Taxi
+2024-09-01,3,Charlie,150000,105000.0,Dinner,3326,Dinner
+2024-09-01,3,Charlie,150000,105000.0,Gym Membership,1609,Gym Membership
+2024-09-01,3,Charlie,150000,105000.0,Rent,7152,Rent
+2024-09-01,3,Charlie,150000,105000.0,Grocery Shopping,3069,Grocery Shopping
+2024-09-01,3,Charlie,150000,105000.0,Cab Fare,1286,Cab Fare
+2024-09-01,3,Charlie,150000,105000.0,Washing Machine Repair,289,Washing Machine Repair
+2024-09-01,3,Charlie,150000,105000.0,Tution fees,14528,Tution fees
+2024-09-01,3,Charlie,150000,105000.0,Phone recharge,1320,Phone recharge
+2024-10-01,3,Charlie,150000,105000.0,Coffee,1797,Coffee
+2024-10-01,3,Charlie,150000,105000.0,Taxi,5989,Taxi
+2024-10-01,3,Charlie,150000,105000.0,Dinner,2548,Dinner
+2024-10-01,3,Charlie,150000,105000.0,Gym Membership,1975,Gym Membership
+2024-10-01,3,Charlie,150000,105000.0,Rent,7543,Rent
+2024-10-01,3,Charlie,150000,105000.0,Grocery Shopping,3604,Grocery Shopping
+2024-10-01,3,Charlie,150000,105000.0,Cab Fare,1072,Cab Fare
+2024-10-01,3,Charlie,150000,105000.0,Washing Machine Repair,847,Washing Machine Repair
+2024-10-01,3,Charlie,150000,105000.0,Tution fees,6413,Tution fees
+2024-10-01,3,Charlie,150000,105000.0,Phone recharge,1399,Phone recharge
+2024-11-01,3,Charlie,150000,105000.0,Coffee,1778,Coffee
+2024-11-01,3,Charlie,150000,105000.0,Taxi,5975,Taxi
+2024-11-01,3,Charlie,150000,105000.0,Dinner,2235,Dinner
+2024-11-01,3,Charlie,150000,105000.0,Gym Membership,1716,Gym Membership
+2024-11-01,3,Charlie,150000,105000.0,Rent,7456,Rent
+2024-11-01,3,Charlie,150000,105000.0,Grocery Shopping,3988,Grocery Shopping
+2024-11-01,3,Charlie,150000,105000.0,Cab Fare,1253,Cab Fare
+2024-11-01,3,Charlie,150000,105000.0,Washing Machine Repair,352,Washing Machine Repair
+2024-11-01,3,Charlie,150000,105000.0,Tution fees,8092,Tution fees
+2024-11-01,3,Charlie,150000,105000.0,Phone recharge,1888,Phone recharge
+2024-12-01,3,Charlie,150000,105000.0,Coffee,1552,Coffee
+2024-12-01,3,Charlie,150000,105000.0,Taxi,5808,Taxi
+2024-12-01,3,Charlie,150000,105000.0,Dinner,4200,Dinner
+2024-12-01,3,Charlie,150000,105000.0,Gym Membership,1540,Gym Membership
+2024-12-01,3,Charlie,150000,105000.0,Rent,7325,Rent
+2024-12-01,3,Charlie,150000,105000.0,Grocery Shopping,3136,Grocery Shopping
+2024-12-01,3,Charlie,150000,105000.0,Cab Fare,1298,Cab Fare
+2024-12-01,3,Charlie,150000,105000.0,Washing Machine Repair,276,Washing Machine Repair
+2024-12-01,3,Charlie,150000,105000.0,Tution fees,13629,Tution fees
+2024-12-01,3,Charlie,150000,105000.0,Phone recharge,1028,Phone recharge
+2024-01-01,4,Diana,100000,70000.0,Coffee,1519,Coffee
+2024-01-01,4,Diana,100000,70000.0,Taxi,5118,Taxi
+2024-01-01,4,Diana,100000,70000.0,Dinner,5675,Dinner
+2024-01-01,4,Diana,100000,70000.0,Gym Membership,1545,Gym Membership
+2024-01-01,4,Diana,100000,70000.0,Rent,7480,Rent
+2024-01-01,4,Diana,100000,70000.0,Grocery Shopping,3026,Grocery Shopping
+2024-01-01,4,Diana,100000,70000.0,Cab Fare,1235,Cab Fare
+2024-01-01,4,Diana,100000,70000.0,Washing Machine Repair,435,Washing Machine Repair
+2024-01-01,4,Diana,100000,70000.0,Tution fees,6691,Tution fees
+2024-01-01,4,Diana,100000,70000.0,Phone recharge,1888,Phone recharge
+2024-02-01,4,Diana,100000,70000.0,Coffee,1992,Coffee
+2024-02-01,4,Diana,100000,70000.0,Taxi,5801,Taxi
+2024-02-01,4,Diana,100000,70000.0,Dinner,3230,Dinner
+2024-02-01,4,Diana,100000,70000.0,Gym Membership,1839,Gym Membership
+2024-02-01,4,Diana,100000,70000.0,Rent,7990,Rent
+2024-02-01,4,Diana,100000,70000.0,Grocery Shopping,3274,Grocery Shopping
+2024-02-01,4,Diana,100000,70000.0,Cab Fare,1040,Cab Fare
+2024-02-01,4,Diana,100000,70000.0,Washing Machine Repair,713,Washing Machine Repair
+2024-02-01,4,Diana,100000,70000.0,Tution fees,10008,Tution fees
+2024-02-01,4,Diana,100000,70000.0,Phone recharge,1220,Phone recharge
+2024-03-01,4,Diana,100000,70000.0,Coffee,1797,Coffee
+2024-03-01,4,Diana,100000,70000.0,Taxi,5232,Taxi
+2024-03-01,4,Diana,100000,70000.0,Dinner,5855,Dinner
+2024-03-01,4,Diana,100000,70000.0,Gym Membership,1672,Gym Membership
+2024-03-01,4,Diana,100000,70000.0,Rent,7880,Rent
+2024-03-01,4,Diana,100000,70000.0,Grocery Shopping,3198,Grocery Shopping
+2024-03-01,4,Diana,100000,70000.0,Cab Fare,1391,Cab Fare
+2024-03-01,4,Diana,100000,70000.0,Washing Machine Repair,630,Washing Machine Repair
+2024-03-01,4,Diana,100000,70000.0,Tution fees,12822,Tution fees
+2024-03-01,4,Diana,100000,70000.0,Phone recharge,1656,Phone recharge
+2024-04-01,4,Diana,100000,70000.0,Coffee,1900,Coffee
+2024-04-01,4,Diana,100000,70000.0,Taxi,5355,Taxi
+2024-04-01,4,Diana,100000,70000.0,Dinner,2645,Dinner
+2024-04-01,4,Diana,100000,70000.0,Gym Membership,1830,Gym Membership
+2024-04-01,4,Diana,100000,70000.0,Rent,7425,Rent
+2024-04-01,4,Diana,100000,70000.0,Grocery Shopping,3029,Grocery Shopping
+2024-04-01,4,Diana,100000,70000.0,Cab Fare,1309,Cab Fare
+2024-04-01,4,Diana,100000,70000.0,Washing Machine Repair,495,Washing Machine Repair
+2024-04-01,4,Diana,100000,70000.0,Tution fees,11492,Tution fees
+2024-04-01,4,Diana,100000,70000.0,Phone recharge,1839,Phone recharge
+2024-05-01,4,Diana,100000,70000.0,Coffee,1680,Coffee
+2024-05-01,4,Diana,100000,70000.0,Taxi,5946,Taxi
+2024-05-01,4,Diana,100000,70000.0,Dinner,4589,Dinner
+2024-05-01,4,Diana,100000,70000.0,Gym Membership,1719,Gym Membership
+2024-05-01,4,Diana,100000,70000.0,Rent,7506,Rent
+2024-05-01,4,Diana,100000,70000.0,Grocery Shopping,3703,Grocery Shopping
+2024-05-01,4,Diana,100000,70000.0,Cab Fare,1420,Cab Fare
+2024-05-01,4,Diana,100000,70000.0,Washing Machine Repair,398,Washing Machine Repair
+2024-05-01,4,Diana,100000,70000.0,Tution fees,6928,Tution fees
+2024-05-01,4,Diana,100000,70000.0,Phone recharge,1258,Phone recharge
+2024-06-01,4,Diana,100000,70000.0,Coffee,1770,Coffee
+2024-06-01,4,Diana,100000,70000.0,Taxi,5493,Taxi
+2024-06-01,4,Diana,100000,70000.0,Dinner,4068,Dinner
+2024-06-01,4,Diana,100000,70000.0,Gym Membership,1842,Gym Membership
+2024-06-01,4,Diana,100000,70000.0,Rent,7924,Rent
+2024-06-01,4,Diana,100000,70000.0,Grocery Shopping,3220,Grocery Shopping
+2024-06-01,4,Diana,100000,70000.0,Cab Fare,1471,Cab Fare
+2024-06-01,4,Diana,100000,70000.0,Washing Machine Repair,678,Washing Machine Repair
+2024-06-01,4,Diana,100000,70000.0,Tution fees,10643,Tution fees
+2024-06-01,4,Diana,100000,70000.0,Phone recharge,1412,Phone recharge
+2024-07-01,4,Diana,100000,70000.0,Coffee,1825,Coffee
+2024-07-01,4,Diana,100000,70000.0,Taxi,5298,Taxi
+2024-07-01,4,Diana,100000,70000.0,Dinner,5201,Dinner
+2024-07-01,4,Diana,100000,70000.0,Gym Membership,1755,Gym Membership
+2024-07-01,4,Diana,100000,70000.0,Rent,7722,Rent
+2024-07-01,4,Diana,100000,70000.0,Grocery Shopping,3321,Grocery Shopping
+2024-07-01,4,Diana,100000,70000.0,Cab Fare,1056,Cab Fare
+2024-07-01,4,Diana,100000,70000.0,Washing Machine Repair,739,Washing Machine Repair
+2024-07-01,4,Diana,100000,70000.0,Tution fees,9527,Tution fees
+2024-07-01,4,Diana,100000,70000.0,Phone recharge,1902,Phone recharge
+2024-08-01,4,Diana,100000,70000.0,Coffee,1929,Coffee
+2024-08-01,4,Diana,100000,70000.0,Taxi,5697,Taxi
+2024-08-01,4,Diana,100000,70000.0,Dinner,2733,Dinner
+2024-08-01,4,Diana,100000,70000.0,Gym Membership,1841,Gym Membership
+2024-08-01,4,Diana,100000,70000.0,Rent,7474,Rent
+2024-08-01,4,Diana,100000,70000.0,Grocery Shopping,3457,Grocery Shopping
+2024-08-01,4,Diana,100000,70000.0,Cab Fare,1195,Cab Fare
+2024-08-01,4,Diana,100000,70000.0,Washing Machine Repair,472,Washing Machine Repair
+2024-08-01,4,Diana,100000,70000.0,Tution fees,5168,Tution fees
+2024-08-01,4,Diana,100000,70000.0,Phone recharge,1023,Phone recharge
+2024-09-01,4,Diana,100000,70000.0,Coffee,1887,Coffee
+2024-09-01,4,Diana,100000,70000.0,Taxi,5615,Taxi
+2024-09-01,4,Diana,100000,70000.0,Dinner,5577,Dinner
+2024-09-01,4,Diana,100000,70000.0,Gym Membership,1672,Gym Membership
+2024-09-01,4,Diana,100000,70000.0,Rent,7879,Rent
+2024-09-01,4,Diana,100000,70000.0,Grocery Shopping,3468,Grocery Shopping
+2024-09-01,4,Diana,100000,70000.0,Cab Fare,1203,Cab Fare
+2024-09-01,4,Diana,100000,70000.0,Washing Machine Repair,916,Washing Machine Repair
+2024-09-01,4,Diana,100000,70000.0,Tution fees,6557,Tution fees
+2024-09-01,4,Diana,100000,70000.0,Phone recharge,1984,Phone recharge
+2024-10-01,4,Diana,100000,70000.0,Coffee,1635,Coffee
+2024-10-01,4,Diana,100000,70000.0,Taxi,5427,Taxi
+2024-10-01,4,Diana,100000,70000.0,Dinner,4463,Dinner
+2024-10-01,4,Diana,100000,70000.0,Gym Membership,1663,Gym Membership
+2024-10-01,4,Diana,100000,70000.0,Rent,7339,Rent
+2024-10-01,4,Diana,100000,70000.0,Grocery Shopping,3363,Grocery Shopping
+2024-10-01,4,Diana,100000,70000.0,Cab Fare,1287,Cab Fare
+2024-10-01,4,Diana,100000,70000.0,Washing Machine Repair,455,Washing Machine Repair
+2024-10-01,4,Diana,100000,70000.0,Tution fees,10065,Tution fees
+2024-10-01,4,Diana,100000,70000.0,Phone recharge,1055,Phone recharge
+2024-11-01,4,Diana,100000,70000.0,Coffee,1523,Coffee
+2024-11-01,4,Diana,100000,70000.0,Taxi,5869,Taxi
+2024-11-01,4,Diana,100000,70000.0,Dinner,3399,Dinner
+2024-11-01,4,Diana,100000,70000.0,Gym Membership,1926,Gym Membership
+2024-11-01,4,Diana,100000,70000.0,Rent,7103,Rent
+2024-11-01,4,Diana,100000,70000.0,Grocery Shopping,3212,Grocery Shopping
+2024-11-01,4,Diana,100000,70000.0,Cab Fare,1401,Cab Fare
+2024-11-01,4,Diana,100000,70000.0,Washing Machine Repair,399,Washing Machine Repair
+2024-11-01,4,Diana,100000,70000.0,Tution fees,13007,Tution fees
+2024-11-01,4,Diana,100000,70000.0,Phone recharge,1422,Phone recharge
+2024-12-01,4,Diana,100000,70000.0,Coffee,1755,Coffee
+2024-12-01,4,Diana,100000,70000.0,Taxi,5843,Taxi
+2024-12-01,4,Diana,100000,70000.0,Dinner,2792,Dinner
+2024-12-01,4,Diana,100000,70000.0,Gym Membership,1553,Gym Membership
+2024-12-01,4,Diana,100000,70000.0,Rent,7570,Rent
+2024-12-01,4,Diana,100000,70000.0,Grocery Shopping,3811,Grocery Shopping
+2024-12-01,4,Diana,100000,70000.0,Cab Fare,1002,Cab Fare
+2024-12-01,4,Diana,100000,70000.0,Washing Machine Repair,940,Washing Machine Repair
+2024-12-01,4,Diana,100000,70000.0,Tution fees,12202,Tution fees
+2024-12-01,4,Diana,100000,70000.0,Phone recharge,1255,Phone recharge
+2024-01-01,5,Eve,200000,140000.0,Coffee,1834,Coffee
+2024-01-01,5,Eve,200000,140000.0,Taxi,5162,Taxi
+2024-01-01,5,Eve,200000,140000.0,Dinner,4283,Dinner
+2024-01-01,5,Eve,200000,140000.0,Gym Membership,1759,Gym Membership
+2024-01-01,5,Eve,200000,140000.0,Rent,7253,Rent
+2024-01-01,5,Eve,200000,140000.0,Grocery Shopping,3530,Grocery Shopping
+2024-01-01,5,Eve,200000,140000.0,Cab Fare,1139,Cab Fare
+2024-01-01,5,Eve,200000,140000.0,Washing Machine Repair,888,Washing Machine Repair
+2024-01-01,5,Eve,200000,140000.0,Tution fees,11717,Tution fees
+2024-01-01,5,Eve,200000,140000.0,Phone recharge,1844,Phone recharge
+2024-02-01,5,Eve,200000,140000.0,Coffee,1730,Coffee
+2024-02-01,5,Eve,200000,140000.0,Taxi,5014,Taxi
+2024-02-01,5,Eve,200000,140000.0,Dinner,2440,Dinner
+2024-02-01,5,Eve,200000,140000.0,Gym Membership,1510,Gym Membership
+2024-02-01,5,Eve,200000,140000.0,Rent,7721,Rent
+2024-02-01,5,Eve,200000,140000.0,Grocery Shopping,3529,Grocery Shopping
+2024-02-01,5,Eve,200000,140000.0,Cab Fare,1221,Cab Fare
+2024-02-01,5,Eve,200000,140000.0,Washing Machine Repair,812,Washing Machine Repair
+2024-02-01,5,Eve,200000,140000.0,Tution fees,8800,Tution fees
+2024-02-01,5,Eve,200000,140000.0,Phone recharge,1331,Phone recharge
+2024-03-01,5,Eve,200000,140000.0,Coffee,1635,Coffee
+2024-03-01,5,Eve,200000,140000.0,Taxi,5104,Taxi
+2024-03-01,5,Eve,200000,140000.0,Dinner,5605,Dinner
+2024-03-01,5,Eve,200000,140000.0,Gym Membership,1979,Gym Membership
+2024-03-01,5,Eve,200000,140000.0,Rent,7076,Rent
+2024-03-01,5,Eve,200000,140000.0,Grocery Shopping,3335,Grocery Shopping
+2024-03-01,5,Eve,200000,140000.0,Cab Fare,1165,Cab Fare
+2024-03-01,5,Eve,200000,140000.0,Washing Machine Repair,631,Washing Machine Repair
+2024-03-01,5,Eve,200000,140000.0,Tution fees,7637,Tution fees
+2024-03-01,5,Eve,200000,140000.0,Phone recharge,1800,Phone recharge
+2024-04-01,5,Eve,200000,140000.0,Coffee,1672,Coffee
+2024-04-01,5,Eve,200000,140000.0,Taxi,5771,Taxi
+2024-04-01,5,Eve,200000,140000.0,Dinner,5369,Dinner
+2024-04-01,5,Eve,200000,140000.0,Gym Membership,1533,Gym Membership
+2024-04-01,5,Eve,200000,140000.0,Rent,7454,Rent
+2024-04-01,5,Eve,200000,140000.0,Grocery Shopping,3549,Grocery Shopping
+2024-04-01,5,Eve,200000,140000.0,Cab Fare,1312,Cab Fare
+2024-04-01,5,Eve,200000,140000.0,Washing Machine Repair,242,Washing Machine Repair
+2024-04-01,5,Eve,200000,140000.0,Tution fees,9269,Tution fees
+2024-04-01,5,Eve,200000,140000.0,Phone recharge,1933,Phone recharge
+2024-05-01,5,Eve,200000,140000.0,Coffee,1806,Coffee
+2024-05-01,5,Eve,200000,140000.0,Taxi,5608,Taxi
+2024-05-01,5,Eve,200000,140000.0,Dinner,4247,Dinner
+2024-05-01,5,Eve,200000,140000.0,Gym Membership,1707,Gym Membership
+2024-05-01,5,Eve,200000,140000.0,Rent,7762,Rent
+2024-05-01,5,Eve,200000,140000.0,Grocery Shopping,3162,Grocery Shopping
+2024-05-01,5,Eve,200000,140000.0,Cab Fare,1170,Cab Fare
+2024-05-01,5,Eve,200000,140000.0,Washing Machine Repair,234,Washing Machine Repair
+2024-05-01,5,Eve,200000,140000.0,Tution fees,13537,Tution fees
+2024-05-01,5,Eve,200000,140000.0,Phone recharge,1757,Phone recharge
+2024-06-01,5,Eve,200000,140000.0,Coffee,1667,Coffee
+2024-06-01,5,Eve,200000,140000.0,Taxi,5416,Taxi
+2024-06-01,5,Eve,200000,140000.0,Dinner,3073,Dinner
+2024-06-01,5,Eve,200000,140000.0,Gym Membership,1620,Gym Membership
+2024-06-01,5,Eve,200000,140000.0,Rent,7267,Rent
+2024-06-01,5,Eve,200000,140000.0,Grocery Shopping,3235,Grocery Shopping
+2024-06-01,5,Eve,200000,140000.0,Cab Fare,1074,Cab Fare
+2024-06-01,5,Eve,200000,140000.0,Washing Machine Repair,731,Washing Machine Repair
+2024-06-01,5,Eve,200000,140000.0,Tution fees,6336,Tution fees
+2024-06-01,5,Eve,200000,140000.0,Phone recharge,1500,Phone recharge
+2024-07-01,5,Eve,200000,140000.0,Coffee,1911,Coffee
+2024-07-01,5,Eve,200000,140000.0,Taxi,5119,Taxi
+2024-07-01,5,Eve,200000,140000.0,Dinner,5970,Dinner
+2024-07-01,5,Eve,200000,140000.0,Gym Membership,1891,Gym Membership
+2024-07-01,5,Eve,200000,140000.0,Rent,7020,Rent
+2024-07-01,5,Eve,200000,140000.0,Grocery Shopping,3776,Grocery Shopping
+2024-07-01,5,Eve,200000,140000.0,Cab Fare,1374,Cab Fare
+2024-07-01,5,Eve,200000,140000.0,Washing Machine Repair,263,Washing Machine Repair
+2024-07-01,5,Eve,200000,140000.0,Tution fees,11830,Tution fees
+2024-07-01,5,Eve,200000,140000.0,Phone recharge,1679,Phone recharge
+2024-08-01,5,Eve,200000,140000.0,Coffee,1575,Coffee
+2024-08-01,5,Eve,200000,140000.0,Taxi,5865,Taxi
+2024-08-01,5,Eve,200000,140000.0,Dinner,5840,Dinner
+2024-08-01,5,Eve,200000,140000.0,Gym Membership,1664,Gym Membership
+2024-08-01,5,Eve,200000,140000.0,Rent,7976,Rent
+2024-08-01,5,Eve,200000,140000.0,Grocery Shopping,3888,Grocery Shopping
+2024-08-01,5,Eve,200000,140000.0,Cab Fare,1323,Cab Fare
+2024-08-01,5,Eve,200000,140000.0,Washing Machine Repair,664,Washing Machine Repair
+2024-08-01,5,Eve,200000,140000.0,Tution fees,11140,Tution fees
+2024-08-01,5,Eve,200000,140000.0,Phone recharge,1031,Phone recharge
+2024-09-01,5,Eve,200000,140000.0,Coffee,1842,Coffee
+2024-09-01,5,Eve,200000,140000.0,Taxi,5318,Taxi
+2024-09-01,5,Eve,200000,140000.0,Dinner,2514,Dinner
+2024-09-01,5,Eve,200000,140000.0,Gym Membership,1974,Gym Membership
+2024-09-01,5,Eve,200000,140000.0,Rent,7542,Rent
+2024-09-01,5,Eve,200000,140000.0,Grocery Shopping,3973,Grocery Shopping
+2024-09-01,5,Eve,200000,140000.0,Cab Fare,1038,Cab Fare
+2024-09-01,5,Eve,200000,140000.0,Washing Machine Repair,561,Washing Machine Repair
+2024-09-01,5,Eve,200000,140000.0,Tution fees,13931,Tution fees
+2024-09-01,5,Eve,200000,140000.0,Phone recharge,1302,Phone recharge
+2024-10-01,5,Eve,200000,140000.0,Coffee,1689,Coffee
+2024-10-01,5,Eve,200000,140000.0,Taxi,5114,Taxi
+2024-10-01,5,Eve,200000,140000.0,Dinner,3978,Dinner
+2024-10-01,5,Eve,200000,140000.0,Gym Membership,1789,Gym Membership
+2024-10-01,5,Eve,200000,140000.0,Rent,7464,Rent
+2024-10-01,5,Eve,200000,140000.0,Grocery Shopping,3275,Grocery Shopping
+2024-10-01,5,Eve,200000,140000.0,Cab Fare,1309,Cab Fare
+2024-10-01,5,Eve,200000,140000.0,Washing Machine Repair,844,Washing Machine Repair
+2024-10-01,5,Eve,200000,140000.0,Tution fees,6761,Tution fees
+2024-10-01,5,Eve,200000,140000.0,Phone recharge,1523,Phone recharge
+2024-11-01,5,Eve,200000,140000.0,Coffee,1795,Coffee
+2024-11-01,5,Eve,200000,140000.0,Taxi,5860,Taxi
+2024-11-01,5,Eve,200000,140000.0,Dinner,2561,Dinner
+2024-11-01,5,Eve,200000,140000.0,Gym Membership,1947,Gym Membership
+2024-11-01,5,Eve,200000,140000.0,Rent,7769,Rent
+2024-11-01,5,Eve,200000,140000.0,Grocery Shopping,3370,Grocery Shopping
+2024-11-01,5,Eve,200000,140000.0,Cab Fare,1472,Cab Fare
+2024-11-01,5,Eve,200000,140000.0,Washing Machine Repair,686,Washing Machine Repair
+2024-11-01,5,Eve,200000,140000.0,Tution fees,10617,Tution fees
+2024-11-01,5,Eve,200000,140000.0,Phone recharge,1133,Phone recharge
+2024-12-01,5,Eve,200000,140000.0,Coffee,1642,Coffee
+2024-12-01,5,Eve,200000,140000.0,Taxi,5078,Taxi
+2024-12-01,5,Eve,200000,140000.0,Dinner,3309,Dinner
+2024-12-01,5,Eve,200000,140000.0,Gym Membership,1574,Gym Membership
+2024-12-01,5,Eve,200000,140000.0,Rent,7239,Rent
+2024-12-01,5,Eve,200000,140000.0,Grocery Shopping,3076,Grocery Shopping
+2024-12-01,5,Eve,200000,140000.0,Cab Fare,1191,Cab Fare
+2024-12-01,5,Eve,200000,140000.0,Washing Machine Repair,243,Washing Machine Repair
+2024-12-01,5,Eve,200000,140000.0,Tution fees,7902,Tution fees
+2024-12-01,5,Eve,200000,140000.0,Phone recharge,1182,Phone recharge
+2024-01-01,6,Arjun,189000,132300.0,Coffee,1902,Coffee
+2024-01-01,6,Arjun,189000,132300.0,Taxi,5488,Taxi
+2024-01-01,6,Arjun,189000,132300.0,Dinner,5329,Dinner
+2024-01-01,6,Arjun,189000,132300.0,Gym Membership,1604,Gym Membership
+2024-01-01,6,Arjun,189000,132300.0,Rent,7255,Rent
+2024-01-01,6,Arjun,189000,132300.0,Grocery Shopping,3843,Grocery Shopping
+2024-01-01,6,Arjun,189000,132300.0,Cab Fare,1395,Cab Fare
+2024-01-01,6,Arjun,189000,132300.0,Washing Machine Repair,760,Washing Machine Repair
+2024-01-01,6,Arjun,189000,132300.0,Tution fees,8850,Tution fees
+2024-01-01,6,Arjun,189000,132300.0,Phone recharge,1211,Phone recharge
+2024-02-01,6,Arjun,189000,132300.0,Coffee,1514,Coffee
+2024-02-01,6,Arjun,189000,132300.0,Taxi,5279,Taxi
+2024-02-01,6,Arjun,189000,132300.0,Dinner,3746,Dinner
+2024-02-01,6,Arjun,189000,132300.0,Gym Membership,1644,Gym Membership
+2024-02-01,6,Arjun,189000,132300.0,Rent,7075,Rent
+2024-02-01,6,Arjun,189000,132300.0,Grocery Shopping,3624,Grocery Shopping
+2024-02-01,6,Arjun,189000,132300.0,Cab Fare,1057,Cab Fare
+2024-02-01,6,Arjun,189000,132300.0,Washing Machine Repair,752,Washing Machine Repair
+2024-02-01,6,Arjun,189000,132300.0,Tution fees,13420,Tution fees
+2024-02-01,6,Arjun,189000,132300.0,Phone recharge,1367,Phone recharge
+2024-03-01,6,Arjun,189000,132300.0,Coffee,1869,Coffee
+2024-03-01,6,Arjun,189000,132300.0,Taxi,5013,Taxi
+2024-03-01,6,Arjun,189000,132300.0,Dinner,4516,Dinner
+2024-03-01,6,Arjun,189000,132300.0,Gym Membership,1686,Gym Membership
+2024-03-01,6,Arjun,189000,132300.0,Rent,7172,Rent
+2024-03-01,6,Arjun,189000,132300.0,Grocery Shopping,3549,Grocery Shopping
+2024-03-01,6,Arjun,189000,132300.0,Cab Fare,1212,Cab Fare
+2024-03-01,6,Arjun,189000,132300.0,Washing Machine Repair,767,Washing Machine Repair
+2024-03-01,6,Arjun,189000,132300.0,Tution fees,11214,Tution fees
+2024-03-01,6,Arjun,189000,132300.0,Phone recharge,1644,Phone recharge
+2024-04-01,6,Arjun,189000,132300.0,Coffee,1732,Coffee
+2024-04-01,6,Arjun,189000,132300.0,Taxi,5501,Taxi
+2024-04-01,6,Arjun,189000,132300.0,Dinner,2997,Dinner
+2024-04-01,6,Arjun,189000,132300.0,Gym Membership,1975,Gym Membership
+2024-04-01,6,Arjun,189000,132300.0,Rent,7546,Rent
+2024-04-01,6,Arjun,189000,132300.0,Grocery Shopping,3741,Grocery Shopping
+2024-04-01,6,Arjun,189000,132300.0,Cab Fare,1311,Cab Fare
+2024-04-01,6,Arjun,189000,132300.0,Washing Machine Repair,930,Washing Machine Repair
+2024-04-01,6,Arjun,189000,132300.0,Tution fees,7042,Tution fees
+2024-04-01,6,Arjun,189000,132300.0,Phone recharge,1491,Phone recharge
+2024-05-01,6,Arjun,189000,132300.0,Coffee,1536,Coffee
+2024-05-01,6,Arjun,189000,132300.0,Taxi,5132,Taxi
+2024-05-01,6,Arjun,189000,132300.0,Dinner,3053,Dinner
+2024-05-01,6,Arjun,189000,132300.0,Gym Membership,1599,Gym Membership
+2024-05-01,6,Arjun,189000,132300.0,Rent,7175,Rent
+2024-05-01,6,Arjun,189000,132300.0,Grocery Shopping,3968,Grocery Shopping
+2024-05-01,6,Arjun,189000,132300.0,Cab Fare,1285,Cab Fare
+2024-05-01,6,Arjun,189000,132300.0,Washing Machine Repair,445,Washing Machine Repair
+2024-05-01,6,Arjun,189000,132300.0,Tution fees,14062,Tution fees
+2024-05-01,6,Arjun,189000,132300.0,Phone recharge,1626,Phone recharge
+2024-06-01,6,Arjun,189000,132300.0,Coffee,1689,Coffee
+2024-06-01,6,Arjun,189000,132300.0,Taxi,5903,Taxi
+2024-06-01,6,Arjun,189000,132300.0,Dinner,4164,Dinner
+2024-06-01,6,Arjun,189000,132300.0,Gym Membership,1927,Gym Membership
+2024-06-01,6,Arjun,189000,132300.0,Rent,7121,Rent
+2024-06-01,6,Arjun,189000,132300.0,Grocery Shopping,3777,Grocery Shopping
+2024-06-01,6,Arjun,189000,132300.0,Cab Fare,1315,Cab Fare
+2024-06-01,6,Arjun,189000,132300.0,Washing Machine Repair,677,Washing Machine Repair
+2024-06-01,6,Arjun,189000,132300.0,Tution fees,6644,Tution fees
+2024-06-01,6,Arjun,189000,132300.0,Phone recharge,1824,Phone recharge
+2024-07-01,6,Arjun,189000,132300.0,Coffee,1887,Coffee
+2024-07-01,6,Arjun,189000,132300.0,Taxi,5021,Taxi
+2024-07-01,6,Arjun,189000,132300.0,Dinner,5006,Dinner
+2024-07-01,6,Arjun,189000,132300.0,Gym Membership,1993,Gym Membership
+2024-07-01,6,Arjun,189000,132300.0,Rent,7550,Rent
+2024-07-01,6,Arjun,189000,132300.0,Grocery Shopping,3501,Grocery Shopping
+2024-07-01,6,Arjun,189000,132300.0,Cab Fare,1348,Cab Fare
+2024-07-01,6,Arjun,189000,132300.0,Washing Machine Repair,852,Washing Machine Repair
+2024-07-01,6,Arjun,189000,132300.0,Tution fees,10610,Tution fees
+2024-07-01,6,Arjun,189000,132300.0,Phone recharge,1281,Phone recharge
+2024-08-01,6,Arjun,189000,132300.0,Coffee,1922,Coffee
+2024-08-01,6,Arjun,189000,132300.0,Taxi,5951,Taxi
+2024-08-01,6,Arjun,189000,132300.0,Dinner,5127,Dinner
+2024-08-01,6,Arjun,189000,132300.0,Gym Membership,1899,Gym Membership
+2024-08-01,6,Arjun,189000,132300.0,Rent,7938,Rent
+2024-08-01,6,Arjun,189000,132300.0,Grocery Shopping,3141,Grocery Shopping
+2024-08-01,6,Arjun,189000,132300.0,Cab Fare,1265,Cab Fare
+2024-08-01,6,Arjun,189000,132300.0,Washing Machine Repair,1000,Washing Machine Repair
+2024-08-01,6,Arjun,189000,132300.0,Tution fees,13552,Tution fees
+2024-08-01,6,Arjun,189000,132300.0,Phone recharge,1168,Phone recharge
+2024-09-01,6,Arjun,189000,132300.0,Coffee,1545,Coffee
+2024-09-01,6,Arjun,189000,132300.0,Taxi,5219,Taxi
+2024-09-01,6,Arjun,189000,132300.0,Dinner,4590,Dinner
+2024-09-01,6,Arjun,189000,132300.0,Gym Membership,1600,Gym Membership
+2024-09-01,6,Arjun,189000,132300.0,Rent,7505,Rent
+2024-09-01,6,Arjun,189000,132300.0,Grocery Shopping,3777,Grocery Shopping
+2024-09-01,6,Arjun,189000,132300.0,Cab Fare,1008,Cab Fare
+2024-09-01,6,Arjun,189000,132300.0,Washing Machine Repair,435,Washing Machine Repair
+2024-09-01,6,Arjun,189000,132300.0,Tution fees,5172,Tution fees
+2024-09-01,6,Arjun,189000,132300.0,Phone recharge,1941,Phone recharge
+2024-10-01,6,Arjun,189000,132300.0,Coffee,1553,Coffee
+2024-10-01,6,Arjun,189000,132300.0,Taxi,5624,Taxi
+2024-10-01,6,Arjun,189000,132300.0,Dinner,5862,Dinner
+2024-10-01,6,Arjun,189000,132300.0,Gym Membership,1923,Gym Membership
+2024-10-01,6,Arjun,189000,132300.0,Rent,7517,Rent
+2024-10-01,6,Arjun,189000,132300.0,Grocery Shopping,3800,Grocery Shopping
+2024-10-01,6,Arjun,189000,132300.0,Cab Fare,1211,Cab Fare
+2024-10-01,6,Arjun,189000,132300.0,Washing Machine Repair,913,Washing Machine Repair
+2024-10-01,6,Arjun,189000,132300.0,Tution fees,11433,Tution fees
+2024-10-01,6,Arjun,189000,132300.0,Phone recharge,1799,Phone recharge
+2024-11-01,6,Arjun,189000,132300.0,Coffee,1594,Coffee
+2024-11-01,6,Arjun,189000,132300.0,Taxi,5521,Taxi
+2024-11-01,6,Arjun,189000,132300.0,Dinner,4224,Dinner
+2024-11-01,6,Arjun,189000,132300.0,Gym Membership,1509,Gym Membership
+2024-11-01,6,Arjun,189000,132300.0,Rent,7339,Rent
+2024-11-01,6,Arjun,189000,132300.0,Grocery Shopping,3330,Grocery Shopping
+2024-11-01,6,Arjun,189000,132300.0,Cab Fare,1312,Cab Fare
+2024-11-01,6,Arjun,189000,132300.0,Washing Machine Repair,805,Washing Machine Repair
+2024-11-01,6,Arjun,189000,132300.0,Tution fees,12149,Tution fees
+2024-11-01,6,Arjun,189000,132300.0,Phone recharge,1435,Phone recharge
+2024-12-01,6,Arjun,189000,132300.0,Coffee,1874,Coffee
+2024-12-01,6,Arjun,189000,132300.0,Taxi,5063,Taxi
+2024-12-01,6,Arjun,189000,132300.0,Dinner,5823,Dinner
+2024-12-01,6,Arjun,189000,132300.0,Gym Membership,1676,Gym Membership
+2024-12-01,6,Arjun,189000,132300.0,Rent,7632,Rent
+2024-12-01,6,Arjun,189000,132300.0,Grocery Shopping,3658,Grocery Shopping
+2024-12-01,6,Arjun,189000,132300.0,Cab Fare,1075,Cab Fare
+2024-12-01,6,Arjun,189000,132300.0,Washing Machine Repair,659,Washing Machine Repair
+2024-12-01,6,Arjun,189000,132300.0,Tution fees,13954,Tution fees
+2024-12-01,6,Arjun,189000,132300.0,Phone recharge,1092,Phone recharge
+2024-01-01,7,Sahil,220000,154000.0,Coffee,1569,Coffee
+2024-01-01,7,Sahil,220000,154000.0,Taxi,5995,Taxi
+2024-01-01,7,Sahil,220000,154000.0,Dinner,5933,Dinner
+2024-01-01,7,Sahil,220000,154000.0,Gym Membership,1825,Gym Membership
+2024-01-01,7,Sahil,220000,154000.0,Rent,7690,Rent
+2024-01-01,7,Sahil,220000,154000.0,Grocery Shopping,3552,Grocery Shopping
+2024-01-01,7,Sahil,220000,154000.0,Cab Fare,1263,Cab Fare
+2024-01-01,7,Sahil,220000,154000.0,Washing Machine Repair,835,Washing Machine Repair
+2024-01-01,7,Sahil,220000,154000.0,Tution fees,5726,Tution fees
+2024-01-01,7,Sahil,220000,154000.0,Phone recharge,1067,Phone recharge
+2024-02-01,7,Sahil,220000,154000.0,Coffee,1953,Coffee
+2024-02-01,7,Sahil,220000,154000.0,Taxi,5446,Taxi
+2024-02-01,7,Sahil,220000,154000.0,Dinner,5454,Dinner
+2024-02-01,7,Sahil,220000,154000.0,Gym Membership,1786,Gym Membership
+2024-02-01,7,Sahil,220000,154000.0,Rent,7177,Rent
+2024-02-01,7,Sahil,220000,154000.0,Grocery Shopping,3755,Grocery Shopping
+2024-02-01,7,Sahil,220000,154000.0,Cab Fare,1294,Cab Fare
+2024-02-01,7,Sahil,220000,154000.0,Washing Machine Repair,837,Washing Machine Repair
+2024-02-01,7,Sahil,220000,154000.0,Tution fees,9169,Tution fees
+2024-02-01,7,Sahil,220000,154000.0,Phone recharge,1686,Phone recharge
+2024-03-01,7,Sahil,220000,154000.0,Coffee,1879,Coffee
+2024-03-01,7,Sahil,220000,154000.0,Taxi,5242,Taxi
+2024-03-01,7,Sahil,220000,154000.0,Dinner,3181,Dinner
+2024-03-01,7,Sahil,220000,154000.0,Gym Membership,1831,Gym Membership
+2024-03-01,7,Sahil,220000,154000.0,Rent,7252,Rent
+2024-03-01,7,Sahil,220000,154000.0,Grocery Shopping,3295,Grocery Shopping
+2024-03-01,7,Sahil,220000,154000.0,Cab Fare,1211,Cab Fare
+2024-03-01,7,Sahil,220000,154000.0,Washing Machine Repair,976,Washing Machine Repair
+2024-03-01,7,Sahil,220000,154000.0,Tution fees,14422,Tution fees
+2024-03-01,7,Sahil,220000,154000.0,Phone recharge,1708,Phone recharge
+2024-04-01,7,Sahil,220000,154000.0,Coffee,1942,Coffee
+2024-04-01,7,Sahil,220000,154000.0,Taxi,5908,Taxi
+2024-04-01,7,Sahil,220000,154000.0,Dinner,3806,Dinner
+2024-04-01,7,Sahil,220000,154000.0,Gym Membership,1571,Gym Membership
+2024-04-01,7,Sahil,220000,154000.0,Rent,7079,Rent
+2024-04-01,7,Sahil,220000,154000.0,Grocery Shopping,3330,Grocery Shopping
+2024-04-01,7,Sahil,220000,154000.0,Cab Fare,1429,Cab Fare
+2024-04-01,7,Sahil,220000,154000.0,Washing Machine Repair,417,Washing Machine Repair
+2024-04-01,7,Sahil,220000,154000.0,Tution fees,13238,Tution fees
+2024-04-01,7,Sahil,220000,154000.0,Phone recharge,1752,Phone recharge
+2024-05-01,7,Sahil,220000,154000.0,Coffee,1792,Coffee
+2024-05-01,7,Sahil,220000,154000.0,Taxi,5010,Taxi
+2024-05-01,7,Sahil,220000,154000.0,Dinner,5120,Dinner
+2024-05-01,7,Sahil,220000,154000.0,Gym Membership,1780,Gym Membership
+2024-05-01,7,Sahil,220000,154000.0,Rent,7360,Rent
+2024-05-01,7,Sahil,220000,154000.0,Grocery Shopping,3818,Grocery Shopping
+2024-05-01,7,Sahil,220000,154000.0,Cab Fare,1482,Cab Fare
+2024-05-01,7,Sahil,220000,154000.0,Washing Machine Repair,315,Washing Machine Repair
+2024-05-01,7,Sahil,220000,154000.0,Tution fees,9513,Tution fees
+2024-05-01,7,Sahil,220000,154000.0,Phone recharge,1281,Phone recharge
+2024-06-01,7,Sahil,220000,154000.0,Coffee,1820,Coffee
+2024-06-01,7,Sahil,220000,154000.0,Taxi,5483,Taxi
+2024-06-01,7,Sahil,220000,154000.0,Dinner,2894,Dinner
+2024-06-01,7,Sahil,220000,154000.0,Gym Membership,1943,Gym Membership
+2024-06-01,7,Sahil,220000,154000.0,Rent,7398,Rent
+2024-06-01,7,Sahil,220000,154000.0,Grocery Shopping,3822,Grocery Shopping
+2024-06-01,7,Sahil,220000,154000.0,Cab Fare,1345,Cab Fare
+2024-06-01,7,Sahil,220000,154000.0,Washing Machine Repair,626,Washing Machine Repair
+2024-06-01,7,Sahil,220000,154000.0,Tution fees,12790,Tution fees
+2024-06-01,7,Sahil,220000,154000.0,Phone recharge,1666,Phone recharge
+2024-07-01,7,Sahil,220000,154000.0,Coffee,1508,Coffee
+2024-07-01,7,Sahil,220000,154000.0,Taxi,5365,Taxi
+2024-07-01,7,Sahil,220000,154000.0,Dinner,4273,Dinner
+2024-07-01,7,Sahil,220000,154000.0,Gym Membership,1917,Gym Membership
+2024-07-01,7,Sahil,220000,154000.0,Rent,7526,Rent
+2024-07-01,7,Sahil,220000,154000.0,Grocery Shopping,3984,Grocery Shopping
+2024-07-01,7,Sahil,220000,154000.0,Cab Fare,1343,Cab Fare
+2024-07-01,7,Sahil,220000,154000.0,Washing Machine Repair,325,Washing Machine Repair
+2024-07-01,7,Sahil,220000,154000.0,Tution fees,12597,Tution fees
+2024-07-01,7,Sahil,220000,154000.0,Phone recharge,1143,Phone recharge
+2024-08-01,7,Sahil,220000,154000.0,Coffee,1811,Coffee
+2024-08-01,7,Sahil,220000,154000.0,Taxi,5778,Taxi
+2024-08-01,7,Sahil,220000,154000.0,Dinner,3326,Dinner
+2024-08-01,7,Sahil,220000,154000.0,Gym Membership,1952,Gym Membership
+2024-08-01,7,Sahil,220000,154000.0,Rent,7083,Rent
+2024-08-01,7,Sahil,220000,154000.0,Grocery Shopping,3611,Grocery Shopping
+2024-08-01,7,Sahil,220000,154000.0,Cab Fare,1134,Cab Fare
+2024-08-01,7,Sahil,220000,154000.0,Washing Machine Repair,347,Washing Machine Repair
+2024-08-01,7,Sahil,220000,154000.0,Tution fees,5228,Tution fees
+2024-08-01,7,Sahil,220000,154000.0,Phone recharge,1342,Phone recharge
+2024-09-01,7,Sahil,220000,154000.0,Coffee,1932,Coffee
+2024-09-01,7,Sahil,220000,154000.0,Taxi,5275,Taxi
+2024-09-01,7,Sahil,220000,154000.0,Dinner,3923,Dinner
+2024-09-01,7,Sahil,220000,154000.0,Gym Membership,1940,Gym Membership
+2024-09-01,7,Sahil,220000,154000.0,Rent,7908,Rent
+2024-09-01,7,Sahil,220000,154000.0,Grocery Shopping,3844,Grocery Shopping
+2024-09-01,7,Sahil,220000,154000.0,Cab Fare,1353,Cab Fare
+2024-09-01,7,Sahil,220000,154000.0,Washing Machine Repair,525,Washing Machine Repair
+2024-09-01,7,Sahil,220000,154000.0,Tution fees,12239,Tution fees
+2024-09-01,7,Sahil,220000,154000.0,Phone recharge,1101,Phone recharge
+2024-10-01,7,Sahil,220000,154000.0,Coffee,1663,Coffee
+2024-10-01,7,Sahil,220000,154000.0,Taxi,5659,Taxi
+2024-10-01,7,Sahil,220000,154000.0,Dinner,4421,Dinner
+2024-10-01,7,Sahil,220000,154000.0,Gym Membership,1681,Gym Membership
+2024-10-01,7,Sahil,220000,154000.0,Rent,7573,Rent
+2024-10-01,7,Sahil,220000,154000.0,Grocery Shopping,3022,Grocery Shopping
+2024-10-01,7,Sahil,220000,154000.0,Cab Fare,1199,Cab Fare
+2024-10-01,7,Sahil,220000,154000.0,Washing Machine Repair,682,Washing Machine Repair
+2024-10-01,7,Sahil,220000,154000.0,Tution fees,13008,Tution fees
+2024-10-01,7,Sahil,220000,154000.0,Phone recharge,1872,Phone recharge
+2024-11-01,7,Sahil,220000,154000.0,Coffee,1834,Coffee
+2024-11-01,7,Sahil,220000,154000.0,Taxi,5127,Taxi
+2024-11-01,7,Sahil,220000,154000.0,Dinner,3488,Dinner
+2024-11-01,7,Sahil,220000,154000.0,Gym Membership,1522,Gym Membership
+2024-11-01,7,Sahil,220000,154000.0,Rent,7262,Rent
+2024-11-01,7,Sahil,220000,154000.0,Grocery Shopping,3943,Grocery Shopping
+2024-11-01,7,Sahil,220000,154000.0,Cab Fare,1030,Cab Fare
+2024-11-01,7,Sahil,220000,154000.0,Washing Machine Repair,285,Washing Machine Repair
+2024-11-01,7,Sahil,220000,154000.0,Tution fees,14967,Tution fees
+2024-11-01,7,Sahil,220000,154000.0,Phone recharge,1430,Phone recharge
+2024-12-01,7,Sahil,220000,154000.0,Coffee,1857,Coffee
+2024-12-01,7,Sahil,220000,154000.0,Taxi,5726,Taxi
+2024-12-01,7,Sahil,220000,154000.0,Dinner,4176,Dinner
+2024-12-01,7,Sahil,220000,154000.0,Gym Membership,1879,Gym Membership
+2024-12-01,7,Sahil,220000,154000.0,Rent,7331,Rent
+2024-12-01,7,Sahil,220000,154000.0,Grocery Shopping,4000,Grocery Shopping
+2024-12-01,7,Sahil,220000,154000.0,Cab Fare,1146,Cab Fare
+2024-12-01,7,Sahil,220000,154000.0,Washing Machine Repair,802,Washing Machine Repair
+2024-12-01,7,Sahil,220000,154000.0,Tution fees,13401,Tution fees
+2024-12-01,7,Sahil,220000,154000.0,Phone recharge,1591,Phone recharge
+2024-01-01,8,Poojal,130000,91000.0,Coffee,1844,Coffee
+2024-01-01,8,Poojal,130000,91000.0,Taxi,5049,Taxi
+2024-01-01,8,Poojal,130000,91000.0,Dinner,2446,Dinner
+2024-01-01,8,Poojal,130000,91000.0,Gym Membership,1608,Gym Membership
+2024-01-01,8,Poojal,130000,91000.0,Rent,7360,Rent
+2024-01-01,8,Poojal,130000,91000.0,Grocery Shopping,3929,Grocery Shopping
+2024-01-01,8,Poojal,130000,91000.0,Cab Fare,1419,Cab Fare
+2024-01-01,8,Poojal,130000,91000.0,Washing Machine Repair,668,Washing Machine Repair
+2024-01-01,8,Poojal,130000,91000.0,Tution fees,14254,Tution fees
+2024-01-01,8,Poojal,130000,91000.0,Phone recharge,1440,Phone recharge
+2024-02-01,8,Poojal,130000,91000.0,Coffee,1721,Coffee
+2024-02-01,8,Poojal,130000,91000.0,Taxi,5107,Taxi
+2024-02-01,8,Poojal,130000,91000.0,Dinner,3406,Dinner
+2024-02-01,8,Poojal,130000,91000.0,Gym Membership,1600,Gym Membership
+2024-02-01,8,Poojal,130000,91000.0,Rent,7577,Rent
+2024-02-01,8,Poojal,130000,91000.0,Grocery Shopping,3446,Grocery Shopping
+2024-02-01,8,Poojal,130000,91000.0,Cab Fare,1240,Cab Fare
+2024-02-01,8,Poojal,130000,91000.0,Washing Machine Repair,615,Washing Machine Repair
+2024-02-01,8,Poojal,130000,91000.0,Tution fees,7973,Tution fees
+2024-02-01,8,Poojal,130000,91000.0,Phone recharge,1096,Phone recharge
+2024-03-01,8,Poojal,130000,91000.0,Coffee,1886,Coffee
+2024-03-01,8,Poojal,130000,91000.0,Taxi,5660,Taxi
+2024-03-01,8,Poojal,130000,91000.0,Dinner,2309,Dinner
+2024-03-01,8,Poojal,130000,91000.0,Gym Membership,1708,Gym Membership
+2024-03-01,8,Poojal,130000,91000.0,Rent,7435,Rent
+2024-03-01,8,Poojal,130000,91000.0,Grocery Shopping,3200,Grocery Shopping
+2024-03-01,8,Poojal,130000,91000.0,Cab Fare,1045,Cab Fare
+2024-03-01,8,Poojal,130000,91000.0,Washing Machine Repair,292,Washing Machine Repair
+2024-03-01,8,Poojal,130000,91000.0,Tution fees,14853,Tution fees
+2024-03-01,8,Poojal,130000,91000.0,Phone recharge,1833,Phone recharge
+2024-04-01,8,Poojal,130000,91000.0,Coffee,1908,Coffee
+2024-04-01,8,Poojal,130000,91000.0,Taxi,5842,Taxi
+2024-04-01,8,Poojal,130000,91000.0,Dinner,5867,Dinner
+2024-04-01,8,Poojal,130000,91000.0,Gym Membership,1810,Gym Membership
+2024-04-01,8,Poojal,130000,91000.0,Rent,7536,Rent
+2024-04-01,8,Poojal,130000,91000.0,Grocery Shopping,3531,Grocery Shopping
+2024-04-01,8,Poojal,130000,91000.0,Cab Fare,1280,Cab Fare
+2024-04-01,8,Poojal,130000,91000.0,Washing Machine Repair,595,Washing Machine Repair
+2024-04-01,8,Poojal,130000,91000.0,Tution fees,8548,Tution fees
+2024-04-01,8,Poojal,130000,91000.0,Phone recharge,1829,Phone recharge
+2024-05-01,8,Poojal,130000,91000.0,Coffee,1634,Coffee
+2024-05-01,8,Poojal,130000,91000.0,Taxi,5983,Taxi
+2024-05-01,8,Poojal,130000,91000.0,Dinner,2137,Dinner
+2024-05-01,8,Poojal,130000,91000.0,Gym Membership,1657,Gym Membership
+2024-05-01,8,Poojal,130000,91000.0,Rent,7514,Rent
+2024-05-01,8,Poojal,130000,91000.0,Grocery Shopping,3702,Grocery Shopping
+2024-05-01,8,Poojal,130000,91000.0,Cab Fare,1476,Cab Fare
+2024-05-01,8,Poojal,130000,91000.0,Washing Machine Repair,444,Washing Machine Repair
+2024-05-01,8,Poojal,130000,91000.0,Tution fees,8775,Tution fees
+2024-05-01,8,Poojal,130000,91000.0,Phone recharge,1866,Phone recharge
+2024-06-01,8,Poojal,130000,91000.0,Coffee,1794,Coffee
+2024-06-01,8,Poojal,130000,91000.0,Taxi,5503,Taxi
+2024-06-01,8,Poojal,130000,91000.0,Dinner,5989,Dinner
+2024-06-01,8,Poojal,130000,91000.0,Gym Membership,1969,Gym Membership
+2024-06-01,8,Poojal,130000,91000.0,Rent,7733,Rent
+2024-06-01,8,Poojal,130000,91000.0,Grocery Shopping,3600,Grocery Shopping
+2024-06-01,8,Poojal,130000,91000.0,Cab Fare,1461,Cab Fare
+2024-06-01,8,Poojal,130000,91000.0,Washing Machine Repair,477,Washing Machine Repair
+2024-06-01,8,Poojal,130000,91000.0,Tution fees,7760,Tution fees
+2024-06-01,8,Poojal,130000,91000.0,Phone recharge,1287,Phone recharge
+2024-07-01,8,Poojal,130000,91000.0,Coffee,1802,Coffee
+2024-07-01,8,Poojal,130000,91000.0,Taxi,5416,Taxi
+2024-07-01,8,Poojal,130000,91000.0,Dinner,2392,Dinner
+2024-07-01,8,Poojal,130000,91000.0,Gym Membership,1749,Gym Membership
+2024-07-01,8,Poojal,130000,91000.0,Rent,7019,Rent
+2024-07-01,8,Poojal,130000,91000.0,Grocery Shopping,3204,Grocery Shopping
+2024-07-01,8,Poojal,130000,91000.0,Cab Fare,1151,Cab Fare
+2024-07-01,8,Poojal,130000,91000.0,Washing Machine Repair,561,Washing Machine Repair
+2024-07-01,8,Poojal,130000,91000.0,Tution fees,10570,Tution fees
+2024-07-01,8,Poojal,130000,91000.0,Phone recharge,1427,Phone recharge
+2024-08-01,8,Poojal,130000,91000.0,Coffee,1756,Coffee
+2024-08-01,8,Poojal,130000,91000.0,Taxi,5775,Taxi
+2024-08-01,8,Poojal,130000,91000.0,Dinner,4034,Dinner
+2024-08-01,8,Poojal,130000,91000.0,Gym Membership,1863,Gym Membership
+2024-08-01,8,Poojal,130000,91000.0,Rent,7633,Rent
+2024-08-01,8,Poojal,130000,91000.0,Grocery Shopping,3750,Grocery Shopping
+2024-08-01,8,Poojal,130000,91000.0,Cab Fare,1098,Cab Fare
+2024-08-01,8,Poojal,130000,91000.0,Washing Machine Repair,228,Washing Machine Repair
+2024-08-01,8,Poojal,130000,91000.0,Tution fees,13369,Tution fees
+2024-08-01,8,Poojal,130000,91000.0,Phone recharge,1470,Phone recharge
+2024-09-01,8,Poojal,130000,91000.0,Coffee,1987,Coffee
+2024-09-01,8,Poojal,130000,91000.0,Taxi,5627,Taxi
+2024-09-01,8,Poojal,130000,91000.0,Dinner,5855,Dinner
+2024-09-01,8,Poojal,130000,91000.0,Gym Membership,1984,Gym Membership
+2024-09-01,8,Poojal,130000,91000.0,Rent,7403,Rent
+2024-09-01,8,Poojal,130000,91000.0,Grocery Shopping,3133,Grocery Shopping
+2024-09-01,8,Poojal,130000,91000.0,Cab Fare,1254,Cab Fare
+2024-09-01,8,Poojal,130000,91000.0,Washing Machine Repair,272,Washing Machine Repair
+2024-09-01,8,Poojal,130000,91000.0,Tution fees,7578,Tution fees
+2024-09-01,8,Poojal,130000,91000.0,Phone recharge,1268,Phone recharge
+2024-10-01,8,Poojal,130000,91000.0,Coffee,1787,Coffee
+2024-10-01,8,Poojal,130000,91000.0,Taxi,5890,Taxi
+2024-10-01,8,Poojal,130000,91000.0,Dinner,5955,Dinner
+2024-10-01,8,Poojal,130000,91000.0,Gym Membership,1577,Gym Membership
+2024-10-01,8,Poojal,130000,91000.0,Rent,7814,Rent
+2024-10-01,8,Poojal,130000,91000.0,Grocery Shopping,3577,Grocery Shopping
+2024-10-01,8,Poojal,130000,91000.0,Cab Fare,1413,Cab Fare
+2024-10-01,8,Poojal,130000,91000.0,Washing Machine Repair,221,Washing Machine Repair
+2024-10-01,8,Poojal,130000,91000.0,Tution fees,6161,Tution fees
+2024-10-01,8,Poojal,130000,91000.0,Phone recharge,1748,Phone recharge
+2024-11-01,8,Poojal,130000,91000.0,Coffee,1790,Coffee
+2024-11-01,8,Poojal,130000,91000.0,Taxi,5461,Taxi
+2024-11-01,8,Poojal,130000,91000.0,Dinner,3070,Dinner
+2024-11-01,8,Poojal,130000,91000.0,Gym Membership,1956,Gym Membership
+2024-11-01,8,Poojal,130000,91000.0,Rent,7429,Rent
+2024-11-01,8,Poojal,130000,91000.0,Grocery Shopping,3021,Grocery Shopping
+2024-11-01,8,Poojal,130000,91000.0,Cab Fare,1495,Cab Fare
+2024-11-01,8,Poojal,130000,91000.0,Washing Machine Repair,421,Washing Machine Repair
+2024-11-01,8,Poojal,130000,91000.0,Tution fees,6606,Tution fees
+2024-11-01,8,Poojal,130000,91000.0,Phone recharge,1383,Phone recharge
+2024-12-01,8,Poojal,130000,91000.0,Coffee,1924,Coffee
+2024-12-01,8,Poojal,130000,91000.0,Taxi,5428,Taxi
+2024-12-01,8,Poojal,130000,91000.0,Dinner,2129,Dinner
+2024-12-01,8,Poojal,130000,91000.0,Gym Membership,1795,Gym Membership
+2024-12-01,8,Poojal,130000,91000.0,Rent,7408,Rent
+2024-12-01,8,Poojal,130000,91000.0,Grocery Shopping,3278,Grocery Shopping
+2024-12-01,8,Poojal,130000,91000.0,Cab Fare,1111,Cab Fare
+2024-12-01,8,Poojal,130000,91000.0,Washing Machine Repair,347,Washing Machine Repair
+2024-12-01,8,Poojal,130000,91000.0,Tution fees,5807,Tution fees
+2024-12-01,8,Poojal,130000,91000.0,Phone recharge,1279,Phone recharge
+2024-01-01,9,Dhruv,190000,133000.0,Coffee,1956,Coffee
+2024-01-01,9,Dhruv,190000,133000.0,Taxi,5431,Taxi
+2024-01-01,9,Dhruv,190000,133000.0,Dinner,2887,Dinner
+2024-01-01,9,Dhruv,190000,133000.0,Gym Membership,1675,Gym Membership
+2024-01-01,9,Dhruv,190000,133000.0,Rent,7880,Rent
+2024-01-01,9,Dhruv,190000,133000.0,Grocery Shopping,3636,Grocery Shopping
+2024-01-01,9,Dhruv,190000,133000.0,Cab Fare,1059,Cab Fare
+2024-01-01,9,Dhruv,190000,133000.0,Washing Machine Repair,337,Washing Machine Repair
+2024-01-01,9,Dhruv,190000,133000.0,Tution fees,10997,Tution fees
+2024-01-01,9,Dhruv,190000,133000.0,Phone recharge,1732,Phone recharge
+2024-02-01,9,Dhruv,190000,133000.0,Coffee,1970,Coffee
+2024-02-01,9,Dhruv,190000,133000.0,Taxi,5785,Taxi
+2024-02-01,9,Dhruv,190000,133000.0,Dinner,4301,Dinner
+2024-02-01,9,Dhruv,190000,133000.0,Gym Membership,1634,Gym Membership
+2024-02-01,9,Dhruv,190000,133000.0,Rent,7650,Rent
+2024-02-01,9,Dhruv,190000,133000.0,Grocery Shopping,3492,Grocery Shopping
+2024-02-01,9,Dhruv,190000,133000.0,Cab Fare,1376,Cab Fare
+2024-02-01,9,Dhruv,190000,133000.0,Washing Machine Repair,456,Washing Machine Repair
+2024-02-01,9,Dhruv,190000,133000.0,Tution fees,11465,Tution fees
+2024-02-01,9,Dhruv,190000,133000.0,Phone recharge,1817,Phone recharge
+2024-03-01,9,Dhruv,190000,133000.0,Coffee,1539,Coffee
+2024-03-01,9,Dhruv,190000,133000.0,Taxi,5982,Taxi
+2024-03-01,9,Dhruv,190000,133000.0,Dinner,4462,Dinner
+2024-03-01,9,Dhruv,190000,133000.0,Gym Membership,1946,Gym Membership
+2024-03-01,9,Dhruv,190000,133000.0,Rent,7369,Rent
+2024-03-01,9,Dhruv,190000,133000.0,Grocery Shopping,3814,Grocery Shopping
+2024-03-01,9,Dhruv,190000,133000.0,Cab Fare,1349,Cab Fare
+2024-03-01,9,Dhruv,190000,133000.0,Washing Machine Repair,895,Washing Machine Repair
+2024-03-01,9,Dhruv,190000,133000.0,Tution fees,12308,Tution fees
+2024-03-01,9,Dhruv,190000,133000.0,Phone recharge,1760,Phone recharge
+2024-04-01,9,Dhruv,190000,133000.0,Coffee,1593,Coffee
+2024-04-01,9,Dhruv,190000,133000.0,Taxi,5821,Taxi
+2024-04-01,9,Dhruv,190000,133000.0,Dinner,5377,Dinner
+2024-04-01,9,Dhruv,190000,133000.0,Gym Membership,1651,Gym Membership
+2024-04-01,9,Dhruv,190000,133000.0,Rent,7118,Rent
+2024-04-01,9,Dhruv,190000,133000.0,Grocery Shopping,3729,Grocery Shopping
+2024-04-01,9,Dhruv,190000,133000.0,Cab Fare,1255,Cab Fare
+2024-04-01,9,Dhruv,190000,133000.0,Washing Machine Repair,752,Washing Machine Repair
+2024-04-01,9,Dhruv,190000,133000.0,Tution fees,8823,Tution fees
+2024-04-01,9,Dhruv,190000,133000.0,Phone recharge,1088,Phone recharge
+2024-05-01,9,Dhruv,190000,133000.0,Coffee,1773,Coffee
+2024-05-01,9,Dhruv,190000,133000.0,Taxi,5575,Taxi
+2024-05-01,9,Dhruv,190000,133000.0,Dinner,5755,Dinner
+2024-05-01,9,Dhruv,190000,133000.0,Gym Membership,1901,Gym Membership
+2024-05-01,9,Dhruv,190000,133000.0,Rent,7308,Rent
+2024-05-01,9,Dhruv,190000,133000.0,Grocery Shopping,3023,Grocery Shopping
+2024-05-01,9,Dhruv,190000,133000.0,Cab Fare,1034,Cab Fare
+2024-05-01,9,Dhruv,190000,133000.0,Washing Machine Repair,227,Washing Machine Repair
+2024-05-01,9,Dhruv,190000,133000.0,Tution fees,11679,Tution fees
+2024-05-01,9,Dhruv,190000,133000.0,Phone recharge,1153,Phone recharge
+2024-06-01,9,Dhruv,190000,133000.0,Coffee,1932,Coffee
+2024-06-01,9,Dhruv,190000,133000.0,Taxi,5820,Taxi
+2024-06-01,9,Dhruv,190000,133000.0,Dinner,5973,Dinner
+2024-06-01,9,Dhruv,190000,133000.0,Gym Membership,1501,Gym Membership
+2024-06-01,9,Dhruv,190000,133000.0,Rent,7541,Rent
+2024-06-01,9,Dhruv,190000,133000.0,Grocery Shopping,3271,Grocery Shopping
+2024-06-01,9,Dhruv,190000,133000.0,Cab Fare,1274,Cab Fare
+2024-06-01,9,Dhruv,190000,133000.0,Washing Machine Repair,852,Washing Machine Repair
+2024-06-01,9,Dhruv,190000,133000.0,Tution fees,9497,Tution fees
+2024-06-01,9,Dhruv,190000,133000.0,Phone recharge,1428,Phone recharge
+2024-07-01,9,Dhruv,190000,133000.0,Coffee,1741,Coffee
+2024-07-01,9,Dhruv,190000,133000.0,Taxi,5392,Taxi
+2024-07-01,9,Dhruv,190000,133000.0,Dinner,3578,Dinner
+2024-07-01,9,Dhruv,190000,133000.0,Gym Membership,1917,Gym Membership
+2024-07-01,9,Dhruv,190000,133000.0,Rent,7892,Rent
+2024-07-01,9,Dhruv,190000,133000.0,Grocery Shopping,3622,Grocery Shopping
+2024-07-01,9,Dhruv,190000,133000.0,Cab Fare,1117,Cab Fare
+2024-07-01,9,Dhruv,190000,133000.0,Washing Machine Repair,507,Washing Machine Repair
+2024-07-01,9,Dhruv,190000,133000.0,Tution fees,10925,Tution fees
+2024-07-01,9,Dhruv,190000,133000.0,Phone recharge,1615,Phone recharge
+2024-08-01,9,Dhruv,190000,133000.0,Coffee,1940,Coffee
+2024-08-01,9,Dhruv,190000,133000.0,Taxi,5746,Taxi
+2024-08-01,9,Dhruv,190000,133000.0,Dinner,5006,Dinner
+2024-08-01,9,Dhruv,190000,133000.0,Gym Membership,1860,Gym Membership
+2024-08-01,9,Dhruv,190000,133000.0,Rent,7033,Rent
+2024-08-01,9,Dhruv,190000,133000.0,Grocery Shopping,3876,Grocery Shopping
+2024-08-01,9,Dhruv,190000,133000.0,Cab Fare,1445,Cab Fare
+2024-08-01,9,Dhruv,190000,133000.0,Washing Machine Repair,769,Washing Machine Repair
+2024-08-01,9,Dhruv,190000,133000.0,Tution fees,13856,Tution fees
+2024-08-01,9,Dhruv,190000,133000.0,Phone recharge,1662,Phone recharge
+2024-09-01,9,Dhruv,190000,133000.0,Coffee,1895,Coffee
+2024-09-01,9,Dhruv,190000,133000.0,Taxi,5134,Taxi
+2024-09-01,9,Dhruv,190000,133000.0,Dinner,3275,Dinner
+2024-09-01,9,Dhruv,190000,133000.0,Gym Membership,1937,Gym Membership
+2024-09-01,9,Dhruv,190000,133000.0,Rent,7398,Rent
+2024-09-01,9,Dhruv,190000,133000.0,Grocery Shopping,3144,Grocery Shopping
+2024-09-01,9,Dhruv,190000,133000.0,Cab Fare,1173,Cab Fare
+2024-09-01,9,Dhruv,190000,133000.0,Washing Machine Repair,582,Washing Machine Repair
+2024-09-01,9,Dhruv,190000,133000.0,Tution fees,10269,Tution fees
+2024-09-01,9,Dhruv,190000,133000.0,Phone recharge,1452,Phone recharge
+2024-10-01,9,Dhruv,190000,133000.0,Coffee,1641,Coffee
+2024-10-01,9,Dhruv,190000,133000.0,Taxi,5826,Taxi
+2024-10-01,9,Dhruv,190000,133000.0,Dinner,2938,Dinner
+2024-10-01,9,Dhruv,190000,133000.0,Gym Membership,1684,Gym Membership
+2024-10-01,9,Dhruv,190000,133000.0,Rent,7557,Rent
+2024-10-01,9,Dhruv,190000,133000.0,Grocery Shopping,3366,Grocery Shopping
+2024-10-01,9,Dhruv,190000,133000.0,Cab Fare,1036,Cab Fare
+2024-10-01,9,Dhruv,190000,133000.0,Washing Machine Repair,875,Washing Machine Repair
+2024-10-01,9,Dhruv,190000,133000.0,Tution fees,9522,Tution fees
+2024-10-01,9,Dhruv,190000,133000.0,Phone recharge,1831,Phone recharge
+2024-11-01,9,Dhruv,190000,133000.0,Coffee,1620,Coffee
+2024-11-01,9,Dhruv,190000,133000.0,Taxi,5825,Taxi
+2024-11-01,9,Dhruv,190000,133000.0,Dinner,2797,Dinner
+2024-11-01,9,Dhruv,190000,133000.0,Gym Membership,1776,Gym Membership
+2024-11-01,9,Dhruv,190000,133000.0,Rent,7700,Rent
+2024-11-01,9,Dhruv,190000,133000.0,Grocery Shopping,3686,Grocery Shopping
+2024-11-01,9,Dhruv,190000,133000.0,Cab Fare,1426,Cab Fare
+2024-11-01,9,Dhruv,190000,133000.0,Washing Machine Repair,215,Washing Machine Repair
+2024-11-01,9,Dhruv,190000,133000.0,Tution fees,11284,Tution fees
+2024-11-01,9,Dhruv,190000,133000.0,Phone recharge,1779,Phone recharge
+2024-12-01,9,Dhruv,190000,133000.0,Coffee,1766,Coffee
+2024-12-01,9,Dhruv,190000,133000.0,Taxi,5747,Taxi
+2024-12-01,9,Dhruv,190000,133000.0,Dinner,3012,Dinner
+2024-12-01,9,Dhruv,190000,133000.0,Gym Membership,1915,Gym Membership
+2024-12-01,9,Dhruv,190000,133000.0,Rent,7487,Rent
+2024-12-01,9,Dhruv,190000,133000.0,Grocery Shopping,3178,Grocery Shopping
+2024-12-01,9,Dhruv,190000,133000.0,Cab Fare,1213,Cab Fare
+2024-12-01,9,Dhruv,190000,133000.0,Washing Machine Repair,482,Washing Machine Repair
+2024-12-01,9,Dhruv,190000,133000.0,Tution fees,12823,Tution fees
+2024-12-01,9,Dhruv,190000,133000.0,Phone recharge,1160,Phone recharge
+2024-01-01,10,Het,100000,70000.0,Coffee,1862,Coffee
+2024-01-01,10,Het,100000,70000.0,Taxi,5368,Taxi
+2024-01-01,10,Het,100000,70000.0,Dinner,4340,Dinner
+2024-01-01,10,Het,100000,70000.0,Gym Membership,1658,Gym Membership
+2024-01-01,10,Het,100000,70000.0,Rent,7789,Rent
+2024-01-01,10,Het,100000,70000.0,Grocery Shopping,3335,Grocery Shopping
+2024-01-01,10,Het,100000,70000.0,Cab Fare,1138,Cab Fare
+2024-01-01,10,Het,100000,70000.0,Washing Machine Repair,260,Washing Machine Repair
+2024-01-01,10,Het,100000,70000.0,Tution fees,10288,Tution fees
+2024-01-01,10,Het,100000,70000.0,Phone recharge,1560,Phone recharge
+2024-02-01,10,Het,100000,70000.0,Coffee,1522,Coffee
+2024-02-01,10,Het,100000,70000.0,Taxi,5921,Taxi
+2024-02-01,10,Het,100000,70000.0,Dinner,4836,Dinner
+2024-02-01,10,Het,100000,70000.0,Gym Membership,1901,Gym Membership
+2024-02-01,10,Het,100000,70000.0,Rent,7531,Rent
+2024-02-01,10,Het,100000,70000.0,Grocery Shopping,3248,Grocery Shopping
+2024-02-01,10,Het,100000,70000.0,Cab Fare,1130,Cab Fare
+2024-02-01,10,Het,100000,70000.0,Washing Machine Repair,571,Washing Machine Repair
+2024-02-01,10,Het,100000,70000.0,Tution fees,10522,Tution fees
+2024-02-01,10,Het,100000,70000.0,Phone recharge,1587,Phone recharge
+2024-03-01,10,Het,100000,70000.0,Coffee,1968,Coffee
+2024-03-01,10,Het,100000,70000.0,Taxi,5955,Taxi
+2024-03-01,10,Het,100000,70000.0,Dinner,2920,Dinner
+2024-03-01,10,Het,100000,70000.0,Gym Membership,1775,Gym Membership
+2024-03-01,10,Het,100000,70000.0,Rent,7208,Rent
+2024-03-01,10,Het,100000,70000.0,Grocery Shopping,3738,Grocery Shopping
+2024-03-01,10,Het,100000,70000.0,Cab Fare,1324,Cab Fare
+2024-03-01,10,Het,100000,70000.0,Washing Machine Repair,421,Washing Machine Repair
+2024-03-01,10,Het,100000,70000.0,Tution fees,13916,Tution fees
+2024-03-01,10,Het,100000,70000.0,Phone recharge,1835,Phone recharge
+2024-04-01,10,Het,100000,70000.0,Coffee,1772,Coffee
+2024-04-01,10,Het,100000,70000.0,Taxi,5298,Taxi
+2024-04-01,10,Het,100000,70000.0,Dinner,3134,Dinner
+2024-04-01,10,Het,100000,70000.0,Gym Membership,1917,Gym Membership
+2024-04-01,10,Het,100000,70000.0,Rent,7323,Rent
+2024-04-01,10,Het,100000,70000.0,Grocery Shopping,3592,Grocery Shopping
+2024-04-01,10,Het,100000,70000.0,Cab Fare,1382,Cab Fare
+2024-04-01,10,Het,100000,70000.0,Washing Machine Repair,996,Washing Machine Repair
+2024-04-01,10,Het,100000,70000.0,Tution fees,5914,Tution fees
+2024-04-01,10,Het,100000,70000.0,Phone recharge,1793,Phone recharge
+2024-05-01,10,Het,100000,70000.0,Coffee,1532,Coffee
+2024-05-01,10,Het,100000,70000.0,Taxi,5249,Taxi
+2024-05-01,10,Het,100000,70000.0,Dinner,3542,Dinner
+2024-05-01,10,Het,100000,70000.0,Gym Membership,1880,Gym Membership
+2024-05-01,10,Het,100000,70000.0,Rent,7027,Rent
+2024-05-01,10,Het,100000,70000.0,Grocery Shopping,3845,Grocery Shopping
+2024-05-01,10,Het,100000,70000.0,Cab Fare,1396,Cab Fare
+2024-05-01,10,Het,100000,70000.0,Washing Machine Repair,974,Washing Machine Repair
+2024-05-01,10,Het,100000,70000.0,Tution fees,5654,Tution fees
+2024-05-01,10,Het,100000,70000.0,Phone recharge,1651,Phone recharge
+2024-06-01,10,Het,100000,70000.0,Coffee,1829,Coffee
+2024-06-01,10,Het,100000,70000.0,Taxi,5450,Taxi
+2024-06-01,10,Het,100000,70000.0,Dinner,3194,Dinner
+2024-06-01,10,Het,100000,70000.0,Gym Membership,1656,Gym Membership
+2024-06-01,10,Het,100000,70000.0,Rent,7218,Rent
+2024-06-01,10,Het,100000,70000.0,Grocery Shopping,3025,Grocery Shopping
+2024-06-01,10,Het,100000,70000.0,Cab Fare,1111,Cab Fare
+2024-06-01,10,Het,100000,70000.0,Washing Machine Repair,346,Washing Machine Repair
+2024-06-01,10,Het,100000,70000.0,Tution fees,10289,Tution fees
+2024-06-01,10,Het,100000,70000.0,Phone recharge,1018,Phone recharge
+2024-07-01,10,Het,100000,70000.0,Coffee,1724,Coffee
+2024-07-01,10,Het,100000,70000.0,Taxi,5937,Taxi
+2024-07-01,10,Het,100000,70000.0,Dinner,2817,Dinner
+2024-07-01,10,Het,100000,70000.0,Gym Membership,1659,Gym Membership
+2024-07-01,10,Het,100000,70000.0,Rent,7069,Rent
+2024-07-01,10,Het,100000,70000.0,Grocery Shopping,3413,Grocery Shopping
+2024-07-01,10,Het,100000,70000.0,Cab Fare,1172,Cab Fare
+2024-07-01,10,Het,100000,70000.0,Washing Machine Repair,454,Washing Machine Repair
+2024-07-01,10,Het,100000,70000.0,Tution fees,5458,Tution fees
+2024-07-01,10,Het,100000,70000.0,Phone recharge,1668,Phone recharge
+2024-08-01,10,Het,100000,70000.0,Coffee,1864,Coffee
+2024-08-01,10,Het,100000,70000.0,Taxi,5202,Taxi
+2024-08-01,10,Het,100000,70000.0,Dinner,2997,Dinner
+2024-08-01,10,Het,100000,70000.0,Gym Membership,1913,Gym Membership
+2024-08-01,10,Het,100000,70000.0,Rent,7639,Rent
+2024-08-01,10,Het,100000,70000.0,Grocery Shopping,3277,Grocery Shopping
+2024-08-01,10,Het,100000,70000.0,Cab Fare,1292,Cab Fare
+2024-08-01,10,Het,100000,70000.0,Washing Machine Repair,607,Washing Machine Repair
+2024-08-01,10,Het,100000,70000.0,Tution fees,10981,Tution fees
+2024-08-01,10,Het,100000,70000.0,Phone recharge,1065,Phone recharge
+2024-09-01,10,Het,100000,70000.0,Coffee,1949,Coffee
+2024-09-01,10,Het,100000,70000.0,Taxi,5610,Taxi
+2024-09-01,10,Het,100000,70000.0,Dinner,4440,Dinner
+2024-09-01,10,Het,100000,70000.0,Gym Membership,1623,Gym Membership
+2024-09-01,10,Het,100000,70000.0,Rent,7772,Rent
+2024-09-01,10,Het,100000,70000.0,Grocery Shopping,3478,Grocery Shopping
+2024-09-01,10,Het,100000,70000.0,Cab Fare,1367,Cab Fare
+2024-09-01,10,Het,100000,70000.0,Washing Machine Repair,767,Washing Machine Repair
+2024-09-01,10,Het,100000,70000.0,Tution fees,10870,Tution fees
+2024-09-01,10,Het,100000,70000.0,Phone recharge,1826,Phone recharge
+2024-10-01,10,Het,100000,70000.0,Coffee,1716,Coffee
+2024-10-01,10,Het,100000,70000.0,Taxi,5381,Taxi
+2024-10-01,10,Het,100000,70000.0,Dinner,3822,Dinner
+2024-10-01,10,Het,100000,70000.0,Gym Membership,1597,Gym Membership
+2024-10-01,10,Het,100000,70000.0,Rent,7263,Rent
+2024-10-01,10,Het,100000,70000.0,Grocery Shopping,3907,Grocery Shopping
+2024-10-01,10,Het,100000,70000.0,Cab Fare,1278,Cab Fare
+2024-10-01,10,Het,100000,70000.0,Washing Machine Repair,827,Washing Machine Repair
+2024-10-01,10,Het,100000,70000.0,Tution fees,11872,Tution fees
+2024-10-01,10,Het,100000,70000.0,Phone recharge,1445,Phone recharge
+2024-11-01,10,Het,100000,70000.0,Coffee,1753,Coffee
+2024-11-01,10,Het,100000,70000.0,Taxi,5113,Taxi
+2024-11-01,10,Het,100000,70000.0,Dinner,2877,Dinner
+2024-11-01,10,Het,100000,70000.0,Gym Membership,1613,Gym Membership
+2024-11-01,10,Het,100000,70000.0,Rent,7940,Rent
+2024-11-01,10,Het,100000,70000.0,Grocery Shopping,3426,Grocery Shopping
+2024-11-01,10,Het,100000,70000.0,Cab Fare,1420,Cab Fare
+2024-11-01,10,Het,100000,70000.0,Washing Machine Repair,827,Washing Machine Repair
+2024-11-01,10,Het,100000,70000.0,Tution fees,11246,Tution fees
+2024-11-01,10,Het,100000,70000.0,Phone recharge,1377,Phone recharge
+2024-12-01,10,Het,100000,70000.0,Coffee,1910,Coffee
+2024-12-01,10,Het,100000,70000.0,Taxi,5493,Taxi
+2024-12-01,10,Het,100000,70000.0,Dinner,4998,Dinner
+2024-12-01,10,Het,100000,70000.0,Gym Membership,1889,Gym Membership
+2024-12-01,10,Het,100000,70000.0,Rent,7064,Rent
+2024-12-01,10,Het,100000,70000.0,Grocery Shopping,3515,Grocery Shopping
+2024-12-01,10,Het,100000,70000.0,Cab Fare,1102,Cab Fare
+2024-12-01,10,Het,100000,70000.0,Washing Machine Repair,723,Washing Machine Repair
+2024-12-01,10,Het,100000,70000.0,Tution fees,7040,Tution fees
+2024-12-01,10,Het,100000,70000.0,Phone recharge,1345,Phone recharge
+2024-01-01,11,Dhruv,500000,350000.0,Coffee,1573,Coffee
+2024-01-01,11,Dhruv,500000,350000.0,Taxi,5451,Taxi
+2024-01-01,11,Dhruv,500000,350000.0,Dinner,3234,Dinner
+2024-01-01,11,Dhruv,500000,350000.0,Gym Membership,1549,Gym Membership
+2024-01-01,11,Dhruv,500000,350000.0,Rent,7883,Rent
+2024-01-01,11,Dhruv,500000,350000.0,Grocery Shopping,3968,Grocery Shopping
+2024-01-01,11,Dhruv,500000,350000.0,Cab Fare,1107,Cab Fare
+2024-01-01,11,Dhruv,500000,350000.0,Washing Machine Repair,280,Washing Machine Repair
+2024-01-01,11,Dhruv,500000,350000.0,Tution fees,8986,Tution fees
+2024-01-01,11,Dhruv,500000,350000.0,Phone recharge,1379,Phone recharge
+2024-02-01,11,Dhruv,500000,350000.0,Coffee,1935,Coffee
+2024-02-01,11,Dhruv,500000,350000.0,Taxi,5591,Taxi
+2024-02-01,11,Dhruv,500000,350000.0,Dinner,3018,Dinner
+2024-02-01,11,Dhruv,500000,350000.0,Gym Membership,1719,Gym Membership
+2024-02-01,11,Dhruv,500000,350000.0,Rent,7633,Rent
+2024-02-01,11,Dhruv,500000,350000.0,Grocery Shopping,3890,Grocery Shopping
+2024-02-01,11,Dhruv,500000,350000.0,Cab Fare,1205,Cab Fare
+2024-02-01,11,Dhruv,500000,350000.0,Washing Machine Repair,446,Washing Machine Repair
+2024-02-01,11,Dhruv,500000,350000.0,Tution fees,8534,Tution fees
+2024-02-01,11,Dhruv,500000,350000.0,Phone recharge,1006,Phone recharge
+2024-03-01,11,Dhruv,500000,350000.0,Coffee,1710,Coffee
+2024-03-01,11,Dhruv,500000,350000.0,Taxi,5537,Taxi
+2024-03-01,11,Dhruv,500000,350000.0,Dinner,5208,Dinner
+2024-03-01,11,Dhruv,500000,350000.0,Gym Membership,1952,Gym Membership
+2024-03-01,11,Dhruv,500000,350000.0,Rent,7387,Rent
+2024-03-01,11,Dhruv,500000,350000.0,Grocery Shopping,3453,Grocery Shopping
+2024-03-01,11,Dhruv,500000,350000.0,Cab Fare,1182,Cab Fare
+2024-03-01,11,Dhruv,500000,350000.0,Washing Machine Repair,279,Washing Machine Repair
+2024-03-01,11,Dhruv,500000,350000.0,Tution fees,6115,Tution fees
+2024-03-01,11,Dhruv,500000,350000.0,Phone recharge,1652,Phone recharge
+2024-04-01,11,Dhruv,500000,350000.0,Coffee,1748,Coffee
+2024-04-01,11,Dhruv,500000,350000.0,Taxi,5020,Taxi
+2024-04-01,11,Dhruv,500000,350000.0,Dinner,2656,Dinner
+2024-04-01,11,Dhruv,500000,350000.0,Gym Membership,1894,Gym Membership
+2024-04-01,11,Dhruv,500000,350000.0,Rent,7541,Rent
+2024-04-01,11,Dhruv,500000,350000.0,Grocery Shopping,3323,Grocery Shopping
+2024-04-01,11,Dhruv,500000,350000.0,Cab Fare,1078,Cab Fare
+2024-04-01,11,Dhruv,500000,350000.0,Washing Machine Repair,214,Washing Machine Repair
+2024-04-01,11,Dhruv,500000,350000.0,Tution fees,7824,Tution fees
+2024-04-01,11,Dhruv,500000,350000.0,Phone recharge,1356,Phone recharge
+2024-05-01,11,Dhruv,500000,350000.0,Coffee,1814,Coffee
+2024-05-01,11,Dhruv,500000,350000.0,Taxi,5423,Taxi
+2024-05-01,11,Dhruv,500000,350000.0,Dinner,3764,Dinner
+2024-05-01,11,Dhruv,500000,350000.0,Gym Membership,1779,Gym Membership
+2024-05-01,11,Dhruv,500000,350000.0,Rent,7099,Rent
+2024-05-01,11,Dhruv,500000,350000.0,Grocery Shopping,3925,Grocery Shopping
+2024-05-01,11,Dhruv,500000,350000.0,Cab Fare,1003,Cab Fare
+2024-05-01,11,Dhruv,500000,350000.0,Washing Machine Repair,638,Washing Machine Repair
+2024-05-01,11,Dhruv,500000,350000.0,Tution fees,12311,Tution fees
+2024-05-01,11,Dhruv,500000,350000.0,Phone recharge,1978,Phone recharge
+2024-06-01,11,Dhruv,500000,350000.0,Coffee,1757,Coffee
+2024-06-01,11,Dhruv,500000,350000.0,Taxi,5909,Taxi
+2024-06-01,11,Dhruv,500000,350000.0,Dinner,5401,Dinner
+2024-06-01,11,Dhruv,500000,350000.0,Gym Membership,1970,Gym Membership
+2024-06-01,11,Dhruv,500000,350000.0,Rent,7932,Rent
+2024-06-01,11,Dhruv,500000,350000.0,Grocery Shopping,3644,Grocery Shopping
+2024-06-01,11,Dhruv,500000,350000.0,Cab Fare,1447,Cab Fare
+2024-06-01,11,Dhruv,500000,350000.0,Washing Machine Repair,884,Washing Machine Repair
+2024-06-01,11,Dhruv,500000,350000.0,Tution fees,12864,Tution fees
+2024-06-01,11,Dhruv,500000,350000.0,Phone recharge,1047,Phone recharge
+2024-07-01,11,Dhruv,500000,350000.0,Coffee,1702,Coffee
+2024-07-01,11,Dhruv,500000,350000.0,Taxi,5698,Taxi
+2024-07-01,11,Dhruv,500000,350000.0,Dinner,5314,Dinner
+2024-07-01,11,Dhruv,500000,350000.0,Gym Membership,1950,Gym Membership
+2024-07-01,11,Dhruv,500000,350000.0,Rent,7195,Rent
+2024-07-01,11,Dhruv,500000,350000.0,Grocery Shopping,3356,Grocery Shopping
+2024-07-01,11,Dhruv,500000,350000.0,Cab Fare,1090,Cab Fare
+2024-07-01,11,Dhruv,500000,350000.0,Washing Machine Repair,295,Washing Machine Repair
+2024-07-01,11,Dhruv,500000,350000.0,Tution fees,13339,Tution fees
+2024-07-01,11,Dhruv,500000,350000.0,Phone recharge,1736,Phone recharge
+2024-08-01,11,Dhruv,500000,350000.0,Coffee,1536,Coffee
+2024-08-01,11,Dhruv,500000,350000.0,Taxi,5038,Taxi
+2024-08-01,11,Dhruv,500000,350000.0,Dinner,4693,Dinner
+2024-08-01,11,Dhruv,500000,350000.0,Gym Membership,1987,Gym Membership
+2024-08-01,11,Dhruv,500000,350000.0,Rent,7186,Rent
+2024-08-01,11,Dhruv,500000,350000.0,Grocery Shopping,3475,Grocery Shopping
+2024-08-01,11,Dhruv,500000,350000.0,Cab Fare,1162,Cab Fare
+2024-08-01,11,Dhruv,500000,350000.0,Washing Machine Repair,729,Washing Machine Repair
+2024-08-01,11,Dhruv,500000,350000.0,Tution fees,13120,Tution fees
+2024-08-01,11,Dhruv,500000,350000.0,Phone recharge,1051,Phone recharge
+2024-09-01,11,Dhruv,500000,350000.0,Coffee,1514,Coffee
+2024-09-01,11,Dhruv,500000,350000.0,Taxi,5670,Taxi
+2024-09-01,11,Dhruv,500000,350000.0,Dinner,4348,Dinner
+2024-09-01,11,Dhruv,500000,350000.0,Gym Membership,1729,Gym Membership
+2024-09-01,11,Dhruv,500000,350000.0,Rent,7779,Rent
+2024-09-01,11,Dhruv,500000,350000.0,Grocery Shopping,3951,Grocery Shopping
+2024-09-01,11,Dhruv,500000,350000.0,Cab Fare,1239,Cab Fare
+2024-09-01,11,Dhruv,500000,350000.0,Washing Machine Repair,643,Washing Machine Repair
+2024-09-01,11,Dhruv,500000,350000.0,Tution fees,14195,Tution fees
+2024-09-01,11,Dhruv,500000,350000.0,Phone recharge,1388,Phone recharge
+2024-10-01,11,Dhruv,500000,350000.0,Coffee,1917,Coffee
+2024-10-01,11,Dhruv,500000,350000.0,Taxi,5676,Taxi
+2024-10-01,11,Dhruv,500000,350000.0,Dinner,5607,Dinner
+2024-10-01,11,Dhruv,500000,350000.0,Gym Membership,1735,Gym Membership
+2024-10-01,11,Dhruv,500000,350000.0,Rent,7177,Rent
+2024-10-01,11,Dhruv,500000,350000.0,Grocery Shopping,3159,Grocery Shopping
+2024-10-01,11,Dhruv,500000,350000.0,Cab Fare,1481,Cab Fare
+2024-10-01,11,Dhruv,500000,350000.0,Washing Machine Repair,206,Washing Machine Repair
+2024-10-01,11,Dhruv,500000,350000.0,Tution fees,5551,Tution fees
+2024-10-01,11,Dhruv,500000,350000.0,Phone recharge,1009,Phone recharge
+2024-11-01,11,Dhruv,500000,350000.0,Coffee,1917,Coffee
+2024-11-01,11,Dhruv,500000,350000.0,Taxi,5711,Taxi
+2024-11-01,11,Dhruv,500000,350000.0,Dinner,4729,Dinner
+2024-11-01,11,Dhruv,500000,350000.0,Gym Membership,1681,Gym Membership
+2024-11-01,11,Dhruv,500000,350000.0,Rent,7708,Rent
+2024-11-01,11,Dhruv,500000,350000.0,Grocery Shopping,3781,Grocery Shopping
+2024-11-01,11,Dhruv,500000,350000.0,Cab Fare,1132,Cab Fare
+2024-11-01,11,Dhruv,500000,350000.0,Washing Machine Repair,673,Washing Machine Repair
+2024-11-01,11,Dhruv,500000,350000.0,Tution fees,6357,Tution fees
+2024-11-01,11,Dhruv,500000,350000.0,Phone recharge,1445,Phone recharge
+2024-12-01,11,Dhruv,500000,350000.0,Coffee,1784,Coffee
+2024-12-01,11,Dhruv,500000,350000.0,Taxi,5678,Taxi
+2024-12-01,11,Dhruv,500000,350000.0,Dinner,2861,Dinner
+2024-12-01,11,Dhruv,500000,350000.0,Gym Membership,1714,Gym Membership
+2024-12-01,11,Dhruv,500000,350000.0,Rent,7591,Rent
+2024-12-01,11,Dhruv,500000,350000.0,Grocery Shopping,3057,Grocery Shopping
+2024-12-01,11,Dhruv,500000,350000.0,Cab Fare,1355,Cab Fare
+2024-12-01,11,Dhruv,500000,350000.0,Washing Machine Repair,684,Washing Machine Repair
+2024-12-01,11,Dhruv,500000,350000.0,Tution fees,9295,Tution fees
+2024-12-01,11,Dhruv,500000,350000.0,Phone recharge,1142,Phone recharge
+2024-01-01,12,Hetang,400000,280000.0,Coffee,1967,Coffee
+2024-01-01,12,Hetang,400000,280000.0,Taxi,5107,Taxi
+2024-01-01,12,Hetang,400000,280000.0,Dinner,3350,Dinner
+2024-01-01,12,Hetang,400000,280000.0,Gym Membership,1584,Gym Membership
+2024-01-01,12,Hetang,400000,280000.0,Rent,7025,Rent
+2024-01-01,12,Hetang,400000,280000.0,Grocery Shopping,3994,Grocery Shopping
+2024-01-01,12,Hetang,400000,280000.0,Cab Fare,1494,Cab Fare
+2024-01-01,12,Hetang,400000,280000.0,Washing Machine Repair,656,Washing Machine Repair
+2024-01-01,12,Hetang,400000,280000.0,Tution fees,14153,Tution fees
+2024-01-01,12,Hetang,400000,280000.0,Phone recharge,1717,Phone recharge
+2024-02-01,12,Hetang,400000,280000.0,Coffee,1681,Coffee
+2024-02-01,12,Hetang,400000,280000.0,Taxi,5766,Taxi
+2024-02-01,12,Hetang,400000,280000.0,Dinner,3835,Dinner
+2024-02-01,12,Hetang,400000,280000.0,Gym Membership,1615,Gym Membership
+2024-02-01,12,Hetang,400000,280000.0,Rent,7763,Rent
+2024-02-01,12,Hetang,400000,280000.0,Grocery Shopping,3750,Grocery Shopping
+2024-02-01,12,Hetang,400000,280000.0,Cab Fare,1102,Cab Fare
+2024-02-01,12,Hetang,400000,280000.0,Washing Machine Repair,641,Washing Machine Repair
+2024-02-01,12,Hetang,400000,280000.0,Tution fees,8007,Tution fees
+2024-02-01,12,Hetang,400000,280000.0,Phone recharge,1584,Phone recharge
+2024-03-01,12,Hetang,400000,280000.0,Coffee,1764,Coffee
+2024-03-01,12,Hetang,400000,280000.0,Taxi,5853,Taxi
+2024-03-01,12,Hetang,400000,280000.0,Dinner,2762,Dinner
+2024-03-01,12,Hetang,400000,280000.0,Gym Membership,1825,Gym Membership
+2024-03-01,12,Hetang,400000,280000.0,Rent,7298,Rent
+2024-03-01,12,Hetang,400000,280000.0,Grocery Shopping,3875,Grocery Shopping
+2024-03-01,12,Hetang,400000,280000.0,Cab Fare,1007,Cab Fare
+2024-03-01,12,Hetang,400000,280000.0,Washing Machine Repair,704,Washing Machine Repair
+2024-03-01,12,Hetang,400000,280000.0,Tution fees,10815,Tution fees
+2024-03-01,12,Hetang,400000,280000.0,Phone recharge,1297,Phone recharge
+2024-04-01,12,Hetang,400000,280000.0,Coffee,1586,Coffee
+2024-04-01,12,Hetang,400000,280000.0,Taxi,5201,Taxi
+2024-04-01,12,Hetang,400000,280000.0,Dinner,4407,Dinner
+2024-04-01,12,Hetang,400000,280000.0,Gym Membership,1574,Gym Membership
+2024-04-01,12,Hetang,400000,280000.0,Rent,7704,Rent
+2024-04-01,12,Hetang,400000,280000.0,Grocery Shopping,3328,Grocery Shopping
+2024-04-01,12,Hetang,400000,280000.0,Cab Fare,1058,Cab Fare
+2024-04-01,12,Hetang,400000,280000.0,Washing Machine Repair,243,Washing Machine Repair
+2024-04-01,12,Hetang,400000,280000.0,Tution fees,12174,Tution fees
+2024-04-01,12,Hetang,400000,280000.0,Phone recharge,1767,Phone recharge
+2024-05-01,12,Hetang,400000,280000.0,Coffee,1612,Coffee
+2024-05-01,12,Hetang,400000,280000.0,Taxi,5349,Taxi
+2024-05-01,12,Hetang,400000,280000.0,Dinner,2141,Dinner
+2024-05-01,12,Hetang,400000,280000.0,Gym Membership,1923,Gym Membership
+2024-05-01,12,Hetang,400000,280000.0,Rent,7415,Rent
+2024-05-01,12,Hetang,400000,280000.0,Grocery Shopping,3485,Grocery Shopping
+2024-05-01,12,Hetang,400000,280000.0,Cab Fare,1292,Cab Fare
+2024-05-01,12,Hetang,400000,280000.0,Washing Machine Repair,670,Washing Machine Repair
+2024-05-01,12,Hetang,400000,280000.0,Tution fees,5331,Tution fees
+2024-05-01,12,Hetang,400000,280000.0,Phone recharge,1626,Phone recharge
+2024-06-01,12,Hetang,400000,280000.0,Coffee,1737,Coffee
+2024-06-01,12,Hetang,400000,280000.0,Taxi,5935,Taxi
+2024-06-01,12,Hetang,400000,280000.0,Dinner,2298,Dinner
+2024-06-01,12,Hetang,400000,280000.0,Gym Membership,1570,Gym Membership
+2024-06-01,12,Hetang,400000,280000.0,Rent,7436,Rent
+2024-06-01,12,Hetang,400000,280000.0,Grocery Shopping,3085,Grocery Shopping
+2024-06-01,12,Hetang,400000,280000.0,Cab Fare,1302,Cab Fare
+2024-06-01,12,Hetang,400000,280000.0,Washing Machine Repair,922,Washing Machine Repair
+2024-06-01,12,Hetang,400000,280000.0,Tution fees,6345,Tution fees
+2024-06-01,12,Hetang,400000,280000.0,Phone recharge,1885,Phone recharge
+2024-07-01,12,Hetang,400000,280000.0,Coffee,1862,Coffee
+2024-07-01,12,Hetang,400000,280000.0,Taxi,5470,Taxi
+2024-07-01,12,Hetang,400000,280000.0,Dinner,5493,Dinner
+2024-07-01,12,Hetang,400000,280000.0,Gym Membership,1633,Gym Membership
+2024-07-01,12,Hetang,400000,280000.0,Rent,7340,Rent
+2024-07-01,12,Hetang,400000,280000.0,Grocery Shopping,3828,Grocery Shopping
+2024-07-01,12,Hetang,400000,280000.0,Cab Fare,1289,Cab Fare
+2024-07-01,12,Hetang,400000,280000.0,Washing Machine Repair,975,Washing Machine Repair
+2024-07-01,12,Hetang,400000,280000.0,Tution fees,14161,Tution fees
+2024-07-01,12,Hetang,400000,280000.0,Phone recharge,1439,Phone recharge
+2024-08-01,12,Hetang,400000,280000.0,Coffee,1924,Coffee
+2024-08-01,12,Hetang,400000,280000.0,Taxi,5851,Taxi
+2024-08-01,12,Hetang,400000,280000.0,Dinner,3525,Dinner
+2024-08-01,12,Hetang,400000,280000.0,Gym Membership,1634,Gym Membership
+2024-08-01,12,Hetang,400000,280000.0,Rent,7986,Rent
+2024-08-01,12,Hetang,400000,280000.0,Grocery Shopping,3409,Grocery Shopping
+2024-08-01,12,Hetang,400000,280000.0,Cab Fare,1433,Cab Fare
+2024-08-01,12,Hetang,400000,280000.0,Washing Machine Repair,293,Washing Machine Repair
+2024-08-01,12,Hetang,400000,280000.0,Tution fees,12768,Tution fees
+2024-08-01,12,Hetang,400000,280000.0,Phone recharge,1573,Phone recharge
+2024-09-01,12,Hetang,400000,280000.0,Coffee,1570,Coffee
+2024-09-01,12,Hetang,400000,280000.0,Taxi,5066,Taxi
+2024-09-01,12,Hetang,400000,280000.0,Dinner,4605,Dinner
+2024-09-01,12,Hetang,400000,280000.0,Gym Membership,1994,Gym Membership
+2024-09-01,12,Hetang,400000,280000.0,Rent,7344,Rent
+2024-09-01,12,Hetang,400000,280000.0,Grocery Shopping,3993,Grocery Shopping
+2024-09-01,12,Hetang,400000,280000.0,Cab Fare,1232,Cab Fare
+2024-09-01,12,Hetang,400000,280000.0,Washing Machine Repair,964,Washing Machine Repair
+2024-09-01,12,Hetang,400000,280000.0,Tution fees,13079,Tution fees
+2024-09-01,12,Hetang,400000,280000.0,Phone recharge,1473,Phone recharge
+2024-10-01,12,Hetang,400000,280000.0,Coffee,1726,Coffee
+2024-10-01,12,Hetang,400000,280000.0,Taxi,5820,Taxi
+2024-10-01,12,Hetang,400000,280000.0,Dinner,2370,Dinner
+2024-10-01,12,Hetang,400000,280000.0,Gym Membership,1868,Gym Membership
+2024-10-01,12,Hetang,400000,280000.0,Rent,7706,Rent
+2024-10-01,12,Hetang,400000,280000.0,Grocery Shopping,3113,Grocery Shopping
+2024-10-01,12,Hetang,400000,280000.0,Cab Fare,1074,Cab Fare
+2024-10-01,12,Hetang,400000,280000.0,Washing Machine Repair,893,Washing Machine Repair
+2024-10-01,12,Hetang,400000,280000.0,Tution fees,13026,Tution fees
+2024-10-01,12,Hetang,400000,280000.0,Phone recharge,1578,Phone recharge
+2024-11-01,12,Hetang,400000,280000.0,Coffee,1965,Coffee
+2024-11-01,12,Hetang,400000,280000.0,Taxi,5874,Taxi
+2024-11-01,12,Hetang,400000,280000.0,Dinner,2881,Dinner
+2024-11-01,12,Hetang,400000,280000.0,Gym Membership,1806,Gym Membership
+2024-11-01,12,Hetang,400000,280000.0,Rent,7560,Rent
+2024-11-01,12,Hetang,400000,280000.0,Grocery Shopping,3240,Grocery Shopping
+2024-11-01,12,Hetang,400000,280000.0,Cab Fare,1024,Cab Fare
+2024-11-01,12,Hetang,400000,280000.0,Washing Machine Repair,822,Washing Machine Repair
+2024-11-01,12,Hetang,400000,280000.0,Tution fees,9311,Tution fees
+2024-11-01,12,Hetang,400000,280000.0,Phone recharge,1054,Phone recharge
+2024-12-01,12,Hetang,400000,280000.0,Coffee,1823,Coffee
+2024-12-01,12,Hetang,400000,280000.0,Taxi,5034,Taxi
+2024-12-01,12,Hetang,400000,280000.0,Dinner,5234,Dinner
+2024-12-01,12,Hetang,400000,280000.0,Gym Membership,1765,Gym Membership
+2024-12-01,12,Hetang,400000,280000.0,Rent,7021,Rent
+2024-12-01,12,Hetang,400000,280000.0,Grocery Shopping,3172,Grocery Shopping
+2024-12-01,12,Hetang,400000,280000.0,Cab Fare,1256,Cab Fare
+2024-12-01,12,Hetang,400000,280000.0,Washing Machine Repair,534,Washing Machine Repair
+2024-12-01,12,Hetang,400000,280000.0,Tution fees,5698,Tution fees
+2024-12-01,12,Hetang,400000,280000.0,Phone recharge,1511,Phone recharge

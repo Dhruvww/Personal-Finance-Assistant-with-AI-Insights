@@ -1,0 +1,9 @@
+user_id,user_name,expense_category,predicted_expense,r2_score,prediction_month
+1,Alice,Coffee,1732.33,0.615,2025-04-01
+1,Alice,Grocery Shopping,3520.58,0.615,2025-04-01
+1,Alice,Gym Membership,1843.13,0.615,2025-04-01
+1,Alice,Phone recharge,1194.65,0.615,2025-04-01
+1,Alice,Rent,7503.47,0.615,2025-04-01
+1,Alice,Taxi,5471.75,0.615,2025-04-01
+1,Alice,Tution fees,10432.68,0.615,2025-04-01
+1,Alice,Washing Machine Repair,679.24,0.615,2025-04-01

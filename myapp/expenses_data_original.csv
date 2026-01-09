@@ -1,0 +1,961 @@
+date,user_id,user_name,income,max_expense,expense_name,value,expense_category
+1/1/2024,1,Sahil,100000,70000,Coffee,1616,Coffee
+1/1/2024,1,Sahil,100000,70000,Taxi,5221,Taxi
+1/1/2024,1,Sahil,100000,70000,Dinner,5204,Dinner
+1/1/2024,1,Sahil,100000,70000,Gym Membership,1991,Gym Membership
+1/1/2024,1,Sahil,100000,70000,Rent,7798,Rent
+1/1/2024,1,Sahil,100000,70000,Grocery Shopping,3109,Grocery Shopping
+1/1/2024,1,Sahil,100000,70000,Cab Fare,1247,Cab Fare
+1/1/2024,1,Sahil,100000,70000,Washing Machine Repair,701,Washing Machine Repair
+2/1/2024,1,Sahil,100000,70000,Coffee,1938,Coffee
+2/1/2024,1,Sahil,100000,70000,Taxi,5567,Taxi
+2/1/2024,1,Sahil,100000,70000,Dinner,4487,Dinner
+2/1/2024,1,Sahil,100000,70000,Gym Membership,1610,Gym Membership
+2/1/2024,1,Sahil,100000,70000,Rent,7065,Rent
+2/1/2024,1,Sahil,100000,70000,Grocery Shopping,3150,Grocery Shopping
+2/1/2024,1,Sahil,100000,70000,Cab Fare,1187,Cab Fare
+2/1/2024,1,Sahil,100000,70000,Washing Machine Repair,986,Washing Machine Repair
+3/1/2024,1,Sahil,100000,70000,Coffee,1996,Coffee
+3/1/2024,1,Sahil,100000,70000,Taxi,5706,Taxi
+3/1/2024,1,Sahil,100000,70000,Dinner,5044,Dinner
+3/1/2024,1,Sahil,100000,70000,Gym Membership,1795,Gym Membership
+3/1/2024,1,Sahil,100000,70000,Rent,7580,Rent
+3/1/2024,1,Sahil,100000,70000,Grocery Shopping,3742,Grocery Shopping
+3/1/2024,1,Sahil,100000,70000,Cab Fare,1356,Cab Fare
+3/1/2024,1,Sahil,100000,70000,Washing Machine Repair,992,Washing Machine Repair
+4/1/2024,1,Sahil,100000,70000,Coffee,1792,Coffee
+4/1/2024,1,Sahil,100000,70000,Taxi,5970,Taxi
+4/1/2024,1,Sahil,100000,70000,Dinner,4344,Dinner
+4/1/2024,1,Sahil,100000,70000,Gym Membership,1773,Gym Membership
+4/1/2024,1,Sahil,100000,70000,Rent,7025,Rent
+4/1/2024,1,Sahil,100000,70000,Grocery Shopping,3254,Grocery Shopping
+4/1/2024,1,Sahil,100000,70000,Cab Fare,1428,Cab Fare
+4/1/2024,1,Sahil,100000,70000,Washing Machine Repair,889,Washing Machine Repair
+5/1/2024,1,Sahil,100000,70000,Coffee,1784,Coffee
+5/1/2024,1,Sahil,100000,70000,Taxi,5331,Taxi
+5/1/2024,1,Sahil,100000,70000,Dinner,4740,Dinner
+5/1/2024,1,Sahil,100000,70000,Gym Membership,1622,Gym Membership
+5/1/2024,1,Sahil,100000,70000,Rent,7804,Rent
+5/1/2024,1,Sahil,100000,70000,Grocery Shopping,3901,Grocery Shopping
+5/1/2024,1,Sahil,100000,70000,Cab Fare,1493,Cab Fare
+5/1/2024,1,Sahil,100000,70000,Washing Machine Repair,390,Washing Machine Repair
+6/1/2024,1,Sahil,100000,70000,Coffee,1827,Coffee
+6/1/2024,1,Sahil,100000,70000,Taxi,5870,Taxi
+6/1/2024,1,Sahil,100000,70000,Dinner,5077,Dinner
+6/1/2024,1,Sahil,100000,70000,Gym Membership,1587,Gym Membership
+6/1/2024,1,Sahil,100000,70000,Rent,7871,Rent
+6/1/2024,1,Sahil,100000,70000,Grocery Shopping,3732,Grocery Shopping
+6/1/2024,1,Sahil,100000,70000,Cab Fare,1345,Cab Fare
+6/1/2024,1,Sahil,100000,70000,Washing Machine Repair,331,Washing Machine Repair
+7/1/2024,1,Sahil,100000,70000,Coffee,1877,Coffee
+7/1/2024,1,Sahil,100000,70000,Taxi,5723,Taxi
+7/1/2024,1,Sahil,100000,70000,Dinner,3365,Dinner
+7/1/2024,1,Sahil,100000,70000,Gym Membership,1817,Gym Membership
+7/1/2024,1,Sahil,100000,70000,Rent,7199,Rent
+7/1/2024,1,Sahil,100000,70000,Grocery Shopping,3332,Grocery Shopping
+7/1/2024,1,Sahil,100000,70000,Cab Fare,1354,Cab Fare
+7/1/2024,1,Sahil,100000,70000,Washing Machine Repair,946,Washing Machine Repair
+8/1/2024,1,Sahil,100000,70000,Coffee,1760,Coffee
+8/1/2024,1,Sahil,100000,70000,Taxi,5025,Taxi
+8/1/2024,1,Sahil,100000,70000,Dinner,5411,Dinner
+8/1/2024,1,Sahil,100000,70000,Gym Membership,1613,Gym Membership
+8/1/2024,1,Sahil,100000,70000,Rent,7566,Rent
+8/1/2024,1,Sahil,100000,70000,Grocery Shopping,3165,Grocery Shopping
+8/1/2024,1,Sahil,100000,70000,Cab Fare,1275,Cab Fare
+8/1/2024,1,Sahil,100000,70000,Washing Machine Repair,840,Washing Machine Repair
+9/1/2024,1,Sahil,100000,70000,Coffee,1783,Coffee
+9/1/2024,1,Sahil,100000,70000,Taxi,5034,Taxi
+9/1/2024,1,Sahil,100000,70000,Dinner,4666,Dinner
+9/1/2024,1,Sahil,100000,70000,Gym Membership,1696,Gym Membership
+9/1/2024,1,Sahil,100000,70000,Rent,7138,Rent
+9/1/2024,1,Sahil,100000,70000,Grocery Shopping,3525,Grocery Shopping
+9/1/2024,1,Sahil,100000,70000,Cab Fare,1024,Cab Fare
+9/1/2024,1,Sahil,100000,70000,Washing Machine Repair,742,Washing Machine Repair
+10/1/2024,1,Sahil,100000,70000,Coffee,1822,Coffee
+10/1/2024,1,Sahil,100000,70000,Taxi,5460,Taxi
+10/1/2024,1,Sahil,100000,70000,Dinner,3767,Dinner
+10/1/2024,1,Sahil,100000,70000,Gym Membership,1748,Gym Membership
+10/1/2024,1,Sahil,100000,70000,Rent,7602,Rent
+10/1/2024,1,Sahil,100000,70000,Grocery Shopping,3800,Grocery Shopping
+10/1/2024,1,Sahil,100000,70000,Cab Fare,1244,Cab Fare
+10/1/2024,1,Sahil,100000,70000,Washing Machine Repair,477,Washing Machine Repair
+11/1/2024,1,Sahil,100000,70000,Coffee,1731,Coffee
+11/1/2024,1,Sahil,100000,70000,Taxi,5018,Taxi
+11/1/2024,1,Sahil,100000,70000,Dinner,4312,Dinner
+11/1/2024,1,Sahil,100000,70000,Gym Membership,1800,Gym Membership
+11/1/2024,1,Sahil,100000,70000,Rent,7834,Rent
+11/1/2024,1,Sahil,100000,70000,Grocery Shopping,3843,Grocery Shopping
+11/1/2024,1,Sahil,100000,70000,Cab Fare,1048,Cab Fare
+11/1/2024,1,Sahil,100000,70000,Washing Machine Repair,906,Washing Machine Repair
+12/1/2024,1,Sahil,100000,70000,Coffee,1803,Coffee
+12/1/2024,1,Sahil,100000,70000,Taxi,5422,Taxi
+12/1/2024,1,Sahil,100000,70000,Dinner,2371,Dinner
+12/1/2024,1,Sahil,100000,70000,Gym Membership,1806,Gym Membership
+12/1/2024,1,Sahil,100000,70000,Rent,7103,Rent
+12/1/2024,1,Sahil,100000,70000,Grocery Shopping,3641,Grocery Shopping
+12/1/2024,1,Sahil,100000,70000,Cab Fare,1356,Cab Fare
+12/1/2024,1,Sahil,100000,70000,Washing Machine Repair,641,Washing Machine Repair
+1/1/2024,2,Arjun,150000,105000,Coffee,1652,Coffee
+1/1/2024,2,Arjun,150000,105000,Taxi,5350,Taxi
+1/1/2024,2,Arjun,150000,105000,Dinner,3352,Dinner
+1/1/2024,2,Arjun,150000,105000,Gym Membership,1636,Gym Membership
+1/1/2024,2,Arjun,150000,105000,Rent,7159,Rent
+1/1/2024,2,Arjun,150000,105000,Grocery Shopping,3295,Grocery Shopping
+1/1/2024,2,Arjun,150000,105000,Cab Fare,1377,Cab Fare
+1/1/2024,2,Arjun,150000,105000,Washing Machine Repair,297,Washing Machine Repair
+2/1/2024,2,Arjun,150000,105000,Coffee,1930,Coffee
+2/1/2024,2,Arjun,150000,105000,Taxi,5835,Taxi
+2/1/2024,2,Arjun,150000,105000,Dinner,2467,Dinner
+2/1/2024,2,Arjun,150000,105000,Gym Membership,1792,Gym Membership
+2/1/2024,2,Arjun,150000,105000,Rent,7106,Rent
+2/1/2024,2,Arjun,150000,105000,Grocery Shopping,3715,Grocery Shopping
+2/1/2024,2,Arjun,150000,105000,Cab Fare,1476,Cab Fare
+2/1/2024,2,Arjun,150000,105000,Washing Machine Repair,517,Washing Machine Repair
+3/1/2024,2,Arjun,150000,105000,Coffee,1589,Coffee
+3/1/2024,2,Arjun,150000,105000,Taxi,5764,Taxi
+3/1/2024,2,Arjun,150000,105000,Dinner,3654,Dinner
+3/1/2024,2,Arjun,150000,105000,Gym Membership,1641,Gym Membership
+3/1/2024,2,Arjun,150000,105000,Rent,7674,Rent
+3/1/2024,2,Arjun,150000,105000,Grocery Shopping,3505,Grocery Shopping
+3/1/2024,2,Arjun,150000,105000,Cab Fare,1227,Cab Fare
+3/1/2024,2,Arjun,150000,105000,Washing Machine Repair,621,Washing Machine Repair
+4/1/2024,2,Arjun,150000,105000,Coffee,1540,Coffee
+4/1/2024,2,Arjun,150000,105000,Taxi,5505,Taxi
+4/1/2024,2,Arjun,150000,105000,Dinner,2454,Dinner
+4/1/2024,2,Arjun,150000,105000,Gym Membership,1957,Gym Membership
+4/1/2024,2,Arjun,150000,105000,Rent,7728,Rent
+4/1/2024,2,Arjun,150000,105000,Grocery Shopping,3448,Grocery Shopping
+4/1/2024,2,Arjun,150000,105000,Cab Fare,1406,Cab Fare
+4/1/2024,2,Arjun,150000,105000,Washing Machine Repair,325,Washing Machine Repair
+5/1/2024,2,Arjun,150000,105000,Coffee,1948,Coffee
+5/1/2024,2,Arjun,150000,105000,Taxi,5238,Taxi
+5/1/2024,2,Arjun,150000,105000,Dinner,3057,Dinner
+5/1/2024,2,Arjun,150000,105000,Gym Membership,1636,Gym Membership
+5/1/2024,2,Arjun,150000,105000,Rent,7830,Rent
+5/1/2024,2,Arjun,150000,105000,Grocery Shopping,3057,Grocery Shopping
+5/1/2024,2,Arjun,150000,105000,Cab Fare,1417,Cab Fare
+5/1/2024,2,Arjun,150000,105000,Washing Machine Repair,499,Washing Machine Repair
+6/1/2024,2,Arjun,150000,105000,Coffee,1540,Coffee
+6/1/2024,2,Arjun,150000,105000,Taxi,5608,Taxi
+6/1/2024,2,Arjun,150000,105000,Dinner,3457,Dinner
+6/1/2024,2,Arjun,150000,105000,Gym Membership,1773,Gym Membership
+6/1/2024,2,Arjun,150000,105000,Rent,7434,Rent
+6/1/2024,2,Arjun,150000,105000,Grocery Shopping,3759,Grocery Shopping
+6/1/2024,2,Arjun,150000,105000,Cab Fare,1240,Cab Fare
+6/1/2024,2,Arjun,150000,105000,Washing Machine Repair,500,Washing Machine Repair
+7/1/2024,2,Arjun,150000,105000,Coffee,1586,Coffee
+7/1/2024,2,Arjun,150000,105000,Taxi,5431,Taxi
+7/1/2024,2,Arjun,150000,105000,Dinner,5342,Dinner
+7/1/2024,2,Arjun,150000,105000,Gym Membership,1583,Gym Membership
+7/1/2024,2,Arjun,150000,105000,Rent,7089,Rent
+7/1/2024,2,Arjun,150000,105000,Grocery Shopping,3697,Grocery Shopping
+7/1/2024,2,Arjun,150000,105000,Cab Fare,1144,Cab Fare
+7/1/2024,2,Arjun,150000,105000,Washing Machine Repair,894,Washing Machine Repair
+8/1/2024,2,Arjun,150000,105000,Coffee,1789,Coffee
+8/1/2024,2,Arjun,150000,105000,Taxi,5063,Taxi
+8/1/2024,2,Arjun,150000,105000,Dinner,5705,Dinner
+8/1/2024,2,Arjun,150000,105000,Gym Membership,1998,Gym Membership
+8/1/2024,2,Arjun,150000,105000,Rent,7917,Rent
+8/1/2024,2,Arjun,150000,105000,Grocery Shopping,3868,Grocery Shopping
+8/1/2024,2,Arjun,150000,105000,Cab Fare,1160,Cab Fare
+8/1/2024,2,Arjun,150000,105000,Washing Machine Repair,441,Washing Machine Repair
+9/1/2024,2,Arjun,150000,105000,Coffee,1543,Coffee
+9/1/2024,2,Arjun,150000,105000,Taxi,5509,Taxi
+9/1/2024,2,Arjun,150000,105000,Dinner,5277,Dinner
+9/1/2024,2,Arjun,150000,105000,Gym Membership,1685,Gym Membership
+9/1/2024,2,Arjun,150000,105000,Rent,7656,Rent
+9/1/2024,2,Arjun,150000,105000,Grocery Shopping,3769,Grocery Shopping
+9/1/2024,2,Arjun,150000,105000,Cab Fare,1047,Cab Fare
+9/1/2024,2,Arjun,150000,105000,Washing Machine Repair,514,Washing Machine Repair
+10/1/2024,2,Arjun,150000,105000,Coffee,1605,Coffee
+10/1/2024,2,Arjun,150000,105000,Taxi,5765,Taxi
+10/1/2024,2,Arjun,150000,105000,Dinner,5941,Dinner
+10/1/2024,2,Arjun,150000,105000,Gym Membership,1700,Gym Membership
+10/1/2024,2,Arjun,150000,105000,Rent,7562,Rent
+10/1/2024,2,Arjun,150000,105000,Grocery Shopping,3956,Grocery Shopping
+10/1/2024,2,Arjun,150000,105000,Cab Fare,1329,Cab Fare
+10/1/2024,2,Arjun,150000,105000,Washing Machine Repair,944,Washing Machine Repair
+11/1/2024,2,Arjun,150000,105000,Coffee,1975,Coffee
+11/1/2024,2,Arjun,150000,105000,Taxi,5826,Taxi
+11/1/2024,2,Arjun,150000,105000,Dinner,4276,Dinner
+11/1/2024,2,Arjun,150000,105000,Gym Membership,1563,Gym Membership
+11/1/2024,2,Arjun,150000,105000,Rent,7071,Rent
+11/1/2024,2,Arjun,150000,105000,Grocery Shopping,3302,Grocery Shopping
+11/1/2024,2,Arjun,150000,105000,Cab Fare,1077,Cab Fare
+11/1/2024,2,Arjun,150000,105000,Washing Machine Repair,930,Washing Machine Repair
+12/1/2024,2,Arjun,150000,105000,Coffee,1652,Coffee
+12/1/2024,2,Arjun,150000,105000,Taxi,5287,Taxi
+12/1/2024,2,Arjun,150000,105000,Dinner,2756,Dinner
+12/1/2024,2,Arjun,150000,105000,Gym Membership,1582,Gym Membership
+12/1/2024,2,Arjun,150000,105000,Rent,7296,Rent
+12/1/2024,2,Arjun,150000,105000,Grocery Shopping,3461,Grocery Shopping
+12/1/2024,2,Arjun,150000,105000,Cab Fare,1173,Cab Fare
+12/1/2024,2,Arjun,150000,105000,Washing Machine Repair,488,Washing Machine Repair
+1/1/2024,3,poojal,150000,105000,Coffee,1527,Coffee
+1/1/2024,3,poojal,150000,105000,Taxi,5851,Taxi
+1/1/2024,3,poojal,150000,105000,Dinner,2536,Dinner
+1/1/2024,3,poojal,150000,105000,Gym Membership,1914,Gym Membership
+1/1/2024,3,poojal,150000,105000,Rent,7661,Rent
+1/1/2024,3,poojal,150000,105000,Grocery Shopping,3688,Grocery Shopping
+1/1/2024,3,poojal,150000,105000,Cab Fare,1084,Cab Fare
+1/1/2024,3,poojal,150000,105000,Washing Machine Repair,874,Washing Machine Repair
+2/1/2024,3,poojal,150000,105000,Coffee,1946,Coffee
+2/1/2024,3,poojal,150000,105000,Taxi,5591,Taxi
+2/1/2024,3,poojal,150000,105000,Dinner,5198,Dinner
+2/1/2024,3,poojal,150000,105000,Gym Membership,1599,Gym Membership
+2/1/2024,3,poojal,150000,105000,Rent,7930,Rent
+2/1/2024,3,poojal,150000,105000,Grocery Shopping,3441,Grocery Shopping
+2/1/2024,3,poojal,150000,105000,Cab Fare,1202,Cab Fare
+2/1/2024,3,poojal,150000,105000,Washing Machine Repair,439,Washing Machine Repair
+3/1/2024,3,poojal,150000,105000,Coffee,1728,Coffee
+3/1/2024,3,poojal,150000,105000,Taxi,5065,Taxi
+3/1/2024,3,poojal,150000,105000,Dinner,4647,Dinner
+3/1/2024,3,poojal,150000,105000,Gym Membership,1519,Gym Membership
+3/1/2024,3,poojal,150000,105000,Rent,7374,Rent
+3/1/2024,3,poojal,150000,105000,Grocery Shopping,3659,Grocery Shopping
+3/1/2024,3,poojal,150000,105000,Cab Fare,1042,Cab Fare
+3/1/2024,3,poojal,150000,105000,Washing Machine Repair,534,Washing Machine Repair
+4/1/2024,3,poojal,150000,105000,Coffee,1977,Coffee
+4/1/2024,3,poojal,150000,105000,Taxi,5195,Taxi
+4/1/2024,3,poojal,150000,105000,Dinner,3018,Dinner
+4/1/2024,3,poojal,150000,105000,Gym Membership,1779,Gym Membership
+4/1/2024,3,poojal,150000,105000,Rent,7119,Rent
+4/1/2024,3,poojal,150000,105000,Grocery Shopping,3969,Grocery Shopping
+4/1/2024,3,poojal,150000,105000,Cab Fare,1174,Cab Fare
+4/1/2024,3,poojal,150000,105000,Washing Machine Repair,865,Washing Machine Repair
+5/1/2024,3,poojal,150000,105000,Coffee,1794,Coffee
+5/1/2024,3,poojal,150000,105000,Taxi,5275,Taxi
+5/1/2024,3,poojal,150000,105000,Dinner,2098,Dinner
+5/1/2024,3,poojal,150000,105000,Gym Membership,1953,Gym Membership
+5/1/2024,3,poojal,150000,105000,Rent,7654,Rent
+5/1/2024,3,poojal,150000,105000,Grocery Shopping,3282,Grocery Shopping
+5/1/2024,3,poojal,150000,105000,Cab Fare,1441,Cab Fare
+5/1/2024,3,poojal,150000,105000,Washing Machine Repair,736,Washing Machine Repair
+6/1/2024,3,poojal,150000,105000,Coffee,1601,Coffee
+6/1/2024,3,poojal,150000,105000,Taxi,5574,Taxi
+6/1/2024,3,poojal,150000,105000,Dinner,2004,Dinner
+6/1/2024,3,poojal,150000,105000,Gym Membership,1754,Gym Membership
+6/1/2024,3,poojal,150000,105000,Rent,7643,Rent
+6/1/2024,3,poojal,150000,105000,Grocery Shopping,3533,Grocery Shopping
+6/1/2024,3,poojal,150000,105000,Cab Fare,1438,Cab Fare
+6/1/2024,3,poojal,150000,105000,Washing Machine Repair,934,Washing Machine Repair
+7/1/2024,3,poojal,150000,105000,Coffee,1763,Coffee
+7/1/2024,3,poojal,150000,105000,Taxi,5436,Taxi
+7/1/2024,3,poojal,150000,105000,Dinner,3116,Dinner
+7/1/2024,3,poojal,150000,105000,Gym Membership,1620,Gym Membership
+7/1/2024,3,poojal,150000,105000,Rent,7070,Rent
+7/1/2024,3,poojal,150000,105000,Grocery Shopping,3922,Grocery Shopping
+7/1/2024,3,poojal,150000,105000,Cab Fare,1454,Cab Fare
+7/1/2024,3,poojal,150000,105000,Washing Machine Repair,401,Washing Machine Repair
+8/1/2024,3,poojal,150000,105000,Coffee,1902,Coffee
+8/1/2024,3,poojal,150000,105000,Taxi,5330,Taxi
+8/1/2024,3,poojal,150000,105000,Dinner,2901,Dinner
+8/1/2024,3,poojal,150000,105000,Gym Membership,1676,Gym Membership
+8/1/2024,3,poojal,150000,105000,Rent,7657,Rent
+8/1/2024,3,poojal,150000,105000,Grocery Shopping,3281,Grocery Shopping
+8/1/2024,3,poojal,150000,105000,Cab Fare,1444,Cab Fare
+8/1/2024,3,poojal,150000,105000,Washing Machine Repair,977,Washing Machine Repair
+9/1/2024,3,poojal,150000,105000,Coffee,1840,Coffee
+9/1/2024,3,poojal,150000,105000,Taxi,5833,Taxi
+9/1/2024,3,poojal,150000,105000,Dinner,4906,Dinner
+9/1/2024,3,poojal,150000,105000,Gym Membership,1577,Gym Membership
+9/1/2024,3,poojal,150000,105000,Rent,7337,Rent
+9/1/2024,3,poojal,150000,105000,Grocery Shopping,3646,Grocery Shopping
+9/1/2024,3,poojal,150000,105000,Cab Fare,1126,Cab Fare
+9/1/2024,3,poojal,150000,105000,Washing Machine Repair,376,Washing Machine Repair
+10/1/2024,3,poojal,150000,105000,Coffee,1518,Coffee
+10/1/2024,3,poojal,150000,105000,Taxi,5842,Taxi
+10/1/2024,3,poojal,150000,105000,Dinner,4891,Dinner
+10/1/2024,3,poojal,150000,105000,Gym Membership,1884,Gym Membership
+10/1/2024,3,poojal,150000,105000,Rent,7673,Rent
+10/1/2024,3,poojal,150000,105000,Grocery Shopping,3176,Grocery Shopping
+10/1/2024,3,poojal,150000,105000,Cab Fare,1203,Cab Fare
+10/1/2024,3,poojal,150000,105000,Washing Machine Repair,338,Washing Machine Repair
+11/1/2024,3,poojal,150000,105000,Coffee,1713,Coffee
+11/1/2024,3,poojal,150000,105000,Taxi,5052,Taxi
+11/1/2024,3,poojal,150000,105000,Dinner,3388,Dinner
+11/1/2024,3,poojal,150000,105000,Gym Membership,1973,Gym Membership
+11/1/2024,3,poojal,150000,105000,Rent,7182,Rent
+11/1/2024,3,poojal,150000,105000,Grocery Shopping,3123,Grocery Shopping
+11/1/2024,3,poojal,150000,105000,Cab Fare,1128,Cab Fare
+11/1/2024,3,poojal,150000,105000,Washing Machine Repair,286,Washing Machine Repair
+12/1/2024,3,poojal,150000,105000,Coffee,1521,Coffee
+12/1/2024,3,poojal,150000,105000,Taxi,5704,Taxi
+12/1/2024,3,poojal,150000,105000,Dinner,5167,Dinner
+12/1/2024,3,poojal,150000,105000,Gym Membership,1573,Gym Membership
+12/1/2024,3,poojal,150000,105000,Rent,7432,Rent
+12/1/2024,3,poojal,150000,105000,Grocery Shopping,3675,Grocery Shopping
+12/1/2024,3,poojal,150000,105000,Cab Fare,1394,Cab Fare
+12/1/2024,3,poojal,150000,105000,Washing Machine Repair,225,Washing Machine Repair
+1/1/2024,4,hetang,100000,70000,Coffee,1672,Coffee
+1/1/2024,4,hetang,100000,70000,Taxi,5066,Taxi
+1/1/2024,4,hetang,100000,70000,Dinner,4551,Dinner
+1/1/2024,4,hetang,100000,70000,Gym Membership,1853,Gym Membership
+1/1/2024,4,hetang,100000,70000,Rent,7770,Rent
+1/1/2024,4,hetang,100000,70000,Grocery Shopping,3242,Grocery Shopping
+1/1/2024,4,hetang,100000,70000,Cab Fare,1071,Cab Fare
+1/1/2024,4,hetang,100000,70000,Washing Machine Repair,664,Washing Machine Repair
+2/1/2024,4,hetang,100000,70000,Coffee,1639,Coffee
+2/1/2024,4,hetang,100000,70000,Taxi,5301,Taxi
+2/1/2024,4,hetang,100000,70000,Dinner,4394,Dinner
+2/1/2024,4,hetang,100000,70000,Gym Membership,1750,Gym Membership
+2/1/2024,4,hetang,100000,70000,Rent,7544,Rent
+2/1/2024,4,hetang,100000,70000,Grocery Shopping,3394,Grocery Shopping
+2/1/2024,4,hetang,100000,70000,Cab Fare,1170,Cab Fare
+2/1/2024,4,hetang,100000,70000,Washing Machine Repair,880,Washing Machine Repair
+3/1/2024,4,hetang,100000,70000,Coffee,1709,Coffee
+3/1/2024,4,hetang,100000,70000,Taxi,5510,Taxi
+3/1/2024,4,hetang,100000,70000,Dinner,3211,Dinner
+3/1/2024,4,hetang,100000,70000,Gym Membership,1719,Gym Membership
+3/1/2024,4,hetang,100000,70000,Rent,7439,Rent
+3/1/2024,4,hetang,100000,70000,Grocery Shopping,3289,Grocery Shopping
+3/1/2024,4,hetang,100000,70000,Cab Fare,1051,Cab Fare
+3/1/2024,4,hetang,100000,70000,Washing Machine Repair,817,Washing Machine Repair
+4/1/2024,4,hetang,100000,70000,Coffee,1595,Coffee
+4/1/2024,4,hetang,100000,70000,Taxi,5707,Taxi
+4/1/2024,4,hetang,100000,70000,Dinner,3996,Dinner
+4/1/2024,4,hetang,100000,70000,Gym Membership,1551,Gym Membership
+4/1/2024,4,hetang,100000,70000,Rent,7108,Rent
+4/1/2024,4,hetang,100000,70000,Grocery Shopping,3166,Grocery Shopping
+4/1/2024,4,hetang,100000,70000,Cab Fare,1165,Cab Fare
+4/1/2024,4,hetang,100000,70000,Washing Machine Repair,968,Washing Machine Repair
+5/1/2024,4,hetang,100000,70000,Coffee,1559,Coffee
+5/1/2024,4,hetang,100000,70000,Taxi,5411,Taxi
+5/1/2024,4,hetang,100000,70000,Dinner,3376,Dinner
+5/1/2024,4,hetang,100000,70000,Gym Membership,1812,Gym Membership
+5/1/2024,4,hetang,100000,70000,Rent,7980,Rent
+5/1/2024,4,hetang,100000,70000,Grocery Shopping,3150,Grocery Shopping
+5/1/2024,4,hetang,100000,70000,Cab Fare,1346,Cab Fare
+5/1/2024,4,hetang,100000,70000,Washing Machine Repair,563,Washing Machine Repair
+6/1/2024,4,hetang,100000,70000,Coffee,1674,Coffee
+6/1/2024,4,hetang,100000,70000,Taxi,5284,Taxi
+6/1/2024,4,hetang,100000,70000,Dinner,5568,Dinner
+6/1/2024,4,hetang,100000,70000,Gym Membership,1806,Gym Membership
+6/1/2024,4,hetang,100000,70000,Rent,7976,Rent
+6/1/2024,4,hetang,100000,70000,Grocery Shopping,3723,Grocery Shopping
+6/1/2024,4,hetang,100000,70000,Cab Fare,1280,Cab Fare
+6/1/2024,4,hetang,100000,70000,Washing Machine Repair,319,Washing Machine Repair
+7/1/2024,4,hetang,100000,70000,Coffee,1633,Coffee
+7/1/2024,4,hetang,100000,70000,Taxi,5643,Taxi
+7/1/2024,4,hetang,100000,70000,Dinner,4352,Dinner
+7/1/2024,4,hetang,100000,70000,Gym Membership,1723,Gym Membership
+7/1/2024,4,hetang,100000,70000,Rent,7619,Rent
+7/1/2024,4,hetang,100000,70000,Grocery Shopping,3098,Grocery Shopping
+7/1/2024,4,hetang,100000,70000,Cab Fare,1134,Cab Fare
+7/1/2024,4,hetang,100000,70000,Washing Machine Repair,876,Washing Machine Repair
+8/1/2024,4,hetang,100000,70000,Coffee,1784,Coffee
+8/1/2024,4,hetang,100000,70000,Taxi,5795,Taxi
+8/1/2024,4,hetang,100000,70000,Dinner,5389,Dinner
+8/1/2024,4,hetang,100000,70000,Gym Membership,1646,Gym Membership
+8/1/2024,4,hetang,100000,70000,Rent,7479,Rent
+8/1/2024,4,hetang,100000,70000,Grocery Shopping,3185,Grocery Shopping
+8/1/2024,4,hetang,100000,70000,Cab Fare,1096,Cab Fare
+8/1/2024,4,hetang,100000,70000,Washing Machine Repair,772,Washing Machine Repair
+9/1/2024,4,hetang,100000,70000,Coffee,1734,Coffee
+9/1/2024,4,hetang,100000,70000,Taxi,5194,Taxi
+9/1/2024,4,hetang,100000,70000,Dinner,5033,Dinner
+9/1/2024,4,hetang,100000,70000,Gym Membership,1823,Gym Membership
+9/1/2024,4,hetang,100000,70000,Rent,7445,Rent
+9/1/2024,4,hetang,100000,70000,Grocery Shopping,3532,Grocery Shopping
+9/1/2024,4,hetang,100000,70000,Cab Fare,1070,Cab Fare
+9/1/2024,4,hetang,100000,70000,Washing Machine Repair,222,Washing Machine Repair
+10/1/2024,4,hetang,100000,70000,Coffee,1605,Coffee
+10/1/2024,4,hetang,100000,70000,Taxi,5189,Taxi
+10/1/2024,4,hetang,100000,70000,Dinner,2489,Dinner
+10/1/2024,4,hetang,100000,70000,Gym Membership,1716,Gym Membership
+10/1/2024,4,hetang,100000,70000,Rent,7480,Rent
+10/1/2024,4,hetang,100000,70000,Grocery Shopping,3158,Grocery Shopping
+10/1/2024,4,hetang,100000,70000,Cab Fare,1030,Cab Fare
+10/1/2024,4,hetang,100000,70000,Washing Machine Repair,295,Washing Machine Repair
+11/1/2024,4,hetang,100000,70000,Coffee,1884,Coffee
+11/1/2024,4,hetang,100000,70000,Taxi,5783,Taxi
+11/1/2024,4,hetang,100000,70000,Dinner,4644,Dinner
+11/1/2024,4,hetang,100000,70000,Gym Membership,1946,Gym Membership
+11/1/2024,4,hetang,100000,70000,Rent,7143,Rent
+11/1/2024,4,hetang,100000,70000,Grocery Shopping,3288,Grocery Shopping
+11/1/2024,4,hetang,100000,70000,Cab Fare,1440,Cab Fare
+11/1/2024,4,hetang,100000,70000,Washing Machine Repair,220,Washing Machine Repair
+12/1/2024,4,hetang,100000,70000,Coffee,1825,Coffee
+12/1/2024,4,hetang,100000,70000,Taxi,5369,Taxi
+12/1/2024,4,hetang,100000,70000,Dinner,5632,Dinner
+12/1/2024,4,hetang,100000,70000,Gym Membership,1811,Gym Membership
+12/1/2024,4,hetang,100000,70000,Rent,7337,Rent
+12/1/2024,4,hetang,100000,70000,Grocery Shopping,3774,Grocery Shopping
+12/1/2024,4,hetang,100000,70000,Cab Fare,1024,Cab Fare
+12/1/2024,4,hetang,100000,70000,Washing Machine Repair,526,Washing Machine Repair
+1/1/2024,5,Dhruv,200000,140000,Coffee,1911,Coffee
+1/1/2024,5,Dhruv,200000,140000,Taxi,5491,Taxi
+1/1/2024,5,Dhruv,200000,140000,Dinner,2861,Dinner
+1/1/2024,5,Dhruv,200000,140000,Gym Membership,1509,Gym Membership
+1/1/2024,5,Dhruv,200000,140000,Rent,7476,Rent
+1/1/2024,5,Dhruv,200000,140000,Grocery Shopping,3540,Grocery Shopping
+1/1/2024,5,Dhruv,200000,140000,Cab Fare,1476,Cab Fare
+1/1/2024,5,Dhruv,200000,140000,Washing Machine Repair,801,Washing Machine Repair
+2/1/2024,5,Dhruv,200000,140000,Coffee,1566,Coffee
+2/1/2024,5,Dhruv,200000,140000,Taxi,5973,Taxi
+2/1/2024,5,Dhruv,200000,140000,Dinner,2009,Dinner
+2/1/2024,5,Dhruv,200000,140000,Gym Membership,1960,Gym Membership
+2/1/2024,5,Dhruv,200000,140000,Rent,7239,Rent
+2/1/2024,5,Dhruv,200000,140000,Grocery Shopping,3296,Grocery Shopping
+2/1/2024,5,Dhruv,200000,140000,Cab Fare,1134,Cab Fare
+2/1/2024,5,Dhruv,200000,140000,Washing Machine Repair,318,Washing Machine Repair
+3/1/2024,5,Dhruv,200000,140000,Coffee,1921,Coffee
+3/1/2024,5,Dhruv,200000,140000,Taxi,5862,Taxi
+3/1/2024,5,Dhruv,200000,140000,Dinner,5142,Dinner
+3/1/2024,5,Dhruv,200000,140000,Gym Membership,1771,Gym Membership
+3/1/2024,5,Dhruv,200000,140000,Rent,7502,Rent
+3/1/2024,5,Dhruv,200000,140000,Grocery Shopping,3115,Grocery Shopping
+3/1/2024,5,Dhruv,200000,140000,Cab Fare,1207,Cab Fare
+3/1/2024,5,Dhruv,200000,140000,Washing Machine Repair,387,Washing Machine Repair
+4/1/2024,5,Dhruv,200000,140000,Coffee,1694,Coffee
+4/1/2024,5,Dhruv,200000,140000,Taxi,5905,Taxi
+4/1/2024,5,Dhruv,200000,140000,Dinner,6000,Dinner
+4/1/2024,5,Dhruv,200000,140000,Gym Membership,1895,Gym Membership
+4/1/2024,5,Dhruv,200000,140000,Rent,7911,Rent
+4/1/2024,5,Dhruv,200000,140000,Grocery Shopping,3677,Grocery Shopping
+4/1/2024,5,Dhruv,200000,140000,Cab Fare,1270,Cab Fare
+4/1/2024,5,Dhruv,200000,140000,Washing Machine Repair,339,Washing Machine Repair
+5/1/2024,5,Dhruv,200000,140000,Coffee,1892,Coffee
+5/1/2024,5,Dhruv,200000,140000,Taxi,5463,Taxi
+5/1/2024,5,Dhruv,200000,140000,Dinner,3262,Dinner
+5/1/2024,5,Dhruv,200000,140000,Gym Membership,1530,Gym Membership
+5/1/2024,5,Dhruv,200000,140000,Rent,7541,Rent
+5/1/2024,5,Dhruv,200000,140000,Grocery Shopping,3741,Grocery Shopping
+5/1/2024,5,Dhruv,200000,140000,Cab Fare,1421,Cab Fare
+5/1/2024,5,Dhruv,200000,140000,Washing Machine Repair,863,Washing Machine Repair
+6/1/2024,5,Dhruv,200000,140000,Coffee,1589,Coffee
+6/1/2024,5,Dhruv,200000,140000,Taxi,5557,Taxi
+6/1/2024,5,Dhruv,200000,140000,Dinner,5793,Dinner
+6/1/2024,5,Dhruv,200000,140000,Gym Membership,1573,Gym Membership
+6/1/2024,5,Dhruv,200000,140000,Rent,7491,Rent
+6/1/2024,5,Dhruv,200000,140000,Grocery Shopping,3962,Grocery Shopping
+6/1/2024,5,Dhruv,200000,140000,Cab Fare,1459,Cab Fare
+6/1/2024,5,Dhruv,200000,140000,Washing Machine Repair,695,Washing Machine Repair
+7/1/2024,5,Dhruv,200000,140000,Coffee,1872,Coffee
+7/1/2024,5,Dhruv,200000,140000,Taxi,5901,Taxi
+7/1/2024,5,Dhruv,200000,140000,Dinner,3899,Dinner
+7/1/2024,5,Dhruv,200000,140000,Gym Membership,1704,Gym Membership
+7/1/2024,5,Dhruv,200000,140000,Rent,7424,Rent
+7/1/2024,5,Dhruv,200000,140000,Grocery Shopping,3385,Grocery Shopping
+7/1/2024,5,Dhruv,200000,140000,Cab Fare,1166,Cab Fare
+7/1/2024,5,Dhruv,200000,140000,Washing Machine Repair,677,Washing Machine Repair
+8/1/2024,5,Dhruv,200000,140000,Coffee,1640,Coffee
+8/1/2024,5,Dhruv,200000,140000,Taxi,5928,Taxi
+8/1/2024,5,Dhruv,200000,140000,Dinner,3036,Dinner
+8/1/2024,5,Dhruv,200000,140000,Gym Membership,1701,Gym Membership
+8/1/2024,5,Dhruv,200000,140000,Rent,7599,Rent
+8/1/2024,5,Dhruv,200000,140000,Grocery Shopping,3975,Grocery Shopping
+8/1/2024,5,Dhruv,200000,140000,Cab Fare,1462,Cab Fare
+8/1/2024,5,Dhruv,200000,140000,Washing Machine Repair,587,Washing Machine Repair
+9/1/2024,5,Dhruv,200000,140000,Coffee,1536,Coffee
+9/1/2024,5,Dhruv,200000,140000,Taxi,5413,Taxi
+9/1/2024,5,Dhruv,200000,140000,Dinner,4075,Dinner
+9/1/2024,5,Dhruv,200000,140000,Gym Membership,1539,Gym Membership
+9/1/2024,5,Dhruv,200000,140000,Rent,7416,Rent
+9/1/2024,5,Dhruv,200000,140000,Grocery Shopping,3013,Grocery Shopping
+9/1/2024,5,Dhruv,200000,140000,Cab Fare,1449,Cab Fare
+9/1/2024,5,Dhruv,200000,140000,Washing Machine Repair,786,Washing Machine Repair
+10/1/2024,5,Dhruv,200000,140000,Coffee,1919,Coffee
+10/1/2024,5,Dhruv,200000,140000,Taxi,5600,Taxi
+10/1/2024,5,Dhruv,200000,140000,Dinner,4647,Dinner
+10/1/2024,5,Dhruv,200000,140000,Gym Membership,1714,Gym Membership
+10/1/2024,5,Dhruv,200000,140000,Rent,7544,Rent
+10/1/2024,5,Dhruv,200000,140000,Grocery Shopping,3362,Grocery Shopping
+10/1/2024,5,Dhruv,200000,140000,Cab Fare,1487,Cab Fare
+10/1/2024,5,Dhruv,200000,140000,Washing Machine Repair,316,Washing Machine Repair
+11/1/2024,5,Dhruv,200000,140000,Coffee,1797,Coffee
+11/1/2024,5,Dhruv,200000,140000,Taxi,5258,Taxi
+11/1/2024,5,Dhruv,200000,140000,Dinner,5201,Dinner
+11/1/2024,5,Dhruv,200000,140000,Gym Membership,1652,Gym Membership
+11/1/2024,5,Dhruv,200000,140000,Rent,7459,Rent
+11/1/2024,5,Dhruv,200000,140000,Grocery Shopping,3415,Grocery Shopping
+11/1/2024,5,Dhruv,200000,140000,Cab Fare,1254,Cab Fare
+11/1/2024,5,Dhruv,200000,140000,Washing Machine Repair,421,Washing Machine Repair
+12/1/2024,5,Dhruv,200000,140000,Coffee,1857,Coffee
+12/1/2024,5,Dhruv,200000,140000,Taxi,5124,Taxi
+12/1/2024,5,Dhruv,200000,140000,Dinner,3967,Dinner
+12/1/2024,5,Dhruv,200000,140000,Gym Membership,1794,Gym Membership
+12/1/2024,5,Dhruv,200000,140000,Rent,7091,Rent
+12/1/2024,5,Dhruv,200000,140000,Grocery Shopping,3052,Grocery Shopping
+12/1/2024,5,Dhruv,200000,140000,Cab Fare,1014,Cab Fare
+12/1/2024,5,Dhruv,200000,140000,Washing Machine Repair,792,Washing Machine Repair
+1/1/2024,6,het,189000,132300,Coffee,1804,Coffee
+1/1/2024,6,het,189000,132300,Taxi,5784,Taxi
+1/1/2024,6,het,189000,132300,Dinner,5225,Dinner
+1/1/2024,6,het,189000,132300,Gym Membership,1994,Gym Membership
+1/1/2024,6,het,189000,132300,Rent,7983,Rent
+1/1/2024,6,het,189000,132300,Grocery Shopping,3751,Grocery Shopping
+1/1/2024,6,het,189000,132300,Cab Fare,1309,Cab Fare
+1/1/2024,6,het,189000,132300,Washing Machine Repair,814,Washing Machine Repair
+2/1/2024,6,het,189000,132300,Coffee,1650,Coffee
+2/1/2024,6,het,189000,132300,Taxi,5579,Taxi
+2/1/2024,6,het,189000,132300,Dinner,4286,Dinner
+2/1/2024,6,het,189000,132300,Gym Membership,1697,Gym Membership
+2/1/2024,6,het,189000,132300,Rent,7302,Rent
+2/1/2024,6,het,189000,132300,Grocery Shopping,3347,Grocery Shopping
+2/1/2024,6,het,189000,132300,Cab Fare,1245,Cab Fare
+2/1/2024,6,het,189000,132300,Washing Machine Repair,556,Washing Machine Repair
+3/1/2024,6,het,189000,132300,Coffee,1980,Coffee
+3/1/2024,6,het,189000,132300,Taxi,5041,Taxi
+3/1/2024,6,het,189000,132300,Dinner,5031,Dinner
+3/1/2024,6,het,189000,132300,Gym Membership,1864,Gym Membership
+3/1/2024,6,het,189000,132300,Rent,7669,Rent
+3/1/2024,6,het,189000,132300,Grocery Shopping,3519,Grocery Shopping
+3/1/2024,6,het,189000,132300,Cab Fare,1455,Cab Fare
+3/1/2024,6,het,189000,132300,Washing Machine Repair,704,Washing Machine Repair
+4/1/2024,6,het,189000,132300,Coffee,1578,Coffee
+4/1/2024,6,het,189000,132300,Taxi,5741,Taxi
+4/1/2024,6,het,189000,132300,Dinner,4825,Dinner
+4/1/2024,6,het,189000,132300,Gym Membership,1541,Gym Membership
+4/1/2024,6,het,189000,132300,Rent,7942,Rent
+4/1/2024,6,het,189000,132300,Grocery Shopping,3661,Grocery Shopping
+4/1/2024,6,het,189000,132300,Cab Fare,1302,Cab Fare
+4/1/2024,6,het,189000,132300,Washing Machine Repair,667,Washing Machine Repair
+5/1/2024,6,het,189000,132300,Coffee,1959,Coffee
+5/1/2024,6,het,189000,132300,Taxi,5530,Taxi
+5/1/2024,6,het,189000,132300,Dinner,5713,Dinner
+5/1/2024,6,het,189000,132300,Gym Membership,1592,Gym Membership
+5/1/2024,6,het,189000,132300,Rent,7041,Rent
+5/1/2024,6,het,189000,132300,Grocery Shopping,3595,Grocery Shopping
+5/1/2024,6,het,189000,132300,Cab Fare,1256,Cab Fare
+5/1/2024,6,het,189000,132300,Washing Machine Repair,241,Washing Machine Repair
+6/1/2024,6,het,189000,132300,Coffee,1598,Coffee
+6/1/2024,6,het,189000,132300,Taxi,5500,Taxi
+6/1/2024,6,het,189000,132300,Dinner,3393,Dinner
+6/1/2024,6,het,189000,132300,Gym Membership,1759,Gym Membership
+6/1/2024,6,het,189000,132300,Rent,7379,Rent
+6/1/2024,6,het,189000,132300,Grocery Shopping,3777,Grocery Shopping
+6/1/2024,6,het,189000,132300,Cab Fare,1003,Cab Fare
+6/1/2024,6,het,189000,132300,Washing Machine Repair,894,Washing Machine Repair
+7/1/2024,6,het,189000,132300,Coffee,1916,Coffee
+7/1/2024,6,het,189000,132300,Taxi,5630,Taxi
+7/1/2024,6,het,189000,132300,Dinner,2252,Dinner
+7/1/2024,6,het,189000,132300,Gym Membership,1914,Gym Membership
+7/1/2024,6,het,189000,132300,Rent,7358,Rent
+7/1/2024,6,het,189000,132300,Grocery Shopping,3724,Grocery Shopping
+7/1/2024,6,het,189000,132300,Cab Fare,1259,Cab Fare
+7/1/2024,6,het,189000,132300,Washing Machine Repair,412,Washing Machine Repair
+8/1/2024,6,het,189000,132300,Coffee,1873,Coffee
+8/1/2024,6,het,189000,132300,Taxi,5552,Taxi
+8/1/2024,6,het,189000,132300,Dinner,2378,Dinner
+8/1/2024,6,het,189000,132300,Gym Membership,1930,Gym Membership
+8/1/2024,6,het,189000,132300,Rent,7548,Rent
+8/1/2024,6,het,189000,132300,Grocery Shopping,3894,Grocery Shopping
+8/1/2024,6,het,189000,132300,Cab Fare,1383,Cab Fare
+8/1/2024,6,het,189000,132300,Washing Machine Repair,870,Washing Machine Repair
+9/1/2024,6,het,189000,132300,Coffee,1833,Coffee
+9/1/2024,6,het,189000,132300,Taxi,5697,Taxi
+9/1/2024,6,het,189000,132300,Dinner,4808,Dinner
+9/1/2024,6,het,189000,132300,Gym Membership,1728,Gym Membership
+9/1/2024,6,het,189000,132300,Rent,7720,Rent
+9/1/2024,6,het,189000,132300,Grocery Shopping,3181,Grocery Shopping
+9/1/2024,6,het,189000,132300,Cab Fare,1075,Cab Fare
+9/1/2024,6,het,189000,132300,Washing Machine Repair,665,Washing Machine Repair
+10/1/2024,6,het,189000,132300,Coffee,1676,Coffee
+10/1/2024,6,het,189000,132300,Taxi,5225,Taxi
+10/1/2024,6,het,189000,132300,Dinner,3844,Dinner
+10/1/2024,6,het,189000,132300,Gym Membership,1624,Gym Membership
+10/1/2024,6,het,189000,132300,Rent,7545,Rent
+10/1/2024,6,het,189000,132300,Grocery Shopping,3443,Grocery Shopping
+10/1/2024,6,het,189000,132300,Cab Fare,1058,Cab Fare
+10/1/2024,6,het,189000,132300,Washing Machine Repair,610,Washing Machine Repair
+11/1/2024,6,het,189000,132300,Coffee,1591,Coffee
+11/1/2024,6,het,189000,132300,Taxi,5678,Taxi
+11/1/2024,6,het,189000,132300,Dinner,3484,Dinner
+11/1/2024,6,het,189000,132300,Gym Membership,1829,Gym Membership
+11/1/2024,6,het,189000,132300,Rent,7442,Rent
+11/1/2024,6,het,189000,132300,Grocery Shopping,3734,Grocery Shopping
+11/1/2024,6,het,189000,132300,Cab Fare,1324,Cab Fare
+11/1/2024,6,het,189000,132300,Washing Machine Repair,233,Washing Machine Repair
+12/1/2024,6,het,189000,132300,Coffee,1650,Coffee
+12/1/2024,6,het,189000,132300,Taxi,5573,Taxi
+12/1/2024,6,het,189000,132300,Dinner,4887,Dinner
+12/1/2024,6,het,189000,132300,Gym Membership,1790,Gym Membership
+12/1/2024,6,het,189000,132300,Rent,7084,Rent
+12/1/2024,6,het,189000,132300,Grocery Shopping,3890,Grocery Shopping
+12/1/2024,6,het,189000,132300,Cab Fare,1416,Cab Fare
+12/1/2024,6,het,189000,132300,Washing Machine Repair,696,Washing Machine Repair
+1/1/2024,7,smit,220000,154000,Coffee,1561,Coffee
+1/1/2024,7,smit,220000,154000,Taxi,5171,Taxi
+1/1/2024,7,smit,220000,154000,Dinner,4375,Dinner
+1/1/2024,7,smit,220000,154000,Gym Membership,1700,Gym Membership
+1/1/2024,7,smit,220000,154000,Rent,7201,Rent
+1/1/2024,7,smit,220000,154000,Grocery Shopping,3688,Grocery Shopping
+1/1/2024,7,smit,220000,154000,Cab Fare,1097,Cab Fare
+1/1/2024,7,smit,220000,154000,Washing Machine Repair,827,Washing Machine Repair
+2/1/2024,7,smit,220000,154000,Coffee,1874,Coffee
+2/1/2024,7,smit,220000,154000,Taxi,5000,Taxi
+2/1/2024,7,smit,220000,154000,Dinner,5433,Dinner
+2/1/2024,7,smit,220000,154000,Gym Membership,1518,Gym Membership
+2/1/2024,7,smit,220000,154000,Rent,7808,Rent
+2/1/2024,7,smit,220000,154000,Grocery Shopping,3905,Grocery Shopping
+2/1/2024,7,smit,220000,154000,Cab Fare,1076,Cab Fare
+2/1/2024,7,smit,220000,154000,Washing Machine Repair,473,Washing Machine Repair
+3/1/2024,7,smit,220000,154000,Coffee,1658,Coffee
+3/1/2024,7,smit,220000,154000,Taxi,5193,Taxi
+3/1/2024,7,smit,220000,154000,Dinner,4986,Dinner
+3/1/2024,7,smit,220000,154000,Gym Membership,1677,Gym Membership
+3/1/2024,7,smit,220000,154000,Rent,7602,Rent
+3/1/2024,7,smit,220000,154000,Grocery Shopping,3333,Grocery Shopping
+3/1/2024,7,smit,220000,154000,Cab Fare,1231,Cab Fare
+3/1/2024,7,smit,220000,154000,Washing Machine Repair,906,Washing Machine Repair
+4/1/2024,7,smit,220000,154000,Coffee,1615,Coffee
+4/1/2024,7,smit,220000,154000,Taxi,5324,Taxi
+4/1/2024,7,smit,220000,154000,Dinner,3077,Dinner
+4/1/2024,7,smit,220000,154000,Gym Membership,1534,Gym Membership
+4/1/2024,7,smit,220000,154000,Rent,7369,Rent
+4/1/2024,7,smit,220000,154000,Grocery Shopping,3897,Grocery Shopping
+4/1/2024,7,smit,220000,154000,Cab Fare,1074,Cab Fare
+4/1/2024,7,smit,220000,154000,Washing Machine Repair,611,Washing Machine Repair
+5/1/2024,7,smit,220000,154000,Coffee,1548,Coffee
+5/1/2024,7,smit,220000,154000,Taxi,5706,Taxi
+5/1/2024,7,smit,220000,154000,Dinner,5269,Dinner
+5/1/2024,7,smit,220000,154000,Gym Membership,1919,Gym Membership
+5/1/2024,7,smit,220000,154000,Rent,7504,Rent
+5/1/2024,7,smit,220000,154000,Grocery Shopping,3727,Grocery Shopping
+5/1/2024,7,smit,220000,154000,Cab Fare,1254,Cab Fare
+5/1/2024,7,smit,220000,154000,Washing Machine Repair,811,Washing Machine Repair
+6/1/2024,7,smit,220000,154000,Coffee,1847,Coffee
+6/1/2024,7,smit,220000,154000,Taxi,5897,Taxi
+6/1/2024,7,smit,220000,154000,Dinner,4738,Dinner
+6/1/2024,7,smit,220000,154000,Gym Membership,1536,Gym Membership
+6/1/2024,7,smit,220000,154000,Rent,7653,Rent
+6/1/2024,7,smit,220000,154000,Grocery Shopping,3201,Grocery Shopping
+6/1/2024,7,smit,220000,154000,Cab Fare,1338,Cab Fare
+6/1/2024,7,smit,220000,154000,Washing Machine Repair,625,Washing Machine Repair
+7/1/2024,7,smit,220000,154000,Coffee,1958,Coffee
+7/1/2024,7,smit,220000,154000,Taxi,5037,Taxi
+7/1/2024,7,smit,220000,154000,Dinner,2114,Dinner
+7/1/2024,7,smit,220000,154000,Gym Membership,1577,Gym Membership
+7/1/2024,7,smit,220000,154000,Rent,7748,Rent
+7/1/2024,7,smit,220000,154000,Grocery Shopping,3796,Grocery Shopping
+7/1/2024,7,smit,220000,154000,Cab Fare,1486,Cab Fare
+7/1/2024,7,smit,220000,154000,Washing Machine Repair,231,Washing Machine Repair
+8/1/2024,7,smit,220000,154000,Coffee,1966,Coffee
+8/1/2024,7,smit,220000,154000,Taxi,5294,Taxi
+8/1/2024,7,smit,220000,154000,Dinner,5844,Dinner
+8/1/2024,7,smit,220000,154000,Gym Membership,1505,Gym Membership
+8/1/2024,7,smit,220000,154000,Rent,7800,Rent
+8/1/2024,7,smit,220000,154000,Grocery Shopping,3618,Grocery Shopping
+8/1/2024,7,smit,220000,154000,Cab Fare,1348,Cab Fare
+8/1/2024,7,smit,220000,154000,Washing Machine Repair,569,Washing Machine Repair
+9/1/2024,7,smit,220000,154000,Coffee,1977,Coffee
+9/1/2024,7,smit,220000,154000,Taxi,5324,Taxi
+9/1/2024,7,smit,220000,154000,Dinner,2543,Dinner
+9/1/2024,7,smit,220000,154000,Gym Membership,1521,Gym Membership
+9/1/2024,7,smit,220000,154000,Rent,7144,Rent
+9/1/2024,7,smit,220000,154000,Grocery Shopping,3351,Grocery Shopping
+9/1/2024,7,smit,220000,154000,Cab Fare,1287,Cab Fare
+9/1/2024,7,smit,220000,154000,Washing Machine Repair,453,Washing Machine Repair
+10/1/2024,7,smit,220000,154000,Coffee,1642,Coffee
+10/1/2024,7,smit,220000,154000,Taxi,5872,Taxi
+10/1/2024,7,smit,220000,154000,Dinner,4322,Dinner
+10/1/2024,7,smit,220000,154000,Gym Membership,1939,Gym Membership
+10/1/2024,7,smit,220000,154000,Rent,7502,Rent
+10/1/2024,7,smit,220000,154000,Grocery Shopping,3287,Grocery Shopping
+10/1/2024,7,smit,220000,154000,Cab Fare,1028,Cab Fare
+10/1/2024,7,smit,220000,154000,Washing Machine Repair,882,Washing Machine Repair
+11/1/2024,7,smit,220000,154000,Coffee,1954,Coffee
+11/1/2024,7,smit,220000,154000,Taxi,5647,Taxi
+11/1/2024,7,smit,220000,154000,Dinner,2417,Dinner
+11/1/2024,7,smit,220000,154000,Gym Membership,1976,Gym Membership
+11/1/2024,7,smit,220000,154000,Rent,7410,Rent
+11/1/2024,7,smit,220000,154000,Grocery Shopping,3108,Grocery Shopping
+11/1/2024,7,smit,220000,154000,Cab Fare,1061,Cab Fare
+11/1/2024,7,smit,220000,154000,Washing Machine Repair,400,Washing Machine Repair
+12/1/2024,7,smit,220000,154000,Coffee,1778,Coffee
+12/1/2024,7,smit,220000,154000,Taxi,5144,Taxi
+12/1/2024,7,smit,220000,154000,Dinner,2749,Dinner
+12/1/2024,7,smit,220000,154000,Gym Membership,1659,Gym Membership
+12/1/2024,7,smit,220000,154000,Rent,7828,Rent
+12/1/2024,7,smit,220000,154000,Grocery Shopping,3976,Grocery Shopping
+12/1/2024,7,smit,220000,154000,Cab Fare,1049,Cab Fare
+12/1/2024,7,smit,220000,154000,Washing Machine Repair,287,Washing Machine Repair
+1/1/2024,8,tushar,130000,91000,Coffee,1749,Coffee
+1/1/2024,8,tushar,130000,91000,Taxi,5300,Taxi
+1/1/2024,8,tushar,130000,91000,Dinner,5019,Dinner
+1/1/2024,8,tushar,130000,91000,Gym Membership,1971,Gym Membership
+1/1/2024,8,tushar,130000,91000,Rent,7996,Rent
+1/1/2024,8,tushar,130000,91000,Grocery Shopping,3819,Grocery Shopping
+1/1/2024,8,tushar,130000,91000,Cab Fare,1441,Cab Fare
+1/1/2024,8,tushar,130000,91000,Washing Machine Repair,947,Washing Machine Repair
+2/1/2024,8,tushar,130000,91000,Coffee,1963,Coffee
+2/1/2024,8,tushar,130000,91000,Taxi,5493,Taxi
+2/1/2024,8,tushar,130000,91000,Dinner,3313,Dinner
+2/1/2024,8,tushar,130000,91000,Gym Membership,1810,Gym Membership
+2/1/2024,8,tushar,130000,91000,Rent,7697,Rent
+2/1/2024,8,tushar,130000,91000,Grocery Shopping,3823,Grocery Shopping
+2/1/2024,8,tushar,130000,91000,Cab Fare,1047,Cab Fare
+2/1/2024,8,tushar,130000,91000,Washing Machine Repair,476,Washing Machine Repair
+3/1/2024,8,tushar,130000,91000,Coffee,1947,Coffee
+3/1/2024,8,tushar,130000,91000,Taxi,5597,Taxi
+3/1/2024,8,tushar,130000,91000,Dinner,4403,Dinner
+3/1/2024,8,tushar,130000,91000,Gym Membership,1855,Gym Membership
+3/1/2024,8,tushar,130000,91000,Rent,7872,Rent
+3/1/2024,8,tushar,130000,91000,Grocery Shopping,3915,Grocery Shopping
+3/1/2024,8,tushar,130000,91000,Cab Fare,1451,Cab Fare
+3/1/2024,8,tushar,130000,91000,Washing Machine Repair,875,Washing Machine Repair
+4/1/2024,8,tushar,130000,91000,Coffee,1726,Coffee
+4/1/2024,8,tushar,130000,91000,Taxi,5723,Taxi
+4/1/2024,8,tushar,130000,91000,Dinner,3137,Dinner
+4/1/2024,8,tushar,130000,91000,Gym Membership,1983,Gym Membership
+4/1/2024,8,tushar,130000,91000,Rent,7212,Rent
+4/1/2024,8,tushar,130000,91000,Grocery Shopping,3988,Grocery Shopping
+4/1/2024,8,tushar,130000,91000,Cab Fare,1224,Cab Fare
+4/1/2024,8,tushar,130000,91000,Washing Machine Repair,597,Washing Machine Repair
+5/1/2024,8,tushar,130000,91000,Coffee,1537,Coffee
+5/1/2024,8,tushar,130000,91000,Taxi,5107,Taxi
+5/1/2024,8,tushar,130000,91000,Dinner,4998,Dinner
+5/1/2024,8,tushar,130000,91000,Gym Membership,1613,Gym Membership
+5/1/2024,8,tushar,130000,91000,Rent,7198,Rent
+5/1/2024,8,tushar,130000,91000,Grocery Shopping,3470,Grocery Shopping
+5/1/2024,8,tushar,130000,91000,Cab Fare,1125,Cab Fare
+5/1/2024,8,tushar,130000,91000,Washing Machine Repair,524,Washing Machine Repair
+6/1/2024,8,tushar,130000,91000,Coffee,1942,Coffee
+6/1/2024,8,tushar,130000,91000,Taxi,5443,Taxi
+6/1/2024,8,tushar,130000,91000,Dinner,5898,Dinner
+6/1/2024,8,tushar,130000,91000,Gym Membership,1556,Gym Membership
+6/1/2024,8,tushar,130000,91000,Rent,7145,Rent
+6/1/2024,8,tushar,130000,91000,Grocery Shopping,3540,Grocery Shopping
+6/1/2024,8,tushar,130000,91000,Cab Fare,1016,Cab Fare
+6/1/2024,8,tushar,130000,91000,Washing Machine Repair,337,Washing Machine Repair
+7/1/2024,8,tushar,130000,91000,Coffee,1616,Coffee
+7/1/2024,8,tushar,130000,91000,Taxi,5544,Taxi
+7/1/2024,8,tushar,130000,91000,Dinner,3032,Dinner
+7/1/2024,8,tushar,130000,91000,Gym Membership,1906,Gym Membership
+7/1/2024,8,tushar,130000,91000,Rent,7178,Rent
+7/1/2024,8,tushar,130000,91000,Grocery Shopping,3421,Grocery Shopping
+7/1/2024,8,tushar,130000,91000,Cab Fare,1496,Cab Fare
+7/1/2024,8,tushar,130000,91000,Washing Machine Repair,971,Washing Machine Repair
+8/1/2024,8,tushar,130000,91000,Coffee,1741,Coffee
+8/1/2024,8,tushar,130000,91000,Taxi,5704,Taxi
+8/1/2024,8,tushar,130000,91000,Dinner,5307,Dinner
+8/1/2024,8,tushar,130000,91000,Gym Membership,1633,Gym Membership
+8/1/2024,8,tushar,130000,91000,Rent,7739,Rent
+8/1/2024,8,tushar,130000,91000,Grocery Shopping,3056,Grocery Shopping
+8/1/2024,8,tushar,130000,91000,Cab Fare,1465,Cab Fare
+8/1/2024,8,tushar,130000,91000,Washing Machine Repair,400,Washing Machine Repair
+9/1/2024,8,tushar,130000,91000,Coffee,1625,Coffee
+9/1/2024,8,tushar,130000,91000,Taxi,5502,Taxi
+9/1/2024,8,tushar,130000,91000,Dinner,3780,Dinner
+9/1/2024,8,tushar,130000,91000,Gym Membership,1665,Gym Membership
+9/1/2024,8,tushar,130000,91000,Rent,7652,Rent
+9/1/2024,8,tushar,130000,91000,Grocery Shopping,3780,Grocery Shopping
+9/1/2024,8,tushar,130000,91000,Cab Fare,1328,Cab Fare
+9/1/2024,8,tushar,130000,91000,Washing Machine Repair,269,Washing Machine Repair
+10/1/2024,8,tushar,130000,91000,Coffee,1680,Coffee
+10/1/2024,8,tushar,130000,91000,Taxi,5282,Taxi
+10/1/2024,8,tushar,130000,91000,Dinner,4857,Dinner
+10/1/2024,8,tushar,130000,91000,Gym Membership,1509,Gym Membership
+10/1/2024,8,tushar,130000,91000,Rent,7306,Rent
+10/1/2024,8,tushar,130000,91000,Grocery Shopping,3018,Grocery Shopping
+10/1/2024,8,tushar,130000,91000,Cab Fare,1436,Cab Fare
+10/1/2024,8,tushar,130000,91000,Washing Machine Repair,779,Washing Machine Repair
+11/1/2024,8,tushar,130000,91000,Coffee,1952,Coffee
+11/1/2024,8,tushar,130000,91000,Taxi,5871,Taxi
+11/1/2024,8,tushar,130000,91000,Dinner,3081,Dinner
+11/1/2024,8,tushar,130000,91000,Gym Membership,1750,Gym Membership
+11/1/2024,8,tushar,130000,91000,Rent,7038,Rent
+11/1/2024,8,tushar,130000,91000,Grocery Shopping,3941,Grocery Shopping
+11/1/2024,8,tushar,130000,91000,Cab Fare,1295,Cab Fare
+11/1/2024,8,tushar,130000,91000,Washing Machine Repair,488,Washing Machine Repair
+12/1/2024,8,tushar,130000,91000,Coffee,1556,Coffee
+12/1/2024,8,tushar,130000,91000,Taxi,5855,Taxi
+12/1/2024,8,tushar,130000,91000,Dinner,5512,Dinner
+12/1/2024,8,tushar,130000,91000,Gym Membership,1872,Gym Membership
+12/1/2024,8,tushar,130000,91000,Rent,7768,Rent
+12/1/2024,8,tushar,130000,91000,Grocery Shopping,3545,Grocery Shopping
+12/1/2024,8,tushar,130000,91000,Cab Fare,1049,Cab Fare
+12/1/2024,8,tushar,130000,91000,Washing Machine Repair,392,Washing Machine Repair
+1/1/2024,9,dhuloo,190000,133000,Coffee,1736,Coffee
+1/1/2024,9,dhuloo,190000,133000,Taxi,5921,Taxi
+1/1/2024,9,dhuloo,190000,133000,Dinner,3616,Dinner
+1/1/2024,9,dhuloo,190000,133000,Gym Membership,1745,Gym Membership
+1/1/2024,9,dhuloo,190000,133000,Rent,7677,Rent
+1/1/2024,9,dhuloo,190000,133000,Grocery Shopping,3666,Grocery Shopping
+1/1/2024,9,dhuloo,190000,133000,Cab Fare,1171,Cab Fare
+1/1/2024,9,dhuloo,190000,133000,Washing Machine Repair,220,Washing Machine Repair
+2/1/2024,9,dhuloo,190000,133000,Coffee,1924,Coffee
+2/1/2024,9,dhuloo,190000,133000,Taxi,5558,Taxi
+2/1/2024,9,dhuloo,190000,133000,Dinner,4738,Dinner
+2/1/2024,9,dhuloo,190000,133000,Gym Membership,1800,Gym Membership
+2/1/2024,9,dhuloo,190000,133000,Rent,7310,Rent
+2/1/2024,9,dhuloo,190000,133000,Grocery Shopping,3469,Grocery Shopping
+2/1/2024,9,dhuloo,190000,133000,Cab Fare,1153,Cab Fare
+2/1/2024,9,dhuloo,190000,133000,Washing Machine Repair,305,Washing Machine Repair
+3/1/2024,9,dhuloo,190000,133000,Coffee,1670,Coffee
+3/1/2024,9,dhuloo,190000,133000,Taxi,5392,Taxi
+3/1/2024,9,dhuloo,190000,133000,Dinner,3915,Dinner
+3/1/2024,9,dhuloo,190000,133000,Gym Membership,1604,Gym Membership
+3/1/2024,9,dhuloo,190000,133000,Rent,7291,Rent
+3/1/2024,9,dhuloo,190000,133000,Grocery Shopping,3272,Grocery Shopping
+3/1/2024,9,dhuloo,190000,133000,Cab Fare,1051,Cab Fare
+3/1/2024,9,dhuloo,190000,133000,Washing Machine Repair,948,Washing Machine Repair
+4/1/2024,9,dhuloo,190000,133000,Coffee,1700,Coffee
+4/1/2024,9,dhuloo,190000,133000,Taxi,5115,Taxi
+4/1/2024,9,dhuloo,190000,133000,Dinner,2403,Dinner
+4/1/2024,9,dhuloo,190000,133000,Gym Membership,1596,Gym Membership
+4/1/2024,9,dhuloo,190000,133000,Rent,7770,Rent
+4/1/2024,9,dhuloo,190000,133000,Grocery Shopping,3342,Grocery Shopping
+4/1/2024,9,dhuloo,190000,133000,Cab Fare,1485,Cab Fare
+4/1/2024,9,dhuloo,190000,133000,Washing Machine Repair,924,Washing Machine Repair
+5/1/2024,9,dhuloo,190000,133000,Coffee,1596,Coffee
+5/1/2024,9,dhuloo,190000,133000,Taxi,5683,Taxi
+5/1/2024,9,dhuloo,190000,133000,Dinner,3084,Dinner
+5/1/2024,9,dhuloo,190000,133000,Gym Membership,1531,Gym Membership
+5/1/2024,9,dhuloo,190000,133000,Rent,7862,Rent
+5/1/2024,9,dhuloo,190000,133000,Grocery Shopping,3682,Grocery Shopping
+5/1/2024,9,dhuloo,190000,133000,Cab Fare,1354,Cab Fare
+5/1/2024,9,dhuloo,190000,133000,Washing Machine Repair,883,Washing Machine Repair
+6/1/2024,9,dhuloo,190000,133000,Coffee,1749,Coffee
+6/1/2024,9,dhuloo,190000,133000,Taxi,5714,Taxi
+6/1/2024,9,dhuloo,190000,133000,Dinner,5788,Dinner
+6/1/2024,9,dhuloo,190000,133000,Gym Membership,1951,Gym Membership
+6/1/2024,9,dhuloo,190000,133000,Rent,7409,Rent
+6/1/2024,9,dhuloo,190000,133000,Grocery Shopping,3484,Grocery Shopping
+6/1/2024,9,dhuloo,190000,133000,Cab Fare,1155,Cab Fare
+6/1/2024,9,dhuloo,190000,133000,Washing Machine Repair,810,Washing Machine Repair
+7/1/2024,9,dhuloo,190000,133000,Coffee,1590,Coffee
+7/1/2024,9,dhuloo,190000,133000,Taxi,5106,Taxi
+7/1/2024,9,dhuloo,190000,133000,Dinner,5202,Dinner
+7/1/2024,9,dhuloo,190000,133000,Gym Membership,1697,Gym Membership
+7/1/2024,9,dhuloo,190000,133000,Rent,7441,Rent
+7/1/2024,9,dhuloo,190000,133000,Grocery Shopping,3249,Grocery Shopping
+7/1/2024,9,dhuloo,190000,133000,Cab Fare,1182,Cab Fare
+7/1/2024,9,dhuloo,190000,133000,Washing Machine Repair,267,Washing Machine Repair
+8/1/2024,9,dhuloo,190000,133000,Coffee,1622,Coffee
+8/1/2024,9,dhuloo,190000,133000,Taxi,5568,Taxi
+8/1/2024,9,dhuloo,190000,133000,Dinner,4647,Dinner
+8/1/2024,9,dhuloo,190000,133000,Gym Membership,1765,Gym Membership
+8/1/2024,9,dhuloo,190000,133000,Rent,7335,Rent
+8/1/2024,9,dhuloo,190000,133000,Grocery Shopping,3577,Grocery Shopping
+8/1/2024,9,dhuloo,190000,133000,Cab Fare,1286,Cab Fare
+8/1/2024,9,dhuloo,190000,133000,Washing Machine Repair,513,Washing Machine Repair
+9/1/2024,9,dhuloo,190000,133000,Coffee,1841,Coffee
+9/1/2024,9,dhuloo,190000,133000,Taxi,5254,Taxi
+9/1/2024,9,dhuloo,190000,133000,Dinner,3879,Dinner
+9/1/2024,9,dhuloo,190000,133000,Gym Membership,1953,Gym Membership
+9/1/2024,9,dhuloo,190000,133000,Rent,7470,Rent
+9/1/2024,9,dhuloo,190000,133000,Grocery Shopping,3080,Grocery Shopping
+9/1/2024,9,dhuloo,190000,133000,Cab Fare,1285,Cab Fare
+9/1/2024,9,dhuloo,190000,133000,Washing Machine Repair,468,Washing Machine Repair
+10/1/2024,9,dhuloo,190000,133000,Coffee,1558,Coffee
+10/1/2024,9,dhuloo,190000,133000,Taxi,5636,Taxi
+10/1/2024,9,dhuloo,190000,133000,Dinner,5114,Dinner
+10/1/2024,9,dhuloo,190000,133000,Gym Membership,1792,Gym Membership
+10/1/2024,9,dhuloo,190000,133000,Rent,7275,Rent
+10/1/2024,9,dhuloo,190000,133000,Grocery Shopping,3341,Grocery Shopping
+10/1/2024,9,dhuloo,190000,133000,Cab Fare,1007,Cab Fare
+10/1/2024,9,dhuloo,190000,133000,Washing Machine Repair,542,Washing Machine Repair
+11/1/2024,9,dhuloo,190000,133000,Coffee,1768,Coffee
+11/1/2024,9,dhuloo,190000,133000,Taxi,5893,Taxi
+11/1/2024,9,dhuloo,190000,133000,Dinner,3199,Dinner
+11/1/2024,9,dhuloo,190000,133000,Gym Membership,1791,Gym Membership
+11/1/2024,9,dhuloo,190000,133000,Rent,7341,Rent
+11/1/2024,9,dhuloo,190000,133000,Grocery Shopping,3059,Grocery Shopping
+11/1/2024,9,dhuloo,190000,133000,Cab Fare,1130,Cab Fare
+11/1/2024,9,dhuloo,190000,133000,Washing Machine Repair,754,Washing Machine Repair
+12/1/2024,9,dhuloo,190000,133000,Coffee,1582,Coffee
+12/1/2024,9,dhuloo,190000,133000,Taxi,5594,Taxi
+12/1/2024,9,dhuloo,190000,133000,Dinner,5405,Dinner
+12/1/2024,9,dhuloo,190000,133000,Gym Membership,1510,Gym Membership
+12/1/2024,9,dhuloo,190000,133000,Rent,7416,Rent
+12/1/2024,9,dhuloo,190000,133000,Grocery Shopping,3071,Grocery Shopping
+12/1/2024,9,dhuloo,190000,133000,Cab Fare,1349,Cab Fare
+12/1/2024,9,dhuloo,190000,133000,Washing Machine Repair,470,Washing Machine Repair
+1/1/2024,10,Patel,100000,70000,Coffee,1906,Coffee
+1/1/2024,10,Patel,100000,70000,Taxi,5960,Taxi
+1/1/2024,10,Patel,100000,70000,Dinner,3625,Dinner
+1/1/2024,10,Patel,100000,70000,Gym Membership,1866,Gym Membership
+1/1/2024,10,Patel,100000,70000,Rent,7778,Rent
+1/1/2024,10,Patel,100000,70000,Grocery Shopping,3756,Grocery Shopping
+1/1/2024,10,Patel,100000,70000,Cab Fare,1455,Cab Fare
+1/1/2024,10,Patel,100000,70000,Washing Machine Repair,844,Washing Machine Repair
+2/1/2024,10,Patel,100000,70000,Coffee,1682,Coffee
+2/1/2024,10,Patel,100000,70000,Taxi,5119,Taxi
+2/1/2024,10,Patel,100000,70000,Dinner,4598,Dinner
+2/1/2024,10,Patel,100000,70000,Gym Membership,1835,Gym Membership
+2/1/2024,10,Patel,100000,70000,Rent,7458,Rent
+2/1/2024,10,Patel,100000,70000,Grocery Shopping,3474,Grocery Shopping
+2/1/2024,10,Patel,100000,70000,Cab Fare,1095,Cab Fare
+2/1/2024,10,Patel,100000,70000,Washing Machine Repair,540,Washing Machine Repair
+3/1/2024,10,Patel,100000,70000,Coffee,1854,Coffee
+3/1/2024,10,Patel,100000,70000,Taxi,5269,Taxi
+3/1/2024,10,Patel,100000,70000,Dinner,5124,Dinner
+3/1/2024,10,Patel,100000,70000,Gym Membership,1787,Gym Membership
+3/1/2024,10,Patel,100000,70000,Rent,7244,Rent
+3/1/2024,10,Patel,100000,70000,Grocery Shopping,3421,Grocery Shopping
+3/1/2024,10,Patel,100000,70000,Cab Fare,1265,Cab Fare
+3/1/2024,10,Patel,100000,70000,Washing Machine Repair,789,Washing Machine Repair
+4/1/2024,10,Patel,100000,70000,Coffee,1694,Coffee
+4/1/2024,10,Patel,100000,70000,Taxi,5040,Taxi
+4/1/2024,10,Patel,100000,70000,Dinner,3885,Dinner
+4/1/2024,10,Patel,100000,70000,Gym Membership,1594,Gym Membership
+4/1/2024,10,Patel,100000,70000,Rent,7285,Rent
+4/1/2024,10,Patel,100000,70000,Grocery Shopping,3181,Grocery Shopping
+4/1/2024,10,Patel,100000,70000,Cab Fare,1248,Cab Fare
+4/1/2024,10,Patel,100000,70000,Washing Machine Repair,942,Washing Machine Repair
+5/1/2024,10,Patel,100000,70000,Coffee,1861,Coffee
+5/1/2024,10,Patel,100000,70000,Taxi,5647,Taxi
+5/1/2024,10,Patel,100000,70000,Dinner,2741,Dinner
+5/1/2024,10,Patel,100000,70000,Gym Membership,1963,Gym Membership
+5/1/2024,10,Patel,100000,70000,Rent,7215,Rent
+5/1/2024,10,Patel,100000,70000,Grocery Shopping,3153,Grocery Shopping
+5/1/2024,10,Patel,100000,70000,Cab Fare,1104,Cab Fare
+5/1/2024,10,Patel,100000,70000,Washing Machine Repair,981,Washing Machine Repair
+6/1/2024,10,Patel,100000,70000,Coffee,1553,Coffee
+6/1/2024,10,Patel,100000,70000,Taxi,5810,Taxi
+6/1/2024,10,Patel,100000,70000,Dinner,5326,Dinner
+6/1/2024,10,Patel,100000,70000,Gym Membership,1583,Gym Membership
+6/1/2024,10,Patel,100000,70000,Rent,7025,Rent
+6/1/2024,10,Patel,100000,70000,Grocery Shopping,3361,Grocery Shopping
+6/1/2024,10,Patel,100000,70000,Cab Fare,1081,Cab Fare
+6/1/2024,10,Patel,100000,70000,Washing Machine Repair,457,Washing Machine Repair
+7/1/2024,10,Patel,100000,70000,Coffee,1638,Coffee
+7/1/2024,10,Patel,100000,70000,Taxi,5497,Taxi
+7/1/2024,10,Patel,100000,70000,Dinner,4109,Dinner
+7/1/2024,10,Patel,100000,70000,Gym Membership,1800,Gym Membership
+7/1/2024,10,Patel,100000,70000,Rent,7898,Rent
+7/1/2024,10,Patel,100000,70000,Grocery Shopping,3824,Grocery Shopping
+7/1/2024,10,Patel,100000,70000,Cab Fare,1018,Cab Fare
+7/1/2024,10,Patel,100000,70000,Washing Machine Repair,757,Washing Machine Repair
+8/1/2024,10,Patel,100000,70000,Coffee,1577,Coffee
+8/1/2024,10,Patel,100000,70000,Taxi,5202,Taxi
+8/1/2024,10,Patel,100000,70000,Dinner,3606,Dinner
+8/1/2024,10,Patel,100000,70000,Gym Membership,1522,Gym Membership
+8/1/2024,10,Patel,100000,70000,Rent,7583,Rent
+8/1/2024,10,Patel,100000,70000,Grocery Shopping,3980,Grocery Shopping
+8/1/2024,10,Patel,100000,70000,Cab Fare,1342,Cab Fare
+8/1/2024,10,Patel,100000,70000,Washing Machine Repair,485,Washing Machine Repair
+9/1/2024,10,Patel,100000,70000,Coffee,1692,Coffee
+9/1/2024,10,Patel,100000,70000,Taxi,5929,Taxi
+9/1/2024,10,Patel,100000,70000,Dinner,5171,Dinner
+9/1/2024,10,Patel,100000,70000,Gym Membership,1964,Gym Membership
+9/1/2024,10,Patel,100000,70000,Rent,7324,Rent
+9/1/2024,10,Patel,100000,70000,Grocery Shopping,3087,Grocery Shopping
+9/1/2024,10,Patel,100000,70000,Cab Fare,1154,Cab Fare
+9/1/2024,10,Patel,100000,70000,Washing Machine Repair,522,Washing Machine Repair
+10/1/2024,10,Patel,100000,70000,Coffee,1977,Coffee
+10/1/2024,10,Patel,100000,70000,Taxi,5887,Taxi
+10/1/2024,10,Patel,100000,70000,Dinner,4499,Dinner
+10/1/2024,10,Patel,100000,70000,Gym Membership,1623,Gym Membership
+10/1/2024,10,Patel,100000,70000,Rent,7653,Rent
+10/1/2024,10,Patel,100000,70000,Grocery Shopping,3463,Grocery Shopping
+10/1/2024,10,Patel,100000,70000,Cab Fare,1247,Cab Fare
+10/1/2024,10,Patel,100000,70000,Washing Machine Repair,384,Washing Machine Repair
+11/1/2024,10,Patel,100000,70000,Coffee,1719,Coffee
+11/1/2024,10,Patel,100000,70000,Taxi,5491,Taxi
+11/1/2024,10,Patel,100000,70000,Dinner,2874,Dinner
+11/1/2024,10,Patel,100000,70000,Gym Membership,1704,Gym Membership
+11/1/2024,10,Patel,100000,70000,Rent,7547,Rent
+11/1/2024,10,Patel,100000,70000,Grocery Shopping,3574,Grocery Shopping
+11/1/2024,10,Patel,100000,70000,Cab Fare,1273,Cab Fare
+11/1/2024,10,Patel,100000,70000,Washing Machine Repair,754,Washing Machine Repair
+12/1/2024,10,Patel,100000,70000,Coffee,1595,Coffee
+12/1/2024,10,Patel,100000,70000,Taxi,5510,Taxi
+12/1/2024,10,Patel,100000,70000,Dinner,2827,Dinner
+12/1/2024,10,Patel,100000,70000,Gym Membership,1842,Gym Membership
+12/1/2024,10,Patel,100000,70000,Rent,7893,Rent
+12/1/2024,10,Patel,100000,70000,Grocery Shopping,3948,Grocery Shopping
+12/1/2024,10,Patel,100000,70000,Cab Fare,1210,Cab Fare
+12/1/2024,10,Patel,100000,70000,Washing Machine Repair,886,Washing Machine Repair

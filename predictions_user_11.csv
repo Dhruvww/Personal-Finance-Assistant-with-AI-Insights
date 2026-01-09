@@ -1,0 +1,10 @@
+user_id,user_name,expense_category,predicted_expense,r2_score,prediction_month
+11,Dhruv,Cab Fare,1182.0,-24.5527,2025-04-01
+11,Dhruv,Coffee,1702.0,,2025-04-01
+11,Dhruv,Grocery Shopping,3418.9599609375,,2025-04-01
+11,Dhruv,Gym Membership,1843.1300048828125,,2025-04-01
+11,Dhruv,Phone recharge,1142.0,,2025-04-01
+11,Dhruv,Rent,5602.0400390625,,2025-04-01
+11,Dhruv,Taxi,5909.0,-347.3806,2025-04-01
+11,Dhruv,Tution fees,699.7100219726562,,2025-04-01
+11,Dhruv,Washing Machine Repair,699.7100219726562,0.3096,2025-04-01

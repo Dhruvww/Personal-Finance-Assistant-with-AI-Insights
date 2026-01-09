@@ -1,0 +1,11 @@
+user_id,user_name,expense_category,predicted_expense,r2_score,prediction_month
+10,Het,Cab Fare,1184.9,0.8774,2025-04-01
+10,Het,Coffee,1817.4,0.8774,2025-04-01
+10,Het,Dinner,4061.62,0.8774,2025-04-01
+10,Het,Grocery Shopping,3459.84,0.8774,2025-04-01
+10,Het,Gym Membership,1724.33,0.8774,2025-04-01
+10,Het,Phone recharge,1247.42,0.8774,2025-04-01
+10,Het,Rent,7443.88,0.8774,2025-04-01
+10,Het,Taxi,5458.28,0.8774,2025-04-01
+10,Het,Tution fees,9477.28,0.8774,2025-04-01
+10,Het,Washing Machine Repair,576.17,0.8774,2025-04-01

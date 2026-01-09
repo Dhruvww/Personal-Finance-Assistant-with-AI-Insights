@@ -1,0 +1,10 @@
+user_id,user_name,expense_category,predicted_expense,r2_score,prediction_month
+7,Sahil,Cab Fare,1216.5699462890625,,2025-04-01
+7,Sahil,Coffee,1732.3299560546875,,2025-04-01
+7,Sahil,Dinner,3822.340087890625,-2.812,2025-04-01
+7,Sahil,Grocery Shopping,3492.090087890625,,2025-04-01
+7,Sahil,Phone recharge,1686.0,,2025-04-01
+7,Sahil,Rent,5494.02001953125,,2025-04-01
+7,Sahil,Taxi,9426.8798828125,-129.6395,2025-04-01
+7,Sahil,Tution fees,679.239990234375,-956.198,2025-04-01
+7,Sahil,Washing Machine Repair,595.9000244140625,,2025-04-01

@@ -1,0 +1,9 @@
+user_id,user_name,expense_category,predicted_expense,r2_score,prediction_month
+,Sahil,Cab Fare,1269.34,0.1755,2025-04-01 00:00:00
+,Sahil,Grocery Shopping,3589.86,0.1755,2025-04-01 00:00:00
+,Sahil,Gym Membership,1843.13,0.1755,2025-04-01 00:00:00
+,Sahil,Phone recharge,1296.36,0.1755,2025-04-01 00:00:00
+,Sahil,Rent,7460.44,0.1755,2025-04-01 00:00:00
+,Sahil,Taxi,5602.04,0.1755,2025-04-01 00:00:00
+,Sahil,Tution fees,9970.46,0.1755,2025-04-01 00:00:00
+,Sahil,Washing Machine Repair,622.2,0.1755,2025-04-01 00:00:00

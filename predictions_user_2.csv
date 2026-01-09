@@ -1,0 +1,8 @@
+user_id,user_name,expense_category,predicted_expense,r2_score,prediction_month
+2,Bob,Coffee,1732.3299560546875,-1.6175,2025-04-01
+2,Bob,Dinner,3447.89990234375,-564.5762,2025-04-01
+2,Bob,Gym Membership,1708.4000244140625,,2025-04-01
+2,Bob,Phone recharge,3033.0,-82.0417,2025-04-01
+2,Bob,Rent,5471.75,,2025-04-01
+2,Bob,Tution fees,679.239990234375,-5.4588,2025-04-01
+2,Bob,Washing Machine Repair,502.0,-5.4675,2025-04-01
